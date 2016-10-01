@@ -11,16 +11,22 @@ Developing an autonomous ground vehicle based on rapid prototyping platform
 Target Markets:
 
 1.Primary Market
+
      Educational institute
  
 2.Secondary Market
+
      Industries
+
      Research field
           
 
 Assumptions and Constraints:
+
 •Geared motor
+
 •Tubular pipes for chassis
+
 •Microprocessor 
 
 Stakeholders:
