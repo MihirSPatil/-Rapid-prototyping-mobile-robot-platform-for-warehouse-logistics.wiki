@@ -1,12 +1,12 @@
-## 1.Educational Institutes 
-     1.Students.
+## 1 Educational Institutes 
+     - Students.
 
-## 2.Researchers 
-     1.Research and Development in different fields.
-     2.Exploration.
+## 2 Researchers 
+     - Research and Development in different fields.
+     - Exploration.
 
-## 3.Industries 
-     1.Logistics.
-     2.Agricultural Industries.
-     3.Monitoring and Security.
+## 3 Industries 
+     - Logistics.
+     - Agricultural Industries.
+     - Monitoring and Security.
     
