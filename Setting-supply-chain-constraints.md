@@ -12,11 +12,16 @@ Address: Near Hosur Circle, Christian colony, kallur Layout, Hubli, Karnataka 58
 Jkay
 Address: koppikar road, Hubli
 
-Shree marketing
+Shree marketing:
+
 •	Foam
+
 •	Acrylic sheet
+
 •	Glass film
+
 •	Vinyl sheet
+
 Address: D.N.Sooji Complex, Opp. Jain Temple, Kanchagar Galli, Hubli-Darwad, Karnataka 580028
 
 Jinendra Metals
