@@ -2,10 +2,12 @@
  As developing product is based on the rapid prototyping platform it can be used in various fields.
 
 #### 1 Manufacturing industries:
-    It can be used to carry materials from one process line to another process line.
+    It can be used to carry materials from one process line  
+to another process line.
 
 #### 2 Agricultural field:
-     Can be used for harvesting and carrying the harvested crops and can also be used to spray pesticides.
+     Can be used for harvesting and carrying the harvested crops  
+and can also be used to spray pesticides.
 
 #### 3 Research field
 
