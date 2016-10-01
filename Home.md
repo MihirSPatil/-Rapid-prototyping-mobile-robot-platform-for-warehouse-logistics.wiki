@@ -11,3 +11,4 @@ Major Project
 
 ### Phase 2: Concept development
 2. [Customer needs](Customer needs)
+2. [Identification of lead users](Identification of lead users)
