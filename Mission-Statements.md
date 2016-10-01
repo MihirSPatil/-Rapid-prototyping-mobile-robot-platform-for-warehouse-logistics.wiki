@@ -1,4 +1,4 @@
-Vision Statement 
+Vision Statement: 
 Developing a rapid prototyping platform based on unmanned ground vehicle for   research field
 Contents Of Mission Statement
 
@@ -8,7 +8,7 @@ The product is a medium sized robotics research and development platform. It is 
 Goals:
 Developing an autonomous ground vehicle based on rapid prototyping platform
 
-Target Markets
+Target Markets:
 1.Primary Market
      Educational institute 
 2.Secondary Market
@@ -16,12 +16,12 @@ Target Markets
      Research field
           
 
-Assumptions and Constraints
+Assumptions and Constraints:
 •Geared motor
 •Tubular pipes for chassis
 •Microprocessor 
 
-Stakeholders
+Stakeholders:
    Users
    Project\developing team 
 
