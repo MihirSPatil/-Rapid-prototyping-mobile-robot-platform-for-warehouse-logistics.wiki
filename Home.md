@@ -7,3 +7,7 @@ Major Project
 1. [Assessment of new technologies](Assessment of new technologies)
 1. [Identification of production constraints](Identification of production constraints)
 1. [Setting supply chain constraints](Setting supply chain constraints)
+
+
+### Phase 2: Concept development
+2. [Customer needs](Customer needs)
