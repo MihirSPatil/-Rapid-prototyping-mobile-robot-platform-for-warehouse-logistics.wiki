@@ -1,6 +1,6 @@
 Major Project
 ### Phase 1: Planning
-1. [Mission Statements](Mission Statements)
+1. [Mission statement](Mission statement)
 1. [Articulation of market opportunity](Articulation of market opportunity)
 1. [market segments](market segments)
 1. [Product platform and architecture](Product platform and architecture)
