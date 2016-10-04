@@ -1,6 +1,6 @@
-Setting supply chain constraints
+## Setting supply chain constraints
 
-Hardware
+#### Hardware
 
 Asian hardware
 Address:  Madhavapura, Kamaripeth, New Hubli, Hubli-Dharwad, karanataka-580020
@@ -28,7 +28,7 @@ Jinendra Metals
 Address: Eureka Centre, Koppikar road, Hubli
 
 
-Electronics:
+#### Electronics:
 
 Prajay Electrotech
 Address: U-51.Laxmi Complex, Neeigrin Road, Hubli, Karnataka 580029
