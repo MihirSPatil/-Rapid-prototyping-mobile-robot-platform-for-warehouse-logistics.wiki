@@ -84,7 +84,6 @@ with the hobbyist community.
 |Max Speed|< 1.5 m/s|
 |Run Time|up to 10 h or up to 8 km|
 |Control via|External PC (WLAN)|On-Board computer|
-|Sensors|1 x 2D laser scanner
-5 x ultrasonic sensors (optional)|
+|Sensors|1 x 2D laser scanner, 5 x ultrasonic sensors (optional)|
 
 Competitive advantage:
