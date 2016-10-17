@@ -5,4 +5,5 @@ It is a popular and a full fledged product that has a strong community support a
 with the hobbyist community.
 
 ###Size and Weight
+|------------------|--------|
 |External dimension| Demand |
