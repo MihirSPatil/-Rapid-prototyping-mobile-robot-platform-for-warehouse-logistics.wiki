@@ -1,2 +1,3 @@
 #**Competitive product**
 ## 1. Husky robot and other variations on the same template
+             It is a flexible UGV prototyping platform developed by Clear-path Robotics,Canada. It is a popular and a full fledged product that has a strong community support as it is famous with the hobbyist community.
