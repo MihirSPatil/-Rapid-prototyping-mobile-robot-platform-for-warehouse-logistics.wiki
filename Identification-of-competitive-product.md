@@ -1,10 +1,12 @@
+
+***
 #Competitive product
 ## 1. Husky robot and other variations on the same template
 > It is a flexible UGV prototyping platform developed by Clear-path Robotics,Canada. 
 It is a popular and a full fledged product that has a strong community support as it is famous
 with the hobbyist community.
 
-###Size and Weight
+###        Size and Weight
 |Parameters|Values|
 |------------------|--------|
 |External dimension| 990 x 670 x 390 mm |
@@ -74,5 +76,3 @@ with the hobbyist community.
 * The robot is equipped with a mechanical braking system which acts in case of power loss or failure.
 * The braking distance is calculated depending on the load conditions, velocity, slope, wheels waste or friction. The laser sensor adjusts the braking distance with the maximum load and velocity.
 * The kinematic configuration of the robot allows the following of curves in an optimal way.
-
-
