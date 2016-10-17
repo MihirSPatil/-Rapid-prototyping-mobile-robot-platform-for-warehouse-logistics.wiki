@@ -103,4 +103,4 @@ with the hobbyist community.
 |Max Payload|70 - 400 kg|
 |Clearance|95 – 195 mm(depending on wheel size)|
 |Steering system|2-wheel: differential steering with support wheels
-                        4-wheel: skid steering|
+                       || 4-wheel: skid steering|
