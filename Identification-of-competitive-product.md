@@ -72,6 +72,7 @@ with the hobbyist community.
 ###Competitive advantage:
 *This mobile robot provides two safety laser range-finders (rear and front) for objects detection.
 *The robot is equipped with a mechanical braking system which acts in case of power loss or failure.
-*The braking distance is calculated depending on the load conditions, velocity, slope, wheels waste or friction. The laser sensor adjusts the braking distance with the maximum load and velocity.
+*The braking distance is calculated depending on the load conditions, velocity, slope, wheels waste or friction. The laser
+sensor adjusts the braking distance with the maximum load and velocity.
 *The kinematic configuration of the robot allows the following of curves in an optimal way.
 
