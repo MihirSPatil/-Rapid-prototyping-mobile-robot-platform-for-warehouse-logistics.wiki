@@ -104,3 +104,18 @@ with the hobbyist community.
 |Clearance|95 – 195 mm(depending on wheel size)|
 |Steering system|2-wheel: differential steering with support wheels
                        | 4-wheel: skid steering|
+
+###Speed and Performance
+|Parameters|values|
+|----------|------|
+|Max Speed	< 1.5 m/s|
+|Run Time	3 – 16 h depending on payload|
+|Control via	Wireless communication|
+|Sensors|laser scanner, Cameras, GPS, IMU's|
+
+###Competitive advantage
+* very rugged
+* strong enough to pull a car
+* can carry payloads over 200kg
+
+
