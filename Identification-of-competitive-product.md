@@ -108,9 +108,9 @@ with the hobbyist community.
 ###Speed and Performance
 |Parameters|values|
 |----------|------|
-|Max Speed	< 1.5 m/s|
-|Run Time	3 – 16 h depending on payload|
-|Control via	Wireless communication|
+|Max Speed|< 1.5 m/s|
+|Run Time|3 – 16 h depending on payload|
+|Control via|Wireless communication|
 |Sensors|laser scanner, Cameras, GPS, IMU's|
 
 ###Competitive advantage
