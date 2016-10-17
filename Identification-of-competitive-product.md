@@ -6,7 +6,7 @@
 It is a popular and a full fledged product that has a strong community support as it is famous
 with the hobbyist community.
 
-###        Size and Weight
+      ###Size and Weight
 |Parameters|Values|
 |------------------|--------|
 |External dimension| 990 x 670 x 390 mm |
