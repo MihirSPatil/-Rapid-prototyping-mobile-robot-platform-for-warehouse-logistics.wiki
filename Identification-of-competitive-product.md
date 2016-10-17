@@ -29,4 +29,12 @@ with the hobbyist community.
 * 113mm clearance.
 
 ## 2. KUKA youbot
+>It is an omni-directional platform developed by KUKA robotics.It boasts  the developer support of KUKA robotics. Developed as an open source development platform for UGV applications in industries, it is popular with solution providers and application developers.
 
+###Size and Weight
+|Parameters|Values|
+|------------------|--------|
+|Dimensions|580 x 380 x 140 mm |
+|Weight| 20 kg|
+|Max Payload|20 kg|
+|Clearance|13 mm|
