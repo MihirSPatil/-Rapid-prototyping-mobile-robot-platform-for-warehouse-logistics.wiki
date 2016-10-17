@@ -8,3 +8,6 @@ with the hobbyist community.
 |Parameters|Values|
 |------------------|--------|
 |External dimension| 990 x 670 x 390 mm |
+|Internal Dimensions| 296 x 411 x 155 mm|
+|Weight| 50 kg|
+|Max Payload|75 kg|
