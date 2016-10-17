@@ -7,4 +7,4 @@ with the hobbyist community.
 ###Size and Weight
 |Parameters|Values|
 |------------------|--------|
-|External dimension| Demand |
+|External dimension| 990 x 670 x 390 mm |
