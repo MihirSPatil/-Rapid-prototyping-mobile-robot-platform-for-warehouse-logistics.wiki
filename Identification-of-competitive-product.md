@@ -13,3 +13,9 @@ with the hobbyist community.
 |Max Payload|75 kg|
 
 ###Speed and Performance
+|Parameters|Values|
+|------------------|--------|
+|Max Speed| 1.0 m/s |
+|Run Time| 3 hours|
+|User Power| 5V, 12V and 24V fused at 5A each|
+|Drivers and APIs|ROS, C++ Library, Mathworks|
