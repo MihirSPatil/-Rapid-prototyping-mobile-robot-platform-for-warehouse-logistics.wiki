@@ -86,4 +86,8 @@ with the hobbyist community.
 |Control via|External PC (WLAN)|On-Board computer|
 |Sensors|1 x 2D laser scanner, 5 x ultrasonic sensors (optional)|
 
-Competitive advantage:
+###Competitive advantage
+* Mobile robots use natural landmarks for navigation,
+* they do not require guide lines, wires, markers or other support,
+* they can autonomously move around obstacles and
+* can be modified for new applications fully in PlatformCtrl software by Neobotix.
