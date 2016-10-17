@@ -46,3 +46,8 @@ with the hobbyist community.
 |Communication| Ether-cat|
 |User Power|24V|
 |Drivers and APIs|KUKA Factory firmware|
+
+###Competitive advantage:
+* Complete Technical Support
+* Aesthetic and Functional design more suited to factory floor.
+* Accessory include Arms with multiple gripper solutions to develop applications upon.
