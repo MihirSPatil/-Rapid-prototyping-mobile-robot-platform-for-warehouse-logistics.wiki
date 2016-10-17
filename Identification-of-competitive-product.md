@@ -21,4 +21,11 @@ with the hobbyist community.
 |Drivers and APIs|ROS, C++ Library, Mathworks|
 
 ###Competitive advantage:
+* Huge community support.
+* Cheaper compared to other development platforms.
+* Interchangeable accessory modules:LIDAR,GPS,Universal Arm,Dome Camera
+* Game-pad Controller
+* mini-ITX board.
+* 113mm clearance.
+
 
