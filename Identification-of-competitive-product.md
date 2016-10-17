@@ -51,3 +51,27 @@ with the hobbyist community.
 * Complete Technical Support
 * Aesthetic and Functional design more suited to factory floor.
 * Accessory include Arms with multiple gripper solutions to develop applications upon.
+
+##3. AGVS Robot
+>AGVS robot is a robot for logistics transport. It is motorized by two motors controlling direction and traction. The robot has a low profile chassis, making it suitable for movement under hospital roller containers.
+	
+###Size and Weight
+|Parameters|values|
+|----------|------|
+|Dimensions|1.700 x 652 x 345 mm|
+|Weight|250 kg|
+|Max Payload|500 kg|
+			
+###Speed and Performance
+|Parameters|values|
+|----------|------|
+|Max Speed|1.25 m/s|
+|Autonomy|8 h in normal operations|
+|Drivers and APIs|ROS|
+
+###Competitive advantage:
+*This mobile robot provides two safety laser range-finders (rear and front) for objects detection.
+*The robot is equipped with a mechanical braking system which acts in case of power loss or failure
+*The braking distance is calculated depending on the load conditions, velocity, slope, wheels waste or friction. The laser *sensor adjusts the braking distance with the maximum load and velocity.
+*The kinematic configuration of the robot allows the following of curves in an optimal way.
+
