@@ -19,3 +19,6 @@ with the hobbyist community.
 |Run Time| 3 hours|
 |User Power| 5V, 12V and 24V fused at 5A each|
 |Drivers and APIs|ROS, C++ Library, Mathworks|
+
+###Competitive advantage:
+
