@@ -38,3 +38,11 @@ with the hobbyist community.
 |Weight| 20 kg|
 |Max Payload|20 kg|
 |Clearance|13 mm|
+
+###Speed and Performance
+|Parameters|Values|
+|------------------|--------|
+|Max Speed|0.80 m/s |
+|Communication| Ether-cat|
+|User Power|24V|
+|Drivers and APIs|KUKA Factory firmware|
