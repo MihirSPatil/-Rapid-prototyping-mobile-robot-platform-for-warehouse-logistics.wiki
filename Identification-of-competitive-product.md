@@ -91,3 +91,16 @@ with the hobbyist community.
 * They do not require guide lines, wires, markers or other support,
 * They can autonomously move around obstacles and
 * Can be modified for new applications fully in PlatformCtrl software by Neobotix.
+
+## 5. Innok-Heros
+>Innok-Heros is a modular outdoor all-terrain robot platform available in 2 or 4 wheel drive configurations. Due to its modular construction, it can be easily modified to suit lots of different agricultural, logistics, industrial and research applications.
+
+###Size and Weight
+|Parameters|values|
+|----------|------|
+|Dimensions|920 x 720 x 410 mm|
+|Weight|70 - 140 kg|
+|Max Payload|70 - 400 kg|
+|Clearance|95 – 195 mm(depending on wheel size)|
+|Steering system|2-wheel: differential steering with support wheels
+                        4-wheel: skid steering|
