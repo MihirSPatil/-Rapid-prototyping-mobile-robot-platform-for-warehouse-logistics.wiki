@@ -88,6 +88,6 @@ with the hobbyist community.
 
 ###Competitive advantage
 * Mobile robots use natural landmarks for navigation,
-* they do not require guide lines, wires, markers or other support,
-* they can autonomously move around obstacles and
-* can be modified for new applications fully in PlatformCtrl software by Neobotix.
+* They do not require guide lines, wires, markers or other support,
+* They can autonomously move around obstacles and
+* Can be modified for new applications fully in PlatformCtrl software by Neobotix.
