@@ -2,7 +2,7 @@
  As developing product is based on the rapid prototyping platform it can be used in various fields.
 
 #### 1 Manufacturing industries
-######  Job title :
+** Job title : **
   Material handling
 ######  Job description : 
   In manufacturing industries heavy unfinished material need to be transferred from one process line to another in order to produce finished goods. To carry materials from one process line to another process line we can use this product.  
