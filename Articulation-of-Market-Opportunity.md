@@ -15,6 +15,10 @@
    When crop is at the stage of harvesting it is difficult to get laborers to do that harvesting job. So we can use this product for harvesting the crop and can also be used for carrying the harvested crops and to spray pesticides. 
  
 #### 3 Research field
+###### Job title :
+###### Job description : 
+   
+  
   
 
 #### 4 Educational Institution
