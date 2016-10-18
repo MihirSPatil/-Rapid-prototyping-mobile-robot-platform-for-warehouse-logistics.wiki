@@ -3,9 +3,9 @@
 
 #### 1 Manufacturing industries:
 ######  Job title :
-     Material handling
+  Material handling
 ######  Job description : 
-      It can be used to carry materials from one process line to another process line.  
+  It can be used to carry materials from one process line to another process line.  
 
 
 #### 2 Agricultural field:
