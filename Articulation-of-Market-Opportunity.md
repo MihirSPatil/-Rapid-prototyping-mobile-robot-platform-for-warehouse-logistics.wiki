@@ -9,6 +9,6 @@
   Can be used for harvesting and carrying the harvested crops and can also be used to spray pesticides.  
 
 
-#### 3 Research field:
+#### 3 Research field
 
 #### 4 Educational institute
