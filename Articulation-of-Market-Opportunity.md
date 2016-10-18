@@ -5,13 +5,15 @@
 ######  Job title :
   Material handling
 ######  Job description : 
-  It can be used to carry materials from one process line to another process line.  
+  In manufacturing industries heavy unfinished material need to be transferred from one process line to another in order to produce finished goods. To carry materials from one process line to another process line we can use this product.  
 
 
 #### 2 Agricultural field:
-  Can be used for harvesting and carrying the harvested crops and can also be used to spray pesticides.  
-
-
+###### Job title :
+   Crop harvesting and spraying pesticides
+###### Job description :
+   When crop is at the stage of harvesting it is difficult to get laborers to do that harvesting job. So we can use this product for harvesting the crop and can also be used for carrying the harvested crops and to spray pesticides. 
+ 
 #### 3 Research field
   
 
