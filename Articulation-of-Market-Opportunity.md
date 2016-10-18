@@ -1,14 +1,14 @@
 ##Articulation Of Market Opportunity:
  As developing product is based on the rapid prototyping platform it can be used in various fields.
 
-#### 1 Manufacturing industries:
+#### 1 Manufacturing industries
 ######  Job title :
   Material handling
 ######  Job description : 
   In manufacturing industries heavy unfinished material need to be transferred from one process line to another in order to produce finished goods. To carry materials from one process line to another process line we can use this product.  
 
 
-#### 2 Agricultural field:
+#### 2 Agricultural field
 ###### Job title :
    Crop harvesting and spraying pesticides
 ###### Job description :
@@ -18,3 +18,7 @@
   
 
 #### 4 Educational institute
+###### Job title :
+   To explore.
+###### Job description : 
+   In educational institute students can use this product to explore new things and can add the other modules to improve the product. 
