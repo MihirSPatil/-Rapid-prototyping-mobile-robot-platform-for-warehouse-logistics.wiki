@@ -17,8 +17,8 @@
 #### 3 Research field
   
 
-#### 4 Educational institute
+#### 4 Educational Institution
 ###### Job title :
-   To explore.
+   To learn and implement.
 ###### Job description : 
-   In educational institute students can use this product to explore new things and can add the other modules to improve the product. 
+   In Educational Institutions students can use this product to explore new projects and can add the other modules to utilize the product according to their needs. 
