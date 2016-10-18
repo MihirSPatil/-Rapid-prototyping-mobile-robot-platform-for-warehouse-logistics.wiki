@@ -7,7 +7,6 @@
 ######  Job description : 
   In manufacturing industries heavy unfinished material need to be transferred from one process line to another in order to produce finished goods. To carry materials from one process line to another process line we can use this product.  
 
-
 #### 2 Agricultural field
 ###### Job title :
    Crop harvesting and spraying pesticides
@@ -16,11 +15,10 @@
  
 #### 3 Research field
 ###### Job title :
+    Application development
 ###### Job description : 
-   
+    As this product is based on the rapid prototype platform. This product can be used to develop new application using different modules and algorithm.
   
-  
-
 #### 4 Educational Institution
 ###### Job title :
    To learn and implement.
