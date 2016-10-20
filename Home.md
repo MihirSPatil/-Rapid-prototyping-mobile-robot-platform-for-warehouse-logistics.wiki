@@ -30,3 +30,17 @@ Major Project
 3. [Identify suppliers for key components](Identify suppliers for key components)
 3. [Perform make-buy analysis](Perform make-buy analysis)
 3. [Define final assembly scheme](Define final assembly scheme)
+
+
+### Phase 4: Detailed design
+4. [Develop marketing plan](Develop marketing plan)
+4. [Design for X](Design for X)
+4. [Define part geometry](Define part geometry)
+4. [Choose materials](Choose materials)
+4. [Assign tolerances](Assign tolerances)
+4. [Complete industrial design control documentation](Complete industrial design control documentation)
+4. [Define piece production processes](Define piece production processes)
+4. [Design tooling](Design tooling)
+4. [Define quality assurance processes](Define quality assurance processes)
+4. [Begin procurement of tooling](Begin procurement of tooling)
+4. [Approved embodiment design](Approved embodiment design)
