@@ -15,3 +15,7 @@ Product platform and architecture
 •	Using pendrive for secondary memory
 
 
+
+![archi](F:\study\7th sem\Major)
+
+
