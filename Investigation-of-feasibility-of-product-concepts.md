@@ -1,4 +1,4 @@
->  ## Concept 1
+> ## Concept 1
 
 ![conceptual diagram 1 1](https://cloud.githubusercontent.com/assets/22140959/19607109/3ced37ac-97e5-11e6-96a0-edd80ecff16e.png)
 
