@@ -2,26 +2,26 @@
 
 #### Software
 
-  •Robot operating system(ROS)
+* Robot operating system(ROS)
 
-  •Machine learning
+*   Machine learning
 
-  •Image processing
+*   Image processing
 
 #### Hardware
 
-  •Orange Pi PC
+* Orange Pi PC
 
-  •NVIDIA Tegra Apalis
+*   NVIDIA Tegra Apalis
 
-  •Mini ITX mother board
+*   Mini ITX mother board
 
-  •NVIDIA Tegra Colibri
+*   NVIDIA Tegra Colibri
 
-  •Intel joule
+*   Intel joule
 
-  •Intel NUC
+*   Intel NUC
 
-  •Wandboard 
+*   Wandboard 
 
 
