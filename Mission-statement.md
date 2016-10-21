@@ -19,11 +19,11 @@ Industries
 Research field
            
 ### Assumptions and Constraints
-1. Geared motor
-2. Tubular pipes for chassis
-3. Microprocessor 
+* Geared motor
+* Tubular pipes for chassis
+* Microprocessor 
 
 ### Stakeholders
-  1. Users
-  2. Project/developing team 
+* Users
+* Project/developing team 
 
