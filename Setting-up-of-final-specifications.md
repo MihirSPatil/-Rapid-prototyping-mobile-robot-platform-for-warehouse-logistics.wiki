@@ -9,7 +9,7 @@
 |5. |Torque| Kg-cm | 270 per motor |
 |6. |Power| Watt | 300 W |
 |7. |Speed| RPM | 100 rpm|
-|8. |Wheel diameter| mm | 127 mm |
+|8. |Wheel radius| mm | 127 mm |
 |9. |Angle of inclination| degree | 15 |
 |10. |Gyro| | 3-Axis |
 |11. |Magnetometer| | 3-Axis |
