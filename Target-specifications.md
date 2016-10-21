@@ -19,6 +19,5 @@
 |15. |USB 2.0| | 2 |
 |16. |HDMI| | 1 |
 |17. |Memory| | 1GB |
-|18. |Camera| Pixels | 1280 x 960 |
-|19. |Current| A | 40 A per motor |
-|20. |Number of channels| | 2-channel|
+|18. |Motor Current| A | 40 A per motor |
+|19. |Number of channels| | 2-channel|
