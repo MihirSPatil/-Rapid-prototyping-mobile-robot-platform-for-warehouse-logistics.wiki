@@ -2,8 +2,8 @@
 
 |Index |Specifications|Units|Targeted/Assumptions|Final Specs|Reasons|
 |---|------------|-------|------------|--------------|---------------------------|
-|1. |Dimensions of bot| mm | 700 x 400 x 300 | 
-|2. |Weight of bot| Kg | 25 | Approx 40|Considering weight of wheels, frame & battery, weight will increase more than 25kg. 
+|1. |Dimensions of bot| mm |700 x 400 x 300 |700 x 400 x 300|This size is good enough to place all the components.|
+|2. |Weight of bot| Kg | 25 | Approx 40|Considering weight of wheels, frame & battery, weight will increase more than 25kg.|
 |3. |Payload| kg | 30 | 
 |4. |Number of wheels|  | 4 |
 |5. |Torque| Kg-cm | 270 per motor |
