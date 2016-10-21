@@ -2,9 +2,9 @@
 
 |Slno.|Specifications|Units|Targeted quantity/Expected/Assumptions|
 |---|------------------------|-------|------------|
-|1. |Dimensions of bot.| mm | 700 x 400 x 300 |
-|2. |Weight of bot.| Kg | 25 |
-|3. |Payload.| kg | 30 |
+|1. |Dimensions of bot| mm | 700 x 400 x 300 |
+|2. |Weight of bot| Kg | 25 |
+|3. |Payload| kg | 30 |
 |4. |Number of wheels|  | 4 |
 |5. |Torque| Kg-cm | 270 per motor |
 |6. |Power| Watt | 300 W |
