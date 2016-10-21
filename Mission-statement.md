@@ -18,18 +18,12 @@ Educational institute
 Industries
 Research field
            
-
-
-#### Assumptions and Constraints
-
-
+### Assumptions and Constraints
 1. Geared motor
 2. Tubular pipes for chassis
 3. Microprocessor 
 
-
-
-####Stakeholders
+### Stakeholders
   1. Users
-  2. Project\developing team 
+  2. Project/developing team 
 
