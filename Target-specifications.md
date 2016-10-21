@@ -13,5 +13,12 @@
 |9. |Angle of inclination| degree | 15 |
 |10. |Gyro| | 3-Axis |
 |11. |Magnetometer| | 3-Axis |
-|12. |USB 2.0| | 2 |
+|12. |Accelerometer| | 3-Axis |
 |13. |USB 3.0| | 2 |
+|14. |Ethernet| | 1 |
+|15. |USB 2.0| | 2 |
+|16. |HDMI| | 1 |
+|17. |Memory| | 1GB |
+|18. |Camera| Pixels | 1280 x 960 |
+|19. |Current| A | 40 A per motor |
+|20. |Number of channels| | 2-channel|
