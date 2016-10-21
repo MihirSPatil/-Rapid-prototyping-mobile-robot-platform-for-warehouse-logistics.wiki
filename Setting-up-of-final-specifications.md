@@ -8,7 +8,7 @@
 |4. |Number of wheels|  | 4 |4|Using 4 wheels will give good strength and rigidity to move in all terrain.| 
 |5. |Torque| Kg-cm | 270 per motor |TBD|TBD|
 |6. |Power| Watt | 300  |TBD|TBD|
-|7. |Speed| RPM | 100 |100|Using angular velocity (i.e.100 rmp) & 127 mm as radius we can calculate linear velocity as  get 1 m/s we is good enough for UGV.|
+|7. |Speed| RPM | 100 |100|Using angular velocity (i.e.100 rmp) & wheel radius (i.e.127 mm) we can calculate linear velocity as  get 1 m/s we is good enough for UGV.|
 |8. |Wheel radius| mm | 127|127|Robot will have good ground clearance using this wheel size.|
 |9. |Angle of inclination| degree | 15 |TBD|TBD|
 |10. |Gyro| | 3-Axis |
