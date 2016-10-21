@@ -1,7 +1,7 @@
 ## Final Specifications
 
-|Index |Specifications|Units|Targeted quantity/Expected/Assumptions|Final Specification|Reasons      |
-|---|------------------------|-------|------------|------------------------------------|--------|
+|Index |Specifications|Units|Targeted quantity/Expected/Assumptions|Final Specification|Reasons|
+|---|------------------------|-------|------------|--------------|---------------------------------|
 |1. |Dimensions of bot| mm | 700 x 400 x 300 | 
 |2. |Weight of bot| Kg | 25 | Approx 40|Considering weight of wheels, frame & battery, weight will increase more than 25kg. 
 |3. |Payload| kg | 30 | 
