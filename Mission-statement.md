@@ -1,5 +1,5 @@
 ## Vision Statement 
-  Developing a rapid prototyping platform based on unmanned ground vehicle for   research field
+  Developing a rapid prototyping platform based on unmanned ground vehicle 
 
 ## Contents Of Mission Statement
 
