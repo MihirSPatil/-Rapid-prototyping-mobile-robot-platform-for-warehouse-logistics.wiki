@@ -1,4 +1,4 @@
-## Customer Needs :
+## Customer Needs 
 |No.|Requirements|Wish\Demand|Priority|
 |---|----------------------------------|-----------|-----|
 |1. |Product should be easy to operate.| Demand | 8 |
