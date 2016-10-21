@@ -11,10 +11,10 @@ Developing an autonomous ground vehicle based on rapid prototyping platform.
 
 ### Target Markets
 
-#### 1. Primary Market
+#### Primary Market
 Educational institute 
 
-#### 2. Secondary Market
+#### Secondary Market
 Industries
 Research field
            
