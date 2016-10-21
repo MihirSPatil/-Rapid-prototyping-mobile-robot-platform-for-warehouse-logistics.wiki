@@ -4,6 +4,7 @@
 
 ## Concept 2
 
+![conceptual design 2](https://cloud.githubusercontent.com/assets/22140959/19607124/51b7a1ea-97e5-11e6-9ae7-d25627d026f7.png)
 
 ## Selected concept
 
