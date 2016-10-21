@@ -1,7 +1,7 @@
 ## Final Specifications
 
-|Index |Specifications|Units|Targeted quantity/Expected/Assumptions|
-|---|------------------------|-------|------------|
+|Index |Specifications|Units|Targeted quantity/Expected/Assumptions|Final Specification|Reasons|
+|---|------------------------|-------|------------|------------------------------------|--------|
 |1. |Dimensions of bot| mm | 700 x 400 x 300 |
 |2. |Weight of bot| Kg | 25 |
 |3. |Payload| kg | 30 |
