@@ -1,6 +1,6 @@
 ## Target Specifications
 
-|Slno.|Specifications|Units|Targeted quantity/Expected/Assumptions|
+|Index |Specifications|Units|Targeted quantity/Expected/Assumptions|
 |---|------------------------|-------|------------|
 |1. |Dimensions of bot| mm | 700 x 400 x 300 |
 |2. |Weight of bot| Kg | 25 |
