@@ -12,3 +12,6 @@
 |8. |Wheel diameter| mm | 127 mm |
 |9. |Angle of inclination| degree | 15 |
 |10. |Gyro| | 3-Axis |
+|11. |Magnetometer| | 3-Axis |
+|12. |USB 2.0| | 2 |
+|13. |USB 3.0| | 2 |
