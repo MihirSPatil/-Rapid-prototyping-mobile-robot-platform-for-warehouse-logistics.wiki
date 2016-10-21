@@ -1,16 +1,16 @@
-##Identification of production constraints
+## Identification of production constraints
 
-•	Chassis:
-           Tubular pipes
+* 	Chassis:
+            Tubular pipes
 
-•	Covering plates:
-            Aluminum or mild steel 
+* 	Covering plates:
+             Aluminum or mild steel 
 
-•	Motors:
-           geared motor
+* 	Motors:
+            geared motor
 
-•	Controller:
+* 	Controller:
            Microprocessor
 
-•	Wheels:
-           All terrain wheels
+* 	Wheels:
+            All terrain wheels
