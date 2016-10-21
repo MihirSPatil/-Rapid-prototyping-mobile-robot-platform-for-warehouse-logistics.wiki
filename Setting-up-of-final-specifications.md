@@ -1,4 +1,4 @@
-## Target Specifications
+## Final Specifications
 
 |Index |Specifications|Units|Targeted quantity/Expected/Assumptions|
 |---|------------------------|-------|------------|
