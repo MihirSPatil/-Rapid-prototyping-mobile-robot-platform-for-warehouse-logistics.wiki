@@ -3,14 +3,11 @@ Market segment is a marketing strategy which involves dividing a broad target ma
 
 Total market is divided into following categories:
 
-1.	Low valued customer
+## 1.Low valued customer
+Educational Institute
 
-          Educational Institute
-
-
-2.	Medium valued customer
- 
-           •Manufacturing industry
-           •agriculture industry
-           •Research field
+## 2.Medium valued customer
+•Manufacturing industry
+•Agriculture industry
+•Research field
 
