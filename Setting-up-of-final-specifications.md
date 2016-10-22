@@ -18,7 +18,7 @@
 |14. |Ethernet| | 1 | 1 |
 |15. |USB 2.0| | 2 | 2 |
 |16. |HDMI| | 1 | 1 |
-|17. |RAM| | 1 GB | 1 GB |
+|17. |RAM| GB | 1 | 1 |
 |18. |Motor Current| A | 40 A per motor |N.T|
 |19. |Number of channels| | 2-channel|2-channel|
 |20. |Storage memory | MB | 512| 512 |
