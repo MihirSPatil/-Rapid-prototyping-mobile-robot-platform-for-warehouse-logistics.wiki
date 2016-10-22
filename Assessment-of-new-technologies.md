@@ -59,20 +59,26 @@ In addition to the core middleware components, ROS provides common robot-specifi
 
 #### Hardware
 
-* Single Board Computer
+>######* Single Board Computer:
 
-* Orange Pi PC
+ A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
 
-* NVIDIA Tegra Apalis
 
-* Mini ITX Motherboard
+######## 1. Orange Pi PC:
 
-* NVIDIA Tegra Colibri
+It’s an open-source single-board computer. It can run Android 4.4, Ubuntu, Debian, Rasberry Pi
+Image, as well as the Banana Pi Image. It uses the AllWinner H3 SoC, and has 1GB DDR3 SDRAM.
 
-* Intel joule
+NVIDIA Tegra Apalis
 
-* Intel NUC
+Mini ITX Motherboard
 
-* Wandboard 
+NVIDIA Tegra Colibri
+
+Intel joule
+
+Intel NUC
+
+Wandboard 
 
 
