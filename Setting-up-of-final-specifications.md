@@ -31,3 +31,15 @@ Motor:
 |Voltage|
 |Current|
 |Power|
+
+Motor Driver:
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|No. of Channels|2|
+|Operational Voltage|
+|Acceptable Voltage|
+|Output Current|
+|Input Current|
+|Communication|
+|Reverse voltage protection|
