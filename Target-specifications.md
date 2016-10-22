@@ -1,3 +1,6 @@
+![function deformation 1](https://cloud.githubusercontent.com/assets/22185876/19615514/d5706e4e-981d-11e6-87cc-461c7cd86eef.png)
+
+
 ## Target Specifications
 
 |Index |Specifications|Units|Targeted quantity/Expected/Assumptions|
