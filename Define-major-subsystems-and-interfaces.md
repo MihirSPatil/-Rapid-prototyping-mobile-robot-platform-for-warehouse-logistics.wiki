@@ -15,6 +15,7 @@ and battery energy status checking (Aruino may also be used for these processes)
 >There are traction actuators and system status indicators, bot of which are part of Actuation Sub-System.
 This sub-system consists of two motors with minimum 250 Watt connected to timer pulley which will drive two wheels per motor on the bases of skid steer drive system. 
 Maximum robot speed is about 0.8 m/s.
+
 >For robot navigation, path planning and obstacle avoidance
 is required information about robot state or robot relative
 state change in environment. Determination of robot state,
