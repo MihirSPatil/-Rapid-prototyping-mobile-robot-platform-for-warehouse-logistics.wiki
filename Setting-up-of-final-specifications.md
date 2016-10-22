@@ -13,7 +13,6 @@ Ping Ultrasonic Sensor:
 
 IMU: GY-85 9 DOF
 
-
 |Parameters|Values|Units|
 |----------|------|-----|
 |Operating Voltage|3-5|v|
@@ -23,3 +22,12 @@ IMU: GY-85 9 DOF
 |Magnetic Field Sensor|3 Axis|
 |No. of I/O pins|4|
 
+Motor:
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Torque|
+|RPM|
+|Voltage|
+|Current|
+|Power|
