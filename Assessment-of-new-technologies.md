@@ -2,12 +2,13 @@
 
 #### Software
 
-** Robot operating system(ROS):
+** Robot operating system(ROS):**
 
 The Robot Operating System (ROS) is a flexible framework for writing robot software. It is a collection of tools, libraries, and conventions that aim to simplify the task of creating complex and robust robot behavior across a wide variety of robotic platforms.
 
 
-*Communications Infrastructure
+*Communications Infrastructure:*
+
 At the lowest level, ROS offers a message passing interface that provides inter-process communication and is commonly referred to as a middleware.
 The ROS middleware provides these facilities:
 
@@ -19,7 +20,7 @@ The ROS middleware provides these facilities:
 
 •distributed parameter system 
 
-*Robot-Specific Features
+*Robot-Specific Features:*
 
 In addition to the core middleware components, ROS provides common robot-specific libraries and tools that will get your robot up and running quickly. Here are just a few of the robot-specific capabilities that ROS provides:
 •Standard Message Definitions for Robots 
@@ -40,7 +41,7 @@ In addition to the core middleware components, ROS provides common robot-specifi
 
 •Navigation
  
-*Integration with other libraries
+*Integration with other libraries:*
 
  ROS provides seamless integration with following libraries
 1.Gazebo
