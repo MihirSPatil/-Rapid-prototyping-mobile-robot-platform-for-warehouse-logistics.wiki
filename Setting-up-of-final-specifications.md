@@ -6,8 +6,8 @@
 |2. |Weight of bot| Kg | 25 | 30 
 |3. |Payload| kg | 30 |N.T|
 |4. |Number of wheels|  | 4 |4|
-|5. |Torque| Kg-cm | 270 per motor |N.T|
-|6. |Power| Watt | 300  |N.T|
+|5. |Torque| Kg-cm | 225 per motor |N.T|
+|6. |Power| Watt | 250  |N.T|
 |7. |Speed| RPM | 100 |100|
 |8. |Wheel radius| mm | 127|127|
 |9. |Angle of inclination| degree | 15 |N.T|
