@@ -1,8 +1,8 @@
 ## Assessment of new technology 
 
-#### Software
+>## Software
 
->###### 1.Robot operating system(ROS):
+>#### 1.Robot operating system(ROS):
 
 The Robot Operating System (ROS) is a flexible framework for writing robot software. It is a collection of tools, libraries, and conventions that aim to simplify the task of creating complex and robust robot behavior across a wide variety of robotic platforms.
 
@@ -55,7 +55,7 @@ In addition to the core middleware components, ROS provides common robot-specifi
 
 5.ROS industrial.
 
->###### 2.MRDS:
+>#### 2.MRDS:
 
 Microsoft Robotics Developer Studio is a new project supporting the development of multi -
 robot systems. It is a powerful tool, through the use of modern communication technologies
@@ -63,7 +63,7 @@ and simulation environment based on NVIDIA PhysX technology Buckhaults (2009). T
 MRDS supports building multi - robot systems. In addition, MRDS offers easy HMI design
 for web browsers.
 
->###### 3.CoRoBa
+>#### 3.CoRoBa
 
 Architecture CoRoBa (Controlling Robots with CORBA) is organizing a mobile robot control
 system or a multi - robot system into three basic types of modules: SENSOR, PROCESSOR,
@@ -74,9 +74,9 @@ CORBA is independent from programming language or operating system Colon (2006).
 
 
 
-#### Hardware
+>## Hardware
 
->###### 1.Single Board Computer:
+>#### 1.Single Board Computer:
 
  A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
 
@@ -89,6 +89,10 @@ Image, as well as the Banana Pi Image. It uses the AllWinner H3 SoC, and has 1GB
 ###### 2.NVIDIA Tegra Apalis:
 
 ###### 3.Mini ITX Motherboard:
+
+Mini-ITX is a low-power motherboard, developed by VIA Technologies in 2001. They are commonly used in small-configured computer systems.
+Mini-ITX boards can often be used in cases designed for ATX, micro-ATX and other ATX variants if desired.
+
 
 ###### 4.NVIDIA Tegra Colibri:
 
