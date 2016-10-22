@@ -55,6 +55,23 @@ In addition to the core middleware components, ROS provides common robot-specifi
 
 5.ROS industrial.
 
+>###### 2.MRDS:
+
+Microsoft Robotics Developer Studio is a new project supporting the development of multi -
+robot systems. It is a powerful tool, through the use of modern communication technologies
+and simulation environment based on NVIDIA PhysX technology Buckhaults (2009). The
+MRDS supports building multi - robot systems. In addition, MRDS offers easy HMI design
+for web browsers.
+
+>###### 3.CoRoBa
+
+Architecture CoRoBa (Controlling Robots with CORBA) is organizing a mobile robot control
+system or a multi - robot system into three basic types of modules: SENSOR, PROCESSOR,
+ACTUATOR, where SENSOR is responsible for collecting data from the sensors, PROCESSOR
+makes logical operations, and the ACTUATOR controls the effectors. Additionally CoRoBa
+architecture defines mechanisms for sleep, wake and remote on / off data components.
+CORBA is independent from programming language or operating system Colon (2006).
+
 
 
 #### Hardware
@@ -69,16 +86,26 @@ In addition to the core middleware components, ROS provides common robot-specifi
 It’s an open-source single-board computer. It can run Android 4.4, Ubuntu, Debian, Rasberry Pi
 Image, as well as the Banana Pi Image. It uses the AllWinner H3 SoC, and has 1GB DDR3 SDRAM.
 
-#### 2.NVIDIA Tegra Apalis
+###### 2.NVIDIA Tegra Apalis:
 
-#### 3.Mini ITX Motherboard
+###### 3.Mini ITX Motherboard:
 
-#### 4.NVIDIA Tegra Colibri
+###### 4.NVIDIA Tegra Colibri:
 
-#### 5.Intel joule
+The Colibri T20 is a SODIMM sized computer module based on the NVIDIA© Tegra 2 embedded system-on-a-chip. The Cortex A9 dual core CPU peaks at 1 GHz. The module delivers high CPU and graphic performance with minimum power consumption. The module also meets stringent industrial temperature range.
+The integrated NVIDIA Graphics enables visually rich, smooth and fast user interfaces.
 
-#### 6.Intel NUC
 
-Wandboard 
+###### 5.Intel joule
+
+###### 6.Intel NUC
+
+###### 7.Raspberry pi:
+
+The Raspberry Pi is a series of credit card-sized single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote the teaching of basic computer science in schools and developing countries.
+
+###### Wandboard: 
+
+The Wandboard is a low cost board based on the i.MX6 multicore ARM Cortex-A9 family of processors. In consists of a core module based on the EDM standard and a simple to extend baseboard.
 
 
