@@ -19,8 +19,11 @@ in this case position and orientation is performed using
 odometry information based on robot wheels revolutions. 
 
 ## Sensor Unit
-Mobile robot Sensor Sub-System consists of IMU which is used for pose and heading of the robot, Ultra-sonic sensors are effective tool for achieving fast collision free
-robot motion in the environment, wheel encoders are used for odometry, Battey level indicators.
+####Mobile robot Sensor Sub-System consists of 
+* IMU which is used for pose and heading of the robot
+* Ultra-sonic sensors are effective tool for achieving fast collision free robot motion in the environment
+* wheel encoders are used for odometry, Battey level indicators.
+
 ## Energy Unit
 Energetically subsystem ensures enough energy for mobile
 robot operation. It is build from LI-PO or Lead Acid batteries. The output characteristics
