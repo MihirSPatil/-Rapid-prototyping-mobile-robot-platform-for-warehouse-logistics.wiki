@@ -6,9 +6,11 @@ for application intensive processing like 2-D mapping, SLAM, overall supervisory
 >Middle control level consists of one BCM2837 and BCM43438 wireless combo chip 
 responsible for communication with operator. Operator-robot
 communication could be through Ethernet cable or wireless.
+
 >Lowest, as SBC has 40 GPIO pins which can control the communication with motor drivers of
 traction wheels, acquisition and processing of sensors data
 and battery energy status checking (Aruino may also be used for these processes).
+
 ## Actuation Unit
 >There are traction actuators and system status indicators, bot of which are part of Actuation Sub-System.
 This sub-system consists of two motors with minimum 250 Watt connected to timer pulley which will drive two wheels per motor on the bases of skid steer drive system. 
