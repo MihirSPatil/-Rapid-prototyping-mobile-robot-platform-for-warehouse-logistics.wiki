@@ -10,7 +10,7 @@
 |2. |Weight of bot| Kg | 25 |
 |3. |Payload| kg | 30 |
 |4. |Number of wheels|  | 4 |
-|5. |Torque| Kg-cm | 270 per motor |
+|5. |Torque| Kg-cm | 225 per motor |
 |6. |Power| Watt | 300 W |
 |7. |Speed| RPM | 100 rpm|
 |8. |Wheel diameter| mm | 127 mm |
