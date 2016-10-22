@@ -28,5 +28,5 @@ odometry information based on robot wheels revolutions.
 ## Energy Unit
 >Energetically subsystem ensures enough energy for mobile
 robot operation. It is build from LI-PO or Lead Acid batteries. The output characteristics
-is 24V/18Ah & 12v/8Ah. Because of various voltage levels requirements there are used converters to 12V/4A
+are 24V/18Ah & 12v/8Ah. Because of various voltage levels requirements there are used converters to 12V/4A
 and 5V/1-2.5A.
