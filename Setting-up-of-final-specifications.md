@@ -1,8 +1,8 @@
 ## Final Specifications
 
-### Electronic Specifications:
+>### Electronic Specifications:
 
-Ping Ultrasonic Sensor:
+**Ping Ultrasonic Sensor:**
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -11,7 +11,7 @@ Ping Ultrasonic Sensor:
 |Range|2-3|cm-m|
 |No. of I/O pins|1|
 
-IMU: GY-85 9 DOF
+**IMU: GY-85 9 DOF**
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -22,7 +22,7 @@ IMU: GY-85 9 DOF
 |Magnetic Field Sensor|3 Axis|
 |No. of I/O pins|4|
 
-Motor:
+**Motor:**
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -32,7 +32,7 @@ Motor:
 |Current|
 |Power|
 
-Motor Driver:
+**Motor Driver:**
 
 |Parameters|Values|Units|
 |----------|------|-----|
