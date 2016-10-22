@@ -21,3 +21,4 @@
 |17. |Memory| | 1GB |
 |18. |Motor Current| A | 40 A per motor |
 |19. |Number of channels| | 2-channel|
+![Uploaing Function Deformation(1).png]()
