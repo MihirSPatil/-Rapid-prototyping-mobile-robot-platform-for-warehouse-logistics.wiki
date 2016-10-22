@@ -2,7 +2,7 @@
 
 #### Software
 
-###### Robot operating system(ROS):
+>###### Robot operating system(ROS):
 
 The Robot Operating System (ROS) is a flexible framework for writing robot software. It is a collection of tools, libraries, and conventions that aim to simplify the task of creating complex and robust robot behavior across a wide variety of robotic platforms.
 
@@ -44,6 +44,7 @@ In addition to the core middleware components, ROS provides common robot-specifi
 *Integration with other libraries:*
 
  ROS provides seamless integration with following libraries
+
 1.Gazebo
 
 2.OpenCV
@@ -58,18 +59,20 @@ In addition to the core middleware components, ROS provides common robot-specifi
 
 #### Hardware
 
+* Single Board Computer
+
 * Orange Pi PC
 
-*   NVIDIA Tegra Apalis
+* NVIDIA Tegra Apalis
 
-*   Mini ITX mother board
+* Mini ITX Motherboard
 
-*   NVIDIA Tegra Colibri
+* NVIDIA Tegra Colibri
 
-*   Intel joule
+* Intel joule
 
-*   Intel NUC
+* Intel NUC
 
-*   Wandboard 
+* Wandboard 
 
 
