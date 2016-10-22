@@ -2,7 +2,7 @@
 
 #### Software
 
->###### Robot operating system(ROS):
+>###### 1.Robot operating system(ROS):
 
 The Robot Operating System (ROS) is a flexible framework for writing robot software. It is a collection of tools, libraries, and conventions that aim to simplify the task of creating complex and robust robot behavior across a wide variety of robotic platforms.
 
@@ -59,25 +59,25 @@ In addition to the core middleware components, ROS provides common robot-specifi
 
 #### Hardware
 
->######* Single Board Computer:
+>###### 1.Single Board Computer:
 
  A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
 
 
-######## 1. Orange Pi PC:
+###### 1.Orange Pi PC:
 
 It’s an open-source single-board computer. It can run Android 4.4, Ubuntu, Debian, Rasberry Pi
 Image, as well as the Banana Pi Image. It uses the AllWinner H3 SoC, and has 1GB DDR3 SDRAM.
 
-NVIDIA Tegra Apalis
+#### 2.NVIDIA Tegra Apalis
 
-Mini ITX Motherboard
+#### 3.Mini ITX Motherboard
 
-NVIDIA Tegra Colibri
+#### 4.NVIDIA Tegra Colibri
 
-Intel joule
+#### 5.Intel joule
 
-Intel NUC
+#### 6.Intel NUC
 
 Wandboard 
 
