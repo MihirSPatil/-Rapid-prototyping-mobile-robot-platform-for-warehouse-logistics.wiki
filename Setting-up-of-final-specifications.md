@@ -10,3 +10,16 @@ Ping Ultrasonic Sensor:
 |Current|30-35|mA|
 |Range|2-3|cm-m|
 |No. of I/O pins|1|
+
+IMU: GY-85 9 DOF
+
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Operating Voltage|3-5|v|
+|Communication|I2C|
+|Gyro|3 Axis|
+|Accelerometer|3 Axis|
+|Magnetic Field Sensor|3 Axis|
+|No. of I/O pins|4|
+
