@@ -86,9 +86,13 @@ Variety of Single-board computers are:
 It’s an open-source single-board computer. It can run Android 4.4, Ubuntu, Debian, Rasberry Pi
 Image, as well as the Banana Pi Image. It uses the AllWinner H3 SoC, and has 1GB DDR3 SDRAM.
 
-###### 2.Intel joule
+###### 2.Intel joule:
 
-###### 3.Intel NUC
+Intel Joule is a high performance system-on-module (SOM) in a tiny, low-power package thus making it ideal for computer vision, robotics, drones, industrial IoT, VR, AR, micro-servers and other applications that require high-end edge computing.
+
+###### 3.Intel NUC:
+
+Next Unit of Computing (NUC) is a small-form-factor personal computer designed by Intel. Its first generation is based on the Sandy Bridge Celeron CPU. Its second-generation central processing unit (CPU) is based on the Ivy Bridge Core i3 and Core i5 processors.
 
 ###### 4.Raspberry pi:
 
