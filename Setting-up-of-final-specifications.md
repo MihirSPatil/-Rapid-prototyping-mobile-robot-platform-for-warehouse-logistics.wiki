@@ -56,6 +56,7 @@
 **Battery Sensors:**
 
 Voltage sensor
+
 Current sensor:
 
 |Parameters|Values|Units|
