@@ -2,7 +2,7 @@
 
 >## Software
 
-#### 1.Robot operating system(ROS):
+#### 1. Robot operating system(ROS):
 
 The Robot Operating System (ROS) is a flexible framework for writing robot software. It is a collection of tools, libraries, and conventions that aim to simplify the task of creating complex and robust robot behavior across a wide variety of robotic platforms.
 
@@ -36,9 +36,8 @@ Here are just a few of the robot-specific capabilities that ROS provides:
 * Diagnostics 
 
 * Pose Estimation 
-
 * Localization
-*  
+
 * Mapping 
 
 * Navigation
@@ -47,17 +46,17 @@ Here are just a few of the robot-specific capabilities that ROS provides:
 
 ROS provides seamless integration with following libraries
 
-1.Gazebo
+1. Gazebo
 
-2.OpenCV
+2. OpenCV
 
-3.Point cloud library
+3. Point cloud library
 
-4.MoveIt
+4. MoveIt
 
-5.ROS industrial.
+5. ROS industrial.
 
->#### 2.MRDS:
+>#### 2. MRDS:
 
 Microsoft Robotics Developer Studio is a new project supporting the development of multi -
 robot systems. It is a powerful tool, through the use of modern communication technologies
@@ -65,8 +64,8 @@ and simulation environment based on NVIDIA PhysX technology Buckhaults (2009). T
 MRDS supports building multi - robot systems. In addition, MRDS offers easy HMI design
 for web browsers.
 
->#### 3.CoRoBa
-
+>#### 3. CoRoBa
+ 
 Architecture CoRoBa (Controlling Robots with CORBA) is organizing a mobile robot control
 system or a multi - robot system into three basic types of modules: SENSOR, PROCESSOR,
 ACTUATOR, where SENSOR is responsible for collecting data from the sensors, PROCESSOR
@@ -78,7 +77,7 @@ CORBA is independent from programming language or operating system Colon (2006).
 
 >## Hardware
 
-#### 1.Single-Board Computer:
+#### 1. Single-Board Computer:
 
 A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
 
