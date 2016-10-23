@@ -44,3 +44,11 @@
 |Communication|
 |Reverse voltage protection|yes|
 
+**Wheel Encoder: If required**
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|No. of Sensors|4|
+|Operational Voltage|3-5|v|
+|Resolution|
+|No. of pins|4|
