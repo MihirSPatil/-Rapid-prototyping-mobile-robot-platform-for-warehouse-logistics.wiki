@@ -42,4 +42,5 @@
 |Output Current|
 |Input Current|
 |Communication|
-|Reverse voltage protection|
+|Reverse voltage protection|yes|
+
