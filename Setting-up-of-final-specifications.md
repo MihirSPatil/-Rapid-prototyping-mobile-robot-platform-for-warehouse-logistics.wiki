@@ -59,7 +59,8 @@ Current sensor:
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|No. of Sensors|4|
+|Measuring Current Range|-50 to 50|A|
 |Continuous Operational Voltage|5|V|
+|Peak Voltage|upto 500|V|
 |Sensitivity|40|mV/A|
 |No. of pins|3|
