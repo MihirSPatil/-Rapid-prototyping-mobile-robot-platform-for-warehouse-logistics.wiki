@@ -111,6 +111,7 @@ PolyFuse
 |Logical Level Current|16|mA|
 
 
+
 >###Mechanical Specifications:
 
 |Parameters|Values|Units|
@@ -128,6 +129,7 @@ PolyFuse
 |Length of Timer Belt|
 |Distance b/w Two Axial Shafts|
 |Distance b/w Driver Shaft & Driven Shaft|
+
 
 >###Battery:
 
