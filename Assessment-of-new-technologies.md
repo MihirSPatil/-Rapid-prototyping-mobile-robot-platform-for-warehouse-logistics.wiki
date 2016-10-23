@@ -2,7 +2,7 @@
 
 >## Software
 
->#### 1.Robot operating system(ROS):
+#### 1.Robot operating system(ROS):
 
 The Robot Operating System (ROS) is a flexible framework for writing robot software. It is a collection of tools, libraries, and conventions that aim to simplify the task of creating complex and robust robot behavior across a wide variety of robotic platforms.
 
@@ -12,38 +12,40 @@ The Robot Operating System (ROS) is a flexible framework for writing robot softw
 At the lowest level, ROS offers a message passing interface that provides inter-process communication and is commonly referred to as a middleware.
 The ROS middleware provides these facilities:
 
-•publish/subscribe anonymous message passing
- 
-•recording and playback of messages
- 
-•request/response remote procedure calls 
+* publish/subscribe anonymous message passing
 
-•distributed parameter system 
+* recording and playback of messages
+*  
+* request/response remote procedure calls 
+
+* distributed parameter system 
 
 *Robot-Specific Features:*
 
-In addition to the core middleware components, ROS provides common robot-specific libraries and tools that will get your robot up and running quickly. Here are just a few of the robot-specific capabilities that ROS provides:
-•Standard Message Definitions for Robots 
+In addition to the core middleware components, ROS provides common robot-specific libraries and tools that will get your robot up and running quickly. 
+Here are just a few of the robot-specific capabilities that ROS provides:
 
-•Robot Geometry Library 
+* Standard Message Definitions for Robots 
 
-•Robot Description Language 
+* Robot Geometry Library 
 
-•Preemptable Remote Procedure Calls 
+* Robot Description Language 
 
-•Diagnostics 
+* Preemptable Remote Procedure Calls 
 
-•Pose Estimation 
+* Diagnostics 
 
-•Localization
- 
-•Mapping 
+* Pose Estimation 
 
-•Navigation
+* Localization
+*  
+* Mapping 
+
+* Navigation
  
 *Integration with other libraries:*
 
- ROS provides seamless integration with following libraries
+ROS provides seamless integration with following libraries
 
 1.Gazebo
 
@@ -76,29 +78,30 @@ CORBA is independent from programming language or operating system Colon (2006).
 
 >## Hardware
 
->#### 1.Single-Board Computer:
+#### 1.Single-Board Computer:
 
- A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
+A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
+
 Variety of Single-board computers are:
 
-###### 1.Orange Pi PC:
+###### 1. Orange Pi PC:
 
 It’s an open-source single-board computer. It can run Android 4.4, Ubuntu, Debian, Rasberry Pi
 Image, as well as the Banana Pi Image. It uses the AllWinner H3 SoC, and has 1GB DDR3 SDRAM.
 
-###### 2.Intel joule:
+###### 2. Intel joule:
 
 Intel Joule is a high performance system-on-module (SOM) in a tiny, low-power package thus making it ideal for computer vision, robotics, drones, industrial IoT, VR, AR, micro-servers and other applications that require high-end edge computing.
 
-###### 3.Intel NUC:
+###### 3. Intel NUC:
 
 Next Unit of Computing (NUC) is a small-form-factor personal computer designed by Intel. Its first generation is based on the Sandy Bridge Celeron CPU. Its second-generation central processing unit (CPU) is based on the Ivy Bridge Core i3 and Core i5 processors.
 
-###### 4.Raspberry pi:
+###### 4. Raspberry pi:
 
 The Raspberry Pi is a series of credit card-sized single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote the teaching of basic computer science in schools and developing countries.
 
-###### 5.Wandboard: 
+###### 5. Wand-board: 
 
 The Wandboard is a low cost board based on the i.MX6 multicore ARM Cortex-A9 family of processors. In consists of a core module based on the EDM standard and a simple to extend baseboard.
 
@@ -120,7 +123,7 @@ The Colibri ARM Family consists of SODIMM sized Computer on Modules. The family 
 
 >## Wheel control mechanism
 
->#### Skid steer drive:
+#### Skid steer drive:
 
 Skid steering is a driving mechanism implemented on vehicles with either tracks or wheels which uses differential drive concept.
 
