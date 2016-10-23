@@ -8,7 +8,7 @@
 |----------|------|-----|
 |Operating Voltage|5|V|
 |Current|30-35|mA|
-|Range|2-3|cm-m|
+|Range|0.2-3|m|
 |No. of I/O pins|1|
 
 **IMU: GY-85 9 DOF**
