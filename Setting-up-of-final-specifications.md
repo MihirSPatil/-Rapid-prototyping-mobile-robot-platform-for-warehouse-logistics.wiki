@@ -55,6 +55,7 @@
 
 **Battery Sensors:**
 
+Voltage sensor
 Current sensor:
 
 |Parameters|Values|Units|
@@ -65,7 +66,7 @@ Current sensor:
 |Sensitivity|40|mV/A|
 |No. of pins|3|
 
-Voltage sensor
+
 
 **Indicators:**
 
