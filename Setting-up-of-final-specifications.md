@@ -95,7 +95,7 @@ PolyFuse
 |Payload|
 |Clearance|
 |Angle of Inclination|15|degree|
-|Wheel Radius|
+|Wheel Radius|127|mm|
 |Axial Shaft Radius|
 |Axial Shaft Length|
 |Timer Pulley Radius|
