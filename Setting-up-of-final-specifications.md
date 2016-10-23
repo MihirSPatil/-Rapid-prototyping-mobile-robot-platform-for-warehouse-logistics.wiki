@@ -50,7 +50,7 @@
 |----------|------|-----|
 |No. of Sensors|4|
 |Operational Voltage|3-5|V|
-|Resolution|
+|[Resolution](http://www.ni.com/tutorial/7109/en/)|3.6|degree|
 |No. of pins|4|
 
 **Battery Sensors:**
