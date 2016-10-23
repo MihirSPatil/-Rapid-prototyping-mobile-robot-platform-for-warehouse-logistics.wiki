@@ -134,6 +134,18 @@ This method engages one side of the wheels and turning is done by generating dif
 In differentially driven robot, there is a castor which balances the robot and in Skid Steer drive, the castor is replaced with two driving wheels. Suppose robot need to turn left; then the right wheels are driven forward and the left wheels are driven backward until the robot turns right. If the drive continuous in the same way, then the robot will have   360° turn with almost 0 radius. Suppose if there are four wheels attached on each side, then the front and rear wheels rotate more and the center wheels almost skid to turn. Thus the name Skid steer.
 
 
+>## Communication Protocols
+
+>#### 1. USB
+
+USB (Universal Serial Bus) , is an industry standard developed in the mid-1990s that defines the cables, connectors and communications protocols used in a bus for connection, communication, and power supply between computers and electronic devices.
+
+USB has effectively replaced a variety of earlier interfaces, such as parallel ports, as well as separate power chargers for portable devices.
+
+>#### 2.Ethernet
+
+
+
 
 
 
