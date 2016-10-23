@@ -6,7 +6,7 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Operating Voltage|5|v|
+|Operating Voltage|5|V|
 |Current|30-35|mA|
 |Range|2-3|cm-m|
 |No. of I/O pins|1|
@@ -15,7 +15,7 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Operating Voltage|3-5|v|
+|Operating Voltage|3-5|V|
 |Communication|I2C|
 |Gyro|3 Axis|
 |Accelerometer|3 Axis|
@@ -49,6 +49,17 @@
 |Parameters|Values|Units|
 |----------|------|-----|
 |No. of Sensors|4|
-|Operational Voltage|3-5|v|
+|Operational Voltage|3-5|V|
 |Resolution|
 |No. of pins|4|
+
+**Battery Sensors:**
+
+Current sensor:
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|No. of Sensors|4|
+|Continuous Operational Voltage|5|V|
+|Sensitivity|40|mV/A|
+|No. of pins|3|
