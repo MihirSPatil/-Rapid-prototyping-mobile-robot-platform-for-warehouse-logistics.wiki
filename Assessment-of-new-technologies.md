@@ -118,5 +118,15 @@ Mini-ITX boards can often be used in cases designed for ATX, micro-ATX and other
 The Colibri ARM Family consists of SODIMM sized Computer on Modules. The family offers miniaturized modules based on NVIDIA® Tegra™, NXP®/Freescale Vybrid™, NXP®/Freescale i.MX 6, NXP®/Freescale i.MX 7 and Marvell® PXA™ SoCs. All these modules are pin-compatible, and thus ensures scalability of the application developed on them. The Colibri family delivers cost-performance optimized designs. An extensive range of Colibri compatible Carrier Boards and Accessories, such as LVDS Converters and Displays,are also available for easy product development based on Colibri ARM Family modules. Windows Embedded Compact, Embedded Linux and Android support is available for these modules.
 
 
+>## Wheel control mechanism
+
+>#### Skid steer drive:
+
+Skid steering is another driving mechanism implemented on vehicles with either tracks or wheels which uses differential drive concept.
+This method engages one side of the wheels and turning is done by generating differential velocity at opposite side of a vehicle as the wheels in the vehicle are non-steerable.
+In differentially driven robot, there is a castor which balances the robot and in Skid Steer drive, the castor is replaced with two driving wheels. Suppose robot need to turn left; then the right wheels are driven forward and the left wheels are driven backward until the robot turns right. If the drive continuous in the same way, then the robot will have   360° turn with almost 0 radius. Suppose if there are four wheels attached on each side, then the front and rear wheels rotate more and the center wheels almost skid to turn. Thus the name Skid steer.
+
+
+
 
 
