@@ -104,5 +104,11 @@ PolyFuse
 |Distance b/w Two Axial Shafts|
 |Distance b/w Driver Shaft & Driven Shaft|
 
+>###Battery:
 
-
+|Parameters|Values|Units|
+|----------|------|-----|
+|Voltage||V|
+|Current|
+|No. of Cells|
+|Current per Hour|
