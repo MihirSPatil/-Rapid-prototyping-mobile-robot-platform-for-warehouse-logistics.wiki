@@ -68,7 +68,6 @@ Current sensor:
 |No. of pins|3|
 
 
-
 **Indicators:**
 
 Buzzer:
@@ -87,7 +86,6 @@ Emergency Switch: **24 V & 12 V**
 Emergency Stop: **Software**
 
 PolyFuse
-
 
 
 |Parameters|Values|Units|
