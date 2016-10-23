@@ -144,6 +144,13 @@ USB has effectively replaced a variety of earlier interfaces, such as parallel p
 
 >#### 2.Ethernet
 
+Ethernet is a broadcast protocol.
+* Any signal can be received by all hosts.
+* Switching enables individual hosts to communicate.
+
+Systems communicating over Ethernet divide a stream of data into shorter pieces called frames. Each frame contains source and destination addresses, and error-checking data so that damaged frames can be detected and discarded; most often, higher-layer protocols trigger retransmission of lost frames.
+
+
 
 
 
