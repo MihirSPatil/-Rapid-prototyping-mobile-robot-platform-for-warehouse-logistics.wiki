@@ -24,7 +24,8 @@ At the lowest level, ROS offers a message passing interface that provides inter-
 **Robot-Specific Features:**
 
 In addition to the core middleware components, ROS provides common robot-specific libraries and tools that will get your robot up and running quickly. 
-Here are just a few of the robot-specific capabilities that ROS provides:
+
+**Here are just a few of the robot-specific capabilities that ROS provides:**
 
 * Standard Message Definitions for Robots 
 
@@ -79,7 +80,7 @@ CORBA is independent from programming language or operating system Colon (2006).
 
 >## Hardware
 
-#### 1. Single-Board Computer
+#### Single-Board Computer
 
 A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
 
