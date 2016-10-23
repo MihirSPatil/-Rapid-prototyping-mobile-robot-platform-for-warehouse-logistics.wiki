@@ -81,7 +81,9 @@ Buzzer:
 **Safety:**
 
 Emergency Switch: **24 V & 12 V**
+
 Emergency Stop : **Code**
+
 PolyFuse
 
 
