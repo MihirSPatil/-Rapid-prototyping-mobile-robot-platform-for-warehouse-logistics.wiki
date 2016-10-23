@@ -88,6 +88,30 @@ Emergency Stop: **Software**
 
 PolyFuse
 
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|RAM|1|GB|
+|Processor|ARM Cortex-A53|
+|Precessor Speed|1.2|GHz|
+|GPU|Broadcom VideoCore IV|
+|GPIO|40|
+|Storage|Micro SD|
+|Connectivity|10/100 Ethernet|
+|WIFI|802.11n|
+|Bluetooth|
+|HDMI|1|
+|3.5 Audio-Video Jack|1|
+|USB 2.0|4|
+|Ethernet|1|
+|Camera Serial Interface(CSI)|1|
+|Display Serial Interface(DSI)|1|
+|OS|
+|Operational Votlage|5|V|
+|Operational Current|0.7-1|A|
+|Logical Level Current|16|mA|
+
+
 >###Mechanical Specifications:
 
 |Parameters|Values|Units|
