@@ -107,6 +107,7 @@ The Raspberry Pi is a series of credit card-sized single-board computers develop
 
 The Wandboard is a low cost board based on the i.MX6 multicore ARM Cortex-A9 family of processors. In consists of a core module based on the EDM standard and a simple to extend baseboard.
 
+#### System On Chip(SOC):
 
 >#### 6. NVIDIA Tegra Apalis:
 
