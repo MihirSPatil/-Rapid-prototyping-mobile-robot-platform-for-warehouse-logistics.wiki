@@ -125,9 +125,10 @@ Mini-ITX is a low-power motherboard, developed by VIA Technologies in 2001. They
 Mini-ITX boards can often be used in cases designed for ATX, micro-ATX and other ATX variants if desired.
 
 
+
 >## Wheel control mechanism
 
-#### Skid steer drive:
+>#### Skid steer drive:
 
 Skid steering is a driving mechanism implemented on vehicles with either tracks or wheels which uses differential drive concept.
 
