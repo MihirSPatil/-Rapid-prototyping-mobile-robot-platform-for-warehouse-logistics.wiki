@@ -109,6 +109,6 @@ PolyFuse
 |Parameters|Values|Units|
 |----------|------|-----|
 |Voltage||V|
-|Current|
+|Current||A|
 |No. of Cells|
-|Current per Hour|
+|Current per Hour||mAH
