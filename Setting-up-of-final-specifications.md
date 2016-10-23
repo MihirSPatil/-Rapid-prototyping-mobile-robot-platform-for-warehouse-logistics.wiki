@@ -89,6 +89,7 @@ Emergency Stop: **Software**
 PolyFuse
 
 
+
 |Parameters|Values|Units|
 |----------|------|-----|
 |RAM|1|GB|
