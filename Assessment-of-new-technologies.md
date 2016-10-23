@@ -101,6 +101,8 @@ The Wandboard is a low cost board based on the i.MX6 multicore ARM Cortex-A9 fam
 
 >#### NVIDIA Tegra Apalis:
 
+Apalis is a Computer on Module architecture that aims at seamlessly complementing the existing Colibri ARM family. Apalis comes with a wide range of new and exciting features, ensuring customers can develop the most advanced, robust products with minimum overhead and risk. Apalis supports a wide variety of industry standard interfaces, while at the same time providing advanced multimedia and high speed connectivity making it suitable for an almost unlimited number of applications.
+
 >#### Mini ITX Motherboard:
 
 Mini-ITX is a low-power motherboard, developed by VIA Technologies in 2001. They are commonly used in small-configured computer systems.
@@ -109,8 +111,7 @@ Mini-ITX boards can often be used in cases designed for ATX, micro-ATX and other
 
 >#### NVIDIA Tegra Colibri:
 
-The Colibri T20 is a SODIMM sized computer module based on the NVIDIA© Tegra 2 embedded system-on-a-chip. The Cortex A9 dual core CPU peaks at 1 GHz. The module delivers high CPU and graphic performance with minimum power consumption. The module also meets stringent industrial temperature range.
-The integrated NVIDIA Graphics enables visually rich, smooth and fast user interfaces.
+The Colibri ARM Family consists of SODIMM sized Computer on Modules. The family offers miniaturized modules based on NVIDIA® Tegra™, NXP®/Freescale Vybrid™, NXP®/Freescale i.MX 6, NXP®/Freescale i.MX 7 and Marvell® PXA™ SoCs. All these modules are pin-compatible, and thus ensures scalability of the application developed on them. The Colibri family delivers cost-performance optimized designs. An extensive range of Colibri compatible Carrier Boards and Accessories, such as LVDS Converters and Displays,are also available for easy product development based on Colibri ARM Family modules. Windows Embedded Compact, Embedded Linux and Android support is available for these modules.
 
 
 
