@@ -66,3 +66,22 @@ Current sensor:
 |No. of pins|3|
 
 Voltage sensor
+
+**Indicators:**
+
+Buzzer:
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Decibels |100|dB|
+|Voltage|12|V|
+|Current|15|mA|
+|No. of pins|2|
+
+**Safety:**
+
+Emergency Switch: **24 V & 12 V**
+Emergency Stop : **Code**
+PolyFuse
+
+
