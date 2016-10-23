@@ -2,7 +2,7 @@
 
 >### Electronic Specifications:
 
-**Ping Ultrasonic Sensor:**
+**Ultrasonic Sensor:**
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -11,7 +11,7 @@
 |Range|0.2-3|m|
 |No. of I/O pins|1|
 
-**IMU: GY-85 9 DOF**
+**IMU**
 
 |Parameters|Values|Units|
 |----------|------|-----|
