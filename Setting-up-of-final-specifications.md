@@ -82,8 +82,27 @@ Buzzer:
 
 Emergency Switch: **24 V & 12 V**
 
-Emergency Stop : **Code**
+Emergency Stop: **Code**
 
 PolyFuse
+
+>###Mechanical Specifications:
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Dimensions|
+|Weight|
+|Payload|
+|Clearance|
+|Angle of Inclination|15|degree|
+|Wheel Radius|
+|Axial Shaft Radius|
+|Axial Shaft Length|
+|Timer Pulley Radius|
+|Driver Shaft Radius|
+|Length of Timer Belt|
+|Distance b/w Two Axial Shafts|
+|Distance b/w Driver Shaft & Driven Shaft|
+
 
 
