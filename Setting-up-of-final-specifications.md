@@ -1,5 +1,6 @@
 ## Final Specifications
 
+
 >### Electronic Specifications:
 
 **Ultrasonic Sensor:**
@@ -112,6 +113,7 @@ PolyFuse
 
 
 
+
 >###Mechanical Specifications:
 
 |Parameters|Values|Units|
@@ -129,6 +131,7 @@ PolyFuse
 |Length of Timer Belt|
 |Distance b/w Two Axial Shafts|
 |Distance b/w Driver Shaft & Driven Shaft|
+
 
 
 >###Battery:
