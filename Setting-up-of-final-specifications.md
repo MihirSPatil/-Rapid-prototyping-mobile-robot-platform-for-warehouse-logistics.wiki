@@ -1,7 +1,7 @@
 ## Final Specifications
 
-
 >### Electronic Specifications:
+
 
 **Ultrasonic Sensor:**
 
@@ -111,10 +111,8 @@ PolyFuse
 |Operational Current|0.7-1|A|
 |Logical Level Current|16|mA|
 
-
-
-
 >###Mechanical Specifications:
+
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -132,9 +130,8 @@ PolyFuse
 |Distance b/w Two Axial Shafts|
 |Distance b/w Driver Shaft & Driven Shaft|
 
-
-
 >###Battery:
+
 
 |Parameters|Values|Units|
 |----------|------|-----|
