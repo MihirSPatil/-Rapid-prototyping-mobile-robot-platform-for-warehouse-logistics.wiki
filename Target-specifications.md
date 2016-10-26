@@ -25,3 +25,4 @@
 |17. |Memory| | 1GB |
 |18. |Motor Current| A | 40 A per motor |
 |19. |Number of channels| | 2-channel|
+|20. |Required GPIO pins||27|
