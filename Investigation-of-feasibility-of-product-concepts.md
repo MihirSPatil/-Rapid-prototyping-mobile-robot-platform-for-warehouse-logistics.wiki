@@ -22,3 +22,16 @@
 > ## Selected Concept
 
 ![conceptual design 5](https://cloud.githubusercontent.com/assets/22140959/19607166/9d39e4e8-97e5-11e6-9597-aab49c13a0ea.png)
+
+
+Alternatives→|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|Concept 5|
+-------------------------------|---------|-------------|-------------|-------------|
+**Design Criteria ↓**|||||
+Safety|0.18|8/1.44|7/1.26|8/1.44|
+Easy of use|0.07|8/0.56|8/0.56|5/0.35|
+Durability|0.08|7/0.56|7/0.56|7/0.56|
+Performance|0.15|8/1.2|7/1.05|7/1.05|
+Cost|0.04|9/0.36|9/0.36|5/0.2|
+Reliability|0.05|8/0.40|7/0.35|8/0.40|
+Maintenance|0.10|5/0.5|6/0.6|6/0.6|
+Sum|1.00|7.45|6.88|6.81
