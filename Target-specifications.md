@@ -18,11 +18,10 @@
 |10. |Gyro| | 3-Axis |
 |11. |Magnetometer| | 3-Axis |
 |12. |Accelerometer| | 3-Axis |
-|13. |USB 3.0| | 2 |
+|13. |USB| | 4 |
 |14. |Ethernet| | 1 |
-|15. |USB 2.0| | 2 |
-|16. |HDMI| | 1 |
-|17. |Memory| | 1GB |
-|18. |Motor Current| A | 40 A per motor |
-|19. |Number of channels| | 2-channel|
-|20. |Required GPIO pins||27|
+|15. |HDMI| | 1 |
+|16. |Memory| | 1GB |
+|17. |Motor Current| A | 40 A per motor |
+|18. |Number of channels| | 2-channel|
+|29. |Required GPIO pins| |27|
