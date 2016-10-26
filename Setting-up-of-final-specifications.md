@@ -27,11 +27,14 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Torque|
-|RPM|
-|Voltage|
-|Current|
-|Power|
+|Rated Torque|255|Kg-cm|
+|Rated speed|94|rpm|
+|No load speed|108|rpm|
+|Gearbox breaking torque|200|Kg-cm| 
+|Voltage|18|VDC|
+|NO load current|2.7|Amps|
+|Rated current|18.7|Amps|
+|Power|250|W|
 
 **Motor Driver:**
 
