@@ -1,6 +1,6 @@
 # Product Architecture
 
-![product_architecture_12](https://cloud.githubusercontent.com/assets/22573806/19626335/d94eb446-994c-11e6-99b0-2bd0b04bc333.png)
+![product_architecture_13](https://cloud.githubusercontent.com/assets/22573806/19713254/23608066-9b62-11e6-8ad8-fa09e01d42ca.png)
 
 # Product Platform
 ## [ROS] (http://www.ros.org/about-ros/)
