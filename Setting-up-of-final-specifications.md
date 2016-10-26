@@ -12,7 +12,7 @@
 |Range|0.2-3|m|
 |No. of I/O pins|1|
 
-**IMU**
+**IMU:**
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -60,7 +60,7 @@
 
 **Battery Sensors:**
 
-Voltage sensor
+Voltage sensor:
 
 Current sensor:
 
@@ -90,7 +90,7 @@ Emergency Switch: **24 V & 12 V**
 
 Emergency Stop: **Software**
 
-PolyFuse
+PolyFuse 5 Amps
 
 
 |Parameters|Values|Units|
@@ -143,3 +143,9 @@ PolyFuse
 |Current||A|
 |No. of Cells|
 |Current per Hour||mAH
+
+##Single Board Computer Comparison :
+### Raspberry Pi 3:
+### Odroid C2:
+### Orange Pi Plus:
+### Pine A64:
