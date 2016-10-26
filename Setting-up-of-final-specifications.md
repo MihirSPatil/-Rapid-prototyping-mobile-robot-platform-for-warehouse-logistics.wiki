@@ -44,7 +44,7 @@
 |Input Current|
 |Communication|
 |Reverse voltage protection|yes|
-
+|No. of I/O pins|8|
 **Wheel Encoder: If required**
 
 |Parameters|Values|Units|
