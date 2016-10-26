@@ -35,6 +35,7 @@
 |NO load current|2.7|Amps|
 |Rated current|18.7|Amps|
 |Power|250|W|
+|Stall current|130|Amps|
 
 **Motor Driver:**
 
