@@ -1,5 +1,5 @@
-
-### Phase 1: Planning
+#Index
+### Planning
 1. [Mission statement](Mission statement)
 1. [Articulation of market opportunity](Articulation of market opportunity)
 1. [Market segments](Market segments)
@@ -9,7 +9,7 @@
 1. [Setting supply chain constraints](Setting supply chain constraints)
 
 
-### Phase 2: Concept development
+### Concept development
 2. [Customer needs](Customer needs)
 2. [Identification of lead users](Identification of lead users)
 2. [Identification of competitive product ](Identification of competitive product)
@@ -22,7 +22,7 @@
 2. [Assessment of production feasibility](Assessment of production feasibility)
 
 
-### Phase 3: System-level design
+### System-level design
 3. [Develop plan for production options and extended product family if required](Develop plan for production options and extended product family if required)
 3. [Generate alternative product architectures](Generate alternative product architectures)
 3. [Define major subsystems and interfaces](Define major subsystems and interfaces)
@@ -32,7 +32,7 @@
 3. [Define final assembly scheme](Define final assembly scheme)
 
 
-### Phase 4: Detailed design
+### Detailed design
 4. [Develop marketing plan](Develop marketing plan)
 4. [Design for X](Design for X)
 4. [Define part geometry](Define part geometry)
