@@ -144,8 +144,7 @@ PolyFuse 5 Amps
 |No. of Cells|
 |Current per Hour||mAH
 
-##Single Board Computer Comparison :
->###Raspberry Pi 3:
->###Odroid C2:
->###Orange Pi Plus:
->###Pine A64:
+>##Single Board Computer Comparison :
+###Raspberry Pi 3:
+###Odroid C2:
+###Orange Pi Plus:
