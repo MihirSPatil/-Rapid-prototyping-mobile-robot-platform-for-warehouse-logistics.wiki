@@ -8,4 +8,4 @@
 ## 3. Industries 
 * Logistics.
 * Agricultural Industries.
-* Monitoring and Security.  
+  
