@@ -149,3 +149,17 @@ PolyFuse 5 Amps
 
 |Parameters|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
 |-----|-----|----|-----|
+|GPIOs||||
+|Communication Protocols||||
+|USB Ports||||
+|Processor Speed||||
+|Base Architecture||||
+|RAM||||
+|On-Board Storage||||
+|Voltage Required||||
+|Current Required||||
+|ROS Version Compatibility||||
+|Developer Community Support||||
+|Size||||
+|Cost||||
+|Weight||||
