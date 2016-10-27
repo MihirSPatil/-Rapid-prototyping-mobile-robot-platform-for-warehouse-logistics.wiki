@@ -145,5 +145,5 @@ PolyFuse 5 Amps
 |Current per Hour||mAH
 
 >##Single Board Computer Comparison :
-| |Raspberry Pi 3|Orange Pi Plus|ODROID C2|
+|Parameter|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
 |-----|-----|----|-----|
