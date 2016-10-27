@@ -147,5 +147,5 @@ PolyFuse 5 Amps
 >##Single Board Computer Comparison :
 
 
-|Parameter|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
+|Parameters|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
 |-----|-----|----|-----|
