@@ -163,3 +163,6 @@ PolyFuse 5 Amps
 |Size||||
 |Cost||||
 |Weight||||
+|Lead Time||||
+|Performance charts||||
+####References :
