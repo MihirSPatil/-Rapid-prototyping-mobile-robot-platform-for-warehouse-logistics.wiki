@@ -112,7 +112,7 @@ PolyFuse 5 Amps
 |Display Serial Interface(DSI)|1|
 |OS|
 |Operational Votlage|5|V|
-|Operational Current|2.5|A|
+|Operational Current|1.5 - 2.5|A|
 |Logical Level Current|16|mA|
 
 >###Mechanical Specifications:
