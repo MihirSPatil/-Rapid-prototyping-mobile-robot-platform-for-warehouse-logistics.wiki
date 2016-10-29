@@ -1,6 +1,6 @@
 ## Customer Needs 
 |No.|Requirements|Wish\Demand|Priority|
-|---|----------------------------------|-----------|-----|
+|---|-----|-----------|-----|
 |1. |Product should be easy to operate.| Demand | 8 |
 |2. |It should be a well documented product.| Demand | 7 |
 |3. |It should be easy to integrate with **Existing** and **Upcoming** technologies.| Wish | 8 |
