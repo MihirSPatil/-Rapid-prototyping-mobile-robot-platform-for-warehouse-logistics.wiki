@@ -6,8 +6,7 @@ for application intensive processing like 2-D mapping, SLAM, overall supervisory
 >Middle control level consists of one BCM2837 and BCM43438 wireless combo chip 
 responsible for communication with operator. Operator-robot
 communication could be through Ethernet cable or wireless.
-
->Lowest, as SBC has 40 GPIO pins which can control the communication with motor drivers of
+Lowest, as SBC has 40 GPIO pins which can control the communication with motor drivers of
 traction wheels, acquisition and processing of sensors data
 and battery energy status checking (Aruino may also be used for these processes).
 
