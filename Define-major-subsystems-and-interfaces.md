@@ -30,6 +30,3 @@ odometry information based on robot wheels revolutions.
 robot operation. It is build from LI-PO or Lead Acid batteries. The output characteristics
 are 24V/18Ah & 12v/8Ah. Because of various voltage levels requirements there are used converters to 12V/4A
 and 5V/1-2.5A.
-
-![aero_prealpha](https://cloud.githubusercontent.com/assets/22185876/19829132/c9fef088-9df6-11e6-895d-8785cd3cba6b.jpg)
-
