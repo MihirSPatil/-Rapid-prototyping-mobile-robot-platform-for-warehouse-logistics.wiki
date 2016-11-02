@@ -42,8 +42,7 @@
 |Parameters|Values|Units|
 |----------|------|-----|
 |No. of Channels|2|
-|Operational Voltage|
-|Acceptable Voltage|
+|Voltage|
 |Output Current|
 |Input Current|
 |Communication|
