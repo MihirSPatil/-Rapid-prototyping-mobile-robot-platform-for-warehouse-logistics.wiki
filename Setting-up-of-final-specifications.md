@@ -42,10 +42,10 @@
 |Parameters|Values|Units|
 |----------|------|-----|
 |No. of Channels|2|
-|Voltage|
-|Average Current per motor|
-|Stall Current per motor|
-|Communication|
+|Voltage| 6-30 | V |
+|Average Current per motor| 18 | A |
+|Stall Current per motor| 40 | A |
+|Communication| USB, Bluetooth, I2c |
 |Reverse voltage protection|yes|
 |No. of I/O pins|8|
 **Wheel Encoder: If required**
@@ -141,7 +141,9 @@ PolyFuse 5 Amps
 |Voltage| 22.2 |V|
 |Discharge current| 66 |A|
 |No. of Cells| 6 |
-|Current per Hour||mAH
+|Battery Capacity| 2200 | mAh |
+|Discharge Rate| 30C |
+|Weight of battery| 371 | grams |
 
 >##Single Board Computer Comparison :
 
