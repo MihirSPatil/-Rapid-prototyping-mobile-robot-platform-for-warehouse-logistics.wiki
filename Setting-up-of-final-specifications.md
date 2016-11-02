@@ -43,8 +43,8 @@
 |----------|------|-----|
 |No. of Channels|2|
 |Voltage|
-|Output Current|
-|Input Current|
+|Average Current per motor|
+|Stall Current per motor|
 |Communication|
 |Reverse voltage protection|yes|
 |No. of I/O pins|8|
