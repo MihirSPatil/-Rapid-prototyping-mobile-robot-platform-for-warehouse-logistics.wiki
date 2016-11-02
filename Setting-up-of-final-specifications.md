@@ -109,7 +109,6 @@ PolyFuse 5 Amps
 |Ethernet|1|
 |Camera Serial Interface(CSI)|1|
 |Display Serial Interface(DSI)|1|
-|OS|
 |Operational Votlage|5|V|
 |Operational Current|1.5 - 2.5|A|
 |Logical Level Current|16|mA|
