@@ -139,9 +139,9 @@ PolyFuse 5 Amps
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Voltage||V|
-|Current||A|
-|No. of Cells|
+|Voltage| 22.2 |V|
+|Discharge current| 66 |A|
+|No. of Cells| 6 |
 |Current per Hour||mAH
 
 >##Single Board Computer Comparison :
