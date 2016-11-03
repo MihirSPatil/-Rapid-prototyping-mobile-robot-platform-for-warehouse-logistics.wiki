@@ -7,3 +7,4 @@
 |5.| Tubular Rods | |
 |6.| Nut & Bolts | |
 |7.| Battery 22.2V 2200mAh | ₹ 4,100| 
+|8.| IMU | |
