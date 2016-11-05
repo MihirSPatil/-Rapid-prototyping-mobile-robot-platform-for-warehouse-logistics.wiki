@@ -92,6 +92,7 @@
 
 * Emergency Stop: 
    >Software
+
    >5 A PolyFuse 
 
 >###Mechanical Specifications:
