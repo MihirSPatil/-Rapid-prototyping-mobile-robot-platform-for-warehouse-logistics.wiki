@@ -91,9 +91,9 @@
 * Emergency Switch: 24 v & 12 v & 5 v
 
 * Emergency Stop: 
-   >Software
+   * >Software
 
-   >5 A PolyFuse 
+   * >5 A PolyFuse 
 
 >###Mechanical Specifications:
 
