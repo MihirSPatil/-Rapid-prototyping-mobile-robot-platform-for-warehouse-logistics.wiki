@@ -146,7 +146,7 @@ PolyFuse 5 Amps
 
 *Compatible With respective ROS Version.
 
-#The Raspberry Pi 3 was the selected Controller for this project. Although it has a lower processing speed than it's competitors, keeping in mind the requirements such as connectivity, cost, lead time, supporting community 
+> ####The Raspberry Pi 3 was the selected Controller for this project. Although it has a lower processing speed than it's competitors, keeping in mind the requirements such as connectivity, cost, lead time, supporting community 
 as well as compatibility with ROS, the Raspberry Pi 3 proves to be a better choice than the competitors. 
 
 ####References :
