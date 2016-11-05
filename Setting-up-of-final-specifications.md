@@ -4,6 +4,7 @@
 
 
 **Ultrasonic Sensor:**
+ >HC-SR04
 
 |Parameters|Values|Units|
 |----------|------|-----|
