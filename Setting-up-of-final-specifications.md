@@ -144,7 +144,7 @@ PolyFuse 5 Amps
 |Lead Time|10 days||14 days|
 |Performance charts||||
 ####References :
-*[http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/](http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/)
-*[http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus](http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus)
-*[http://wiki.ros.org/jade/Installation/UbuntuARM](http://wiki.ros.org/jade/Installation/UbuntuARM)
+* [http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/](http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/)
+* [http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus](http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus)
+* [http://wiki.ros.org/jade/Installation/UbuntuARM](http://wiki.ros.org/jade/Installation/UbuntuARM)
 * [http://www.cnx-software.com/2016/04/02/low-cost-development-boards-linux-benchmarks-raspberry-pi-vs-banana-pi-vs-orange-pi-vs-odroid/](http://www.cnx-software.com/2016/04/02/low-cost-development-boards-linux-benchmarks-raspberry-pi-vs-banana-pi-vs-orange-pi-vs-odroid/)
