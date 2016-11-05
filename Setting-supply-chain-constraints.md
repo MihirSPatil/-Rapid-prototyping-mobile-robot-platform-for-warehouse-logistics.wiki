@@ -2,14 +2,16 @@
 
 #### Hardware
 
+
 Asean hardware
+
 Address:  Madhavapura, Kamaripeth, New Hubli, Hubli-Dharwad, karanataka-580020
 Oriental Hardware
 Address:  chennamma circle, Hubli
 Cauvery Industries
 Address: Near Hosur Circle, Christian colony, kallur Layout, Hubli, Karnataka 580029  
 
-Jkay
+Jkay Hardware
 Address: koppikar road, Hubli
 
 Shree marketing:
