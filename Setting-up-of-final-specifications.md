@@ -1,10 +1,10 @@
-* ## Final Specifications
+ ## Final Specifications
 
 >### Electronic Specifications:
 
 
 **Ultrasonic Sensor:**
- >HC-SR04
+ >Parallax PING
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -14,6 +14,7 @@
 |No. of I/O pins|1|
 
 **IMU:**
+>GY-80
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -25,6 +26,7 @@
 |No. of I/O pins|4|
 
 **Motor:**
+
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -39,6 +41,7 @@
 |Stall current|130|Amps|
 
 **Motor Driver:**
+>T-Rex DAGU 
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -46,9 +49,10 @@
 |Voltage| 6-30 | V |
 |Average Current per motor| 18 | A |
 |Stall Current per motor| 40 | A |
-|Communication| USB, Bluetooth, I2c |
+|Communication| USB, Bluetooth, I2C |
 |Reverse voltage protection|yes|
 |No. of I/O pins|8|
+
 **Wheel Encoder: If required**
 
 |Parameters|Values|Units|
@@ -60,9 +64,7 @@
 
 **Battery Sensors:**
 
-Voltage sensor:
-
-Current sensor:
+* Current sensor:
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -75,7 +77,7 @@ Current sensor:
 
 **Indicators:**
 
-Buzzer:
+* Buzzer:
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -86,11 +88,11 @@ Buzzer:
 
 **Safety:**
 
-Emergency Switch: **24 V & 12 V**
+* Emergency Switch: 24 v & 12 v & 5 v
 
-Emergency Stop: **Software**
-
-PolyFuse 5 Amps
+* Emergency Stop: 
+   >Software
+   >5 A PolyFuse 
 
 >###Mechanical Specifications:
 
@@ -112,6 +114,7 @@ PolyFuse 5 Amps
 |Distance b/w Driver Shaft & Driven Shaft|
 
 >###Battery:
+ >**Type: Li-Po**
 
 
 |Parameters|Values|Units|
