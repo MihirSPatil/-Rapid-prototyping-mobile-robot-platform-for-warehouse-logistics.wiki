@@ -137,10 +137,10 @@ PolyFuse 5 Amps
 |Voltage Required|5V||5v|
 |Current Required||||
 |ROS Version Compatibility||||
-|Developer Community Support|Large|Medium|Small|
+|Developer Community Support|Large|Small|Small|
 |Size||||
-|Cost||||
+|Cost|Rs. 2690||Rs.4000|
 |Weight||||
-|Lead Time||||
+|Lead Time|10 days||14 days|
 |Performance charts||||
 ####References :
