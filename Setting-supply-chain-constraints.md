@@ -2,7 +2,7 @@
 
 #### Hardware
 
-Asian hardware
+Asean hardware
 Address:  Madhavapura, Kamaripeth, New Hubli, Hubli-Dharwad, karanataka-580020
 Oriental Hardware
 Address:  chennamma circle, Hubli
