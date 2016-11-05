@@ -1,6 +1,6 @@
 >## Suppliers For Key Components
 
-| Slno | Components | Cost | links | |
+| Slno | key Components | Cost | links | |
 |------|-----------------|-------------|----------------------------------------------|------------------------------------------|
 |1.| Raspberry pi 3 | ₹ 2,499 | https://goo.gl/rpSzJn | https://goo.gl/VruYBy |
 |2.| T'Rex Robot/Motor Controller | ₹ 5,499 | https://goo.gl/NXMs5n | https://goo.gl/ejEBjH |
@@ -9,3 +9,5 @@
 |5.| Tubular Rods | | JK Hardware | |
 |6.| Nut & Bolts | | Asean Hardware | |
 |7.| Battery 22.2V 2200mAh | ₹ 4,100| https://goo.gl/Hzxlmd | https://goo.gl/D3grDP |
+|8.| Timer Belt | | | |
+|9.| Timer Pulley | | | |
