@@ -144,7 +144,8 @@ PolyFuse 5 Amps
 |Weight|50g|45g|40g|
 |Lead Time|10 days|12 days|14 days|
 
-*Compatible with respective ROS Version.
+*compatible with respective ROS Version.
+
 
 > **The Raspberry Pi 3 was the selected Controller for this project. Although it has a lower processing speed than it's competitors, keeping in mind the requirements such as connectivity, cost, lead time, supporting community 
 as well as compatibility with ROS, the Raspberry Pi 3 proves to be a better choice than the competitors.**
