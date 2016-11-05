@@ -31,14 +31,18 @@ Shree marketing:
 Address: D.N.Sooji Complex, Opp. Jain Temple, Kanchagar Galli, Hubli-Darwad, Karnataka 580028
 
 Jinendra Metals
+
 Address: Eureka Centre, Koppikar road, Hubli
 
 
 #### Electronics:
 
 Prajay Electrotech
+
 Address: U-51.Laxmi Complex, Neeigrin Road, Hubli, Karnataka 580029
-Vishal International
+
+* Vishal International
+
 Address: #6, 1st cross, Near Balepet Circle Kashivishwanatha Temple Street Bangalore, Bengaluru Karnataka 560053
 
 PC Process Private Limited
