@@ -91,28 +91,6 @@ Emergency Stop: **Software**
 
 PolyFuse 5 Amps
 
-
-|Parameters|Values|Units|
-|----------|------|-----|
-|RAM|1|GB|
-|Processor|ARM Cortex-A53|
-|Precessor Speed|1.2|GHz|
-|GPU|Broadcom VideoCore IV|
-|GPIO|40|
-|Storage|Micro SD|
-|Connectivity|10/100 Ethernet|
-|WIFI|802.11n|
-|Bluetooth|
-|HDMI|1|
-|3.5 Audio-Video Jack|1|
-|USB 2.0|4|
-|Ethernet|1|
-|Camera Serial Interface(CSI)|1|
-|Display Serial Interface(DSI)|1|
-|Operational Votlage|5|V|
-|Operational Current|1.5 - 2.5|A|
-|Logical Level Current|16|mA|
-
 >###Mechanical Specifications:
 
 
@@ -149,17 +127,17 @@ PolyFuse 5 Amps
 
 |Parameters|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
 |-----|-----|----|-----|
-|GPIOs|40|||
-|Communication Protocols||||
-|USB Ports||||
-|Processor Speed||||
-|Base Architecture||||
-|RAM||||
+|GPIOs|40||40+7|
+|Communication Protocols|I2C,UART,WI-FI,BLE,SPI,USB||I2C,UART,SPI,USB|
+|USB Ports|4||4|
+|Processor Speed|1.2Ghz||2Ghz|
+|Base Architecture|64-bit||64-bit|
+|RAM|1Gb||2Gb|
 |On-Board Storage||||
-|Voltage Required||||
+|Voltage Required|5V||5v|
 |Current Required||||
 |ROS Version Compatibility||||
-|Developer Community Support||||
+|Developer Community Support|Large|Medium|Small|
 |Size||||
 |Cost||||
 |Weight||||
