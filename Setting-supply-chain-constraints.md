@@ -12,7 +12,7 @@ Oriental Hardware
 Address:  chennamma circle, Hubli
 
 
-Cauvery Industries
+* Cauvery Industries
 Address: Near Hosur Circle, Christian colony, kallur Layout, Hubli, Karnataka 580029  
 
 Jkay Hardware
