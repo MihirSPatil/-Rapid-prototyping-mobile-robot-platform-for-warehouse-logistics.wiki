@@ -127,22 +127,25 @@ PolyFuse 5 Amps
 
 |Parameters|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
 |-----|-----|----|-----|
-|GPIOs|40||40+7|
-|Communication Protocols|I2C,UART,WI-FI,BLE,SPI,USB||I2C,UART,SPI,USB|
-|USB Ports|4||4|
-|Processor Speed|1.2Ghz||2Ghz|
-|Base Architecture|64-bit||64-bit|
-|RAM|1Gb||2Gb|
-|On-Board Storage||||
-|Voltage Required|5V||5v|
-|Current Required||||
-|ROS Version Compatibility||||
+|GPIOs|40|40|40+7|
+|Operating System*| Ubuntu 14.04/16.04,Raspbian|Ubuntu 14.04,Raspbian| Ubuntu 16.04,Android 5.0|
+|Communication Protocols|I2C,UART,WI-FI,BLE,SPI,USB,ETHERNET|I2C,UART,WI-FI,BLE,SPI,USB,ETHERNET|ETHERNET,I2C,UART,SPI,USB|
+|USB Ports|4|4|4|
+|Processor Speed|1.2 Ghz|1.6 Ghz|2 Ghz|
+|Base Architecture|64-bit|64-bit|64-bit|
+|RAM|1 Gb|1 Gb|2 Gb|
+|On-Board Storage|None|8 Gb|None|
+|Voltage Required|5 v|5 v|5 v|
+|Current Required|.8 ~ 2 A|.6 ~ 2 A|.5 ~ 2 A|
+|ROS Version Compatibility|Kinetic,Jade,Turtle|Jade|Jade|
 |Developer Community Support|Large|Small|Small|
-|Size||||
-|Cost|Rs. 2690||Rs.4000|
-|Weight||||
-|Lead Time|10 days||14 days|
-|Performance charts||||
+|Size|85.6mm X 56.5mm|108mm X 60mm||
+|Cost|Rs. 2690|Rs.2829|Rs.4000|
+|Weight|50g|45g|40g|
+|Lead Time|10 days|12 days|14 days|
+
+*Compatible With respective ROS Version.
+
 ####References :
 * [http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/](http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/)
 * [http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus](http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus)
