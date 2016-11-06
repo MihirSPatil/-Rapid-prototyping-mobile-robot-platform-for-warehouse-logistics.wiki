@@ -7,7 +7,7 @@
 |2.| T’Rex Robot/Motor controller | To manufacture a motor controller by including all the required features is very difficult and expensive. And also it will not be that good. And testing the board will consume time.  | This board which includes all required features is available in market at affordable price. | After doing make-buy analysis we decided to buy this controller. |
 |3.| Planetary geared motor | There is no technology and equipment to manufacture an equivalent motor. And it is very complex to manufacture and it is costly. | This motor is available in the market at lower price. | After doing make-buy analysis we decided to buy the motor |
 |4.| Wheels 10inch*4 | | | |
-|5.| Battery 22.2V 2200mAh | | It is a standard battery available in the market at affordable cost. | After doing make-buy analysis we decided to buy this battery. |
+|5.| Battery 22.2V 2200mAh | To manufacture an equivalent battery it will be expensive . | It is a standard battery available in the market at affordable cost. | After doing make-buy analysis we decided to buy this battery. |
 |6.| Ultrasonic sensor | To manufacture an equivalent sensor with same accuracy and precision which is available in the market is difficult. | This sensor is easily available at lower price. | After doing make-buy analysis we decided to buy this sensor. |
 |7.| IMU(GY-80) | To manufacture of an equivalent sensor by including all the components and with high accuracy is very difficult and it is expensive. | This sensor is easily available at lesser price. | After doing make-buy analysis we decided to buy GY-80 module. |
 |8.| Wheel Encoder |
