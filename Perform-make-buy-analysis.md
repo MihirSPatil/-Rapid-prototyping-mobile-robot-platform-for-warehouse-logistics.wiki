@@ -17,7 +17,7 @@
 |12.| Timer Belt | It is difficult to manufacture Timer Belt. | Timer belt is available in the market at affordable price. | After doing make-buy analysis we decided to buy Timer Belt. |
 |13.| Timer Pulley | It is difficult to manufacture Timer pulley. | Timer pulley is available in the market at affordable price. | After doing make-buy analysis we decided to buy Timer Pulley. |
 |14.| Motor clamp |
-|15.| Bearings | | It is available in the market at affordable price. | After doing make-buy analysis we decided to buy Bearings. |
+|15.| Bearings | It is very difficult to manufacture bearings and it is also expensive. | It is available in the market at affordable price. | After doing make-buy analysis we decided to buy Bearings. |
 |16.| Coupling | According to our requirement we can manufacture coupling at affordable rate. | According to our requirement coupling which is available in the market is not suitable.  | After doing make-buy analysis we decided to manufacture coupling. |
 |17.| Safety Circuits | It is possible to manufacture a safety circuit at lower price. | According to our requirements the circuit available in the market is costly. | After doing make-buy analysis we decided to manufacture Safety circuits. |
 |18.| Charging circuits | It is possible to manufacture a charging circuit at lower price. | According to our requirements the circuit available in the market is costly. | After doing make-buy analysis we decided to manufacture Charging circuits. |
