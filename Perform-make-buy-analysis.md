@@ -19,6 +19,6 @@
 |14.| Motor clamp |
 |15.| Bearings | | It is available in the market at affordable price. | After doing make-buy analysis we decided to buy Bearings. |
 |16.| Coupling | | According to our requirement coupling is available in the market.  | After doing make-buy analysis we decided to buy coupling. |
-|17.| Safety Circuits | It is possible to manufacture a safety circuit at lower price. | | After doing make-buy analysis we decided to manufacture Safety circuits. |
-|18.| Charging circuits | It is possible to manufacture a charging circuit at lower price. | | After doing make-buy analysis we decided to manufacture Charging circuits. |
+|17.| Safety Circuits | It is possible to manufacture a safety circuit at lower price. | According to our requirements the circuit available in the market is costly. | After doing make-buy analysis we decided to manufacture Safety circuits. |
+|18.| Charging circuits | It is possible to manufacture a charging circuit at lower price. | According to our requirements the circuit available in the market is costly. | After doing make-buy analysis we decided to manufacture Charging circuits. |
 
