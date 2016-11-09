@@ -63,17 +63,6 @@
 
 **Battery Sensors:**
 
-* Current sensor:
-
-|Parameters|Values|Units|
-|----------|------|-----|
-|Measuring Current Range|-50 to 50|A|
-|Continuous Operational Voltage|5|V|
-|Peak Voltage|upto 500|V|
-|Sensitivity|100|mV/A|
-|No. of pins|3|
-
-
 **Indicators:**
 
 * Buzzer:
