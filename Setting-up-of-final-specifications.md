@@ -118,7 +118,7 @@
 
 >### Required Number Of Pins
 
-|Slno| Components | Number of pins per part | Number of parts | Total number of pins |
+|Slno| Components | Number of pins per unit | unit | Total number of pins |
 |------|------------------------|-------------|------------|------------|
 |1.| Ultrasonic Sensor(HCSR04) | 2 | 5 | 10 |
 |2.| IMU(GY-80 module) | 4 | 1 | 4 |
