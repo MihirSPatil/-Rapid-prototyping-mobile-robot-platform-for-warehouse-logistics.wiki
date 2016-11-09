@@ -11,7 +11,7 @@
 |10.| Safety circuit | |
 |11.| Charging circuit | |
 |12.| Battery 22.2V 2200mAh | ₹ 4,100| 1 |
-|13.| Wheels 10 inch * 4 | ₹ 11,600 | 
+|13.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 | 
 |14.| Tubular Rods | |
 |15.| Nut & Bolts | |
 |16.| Timer Belt | |
