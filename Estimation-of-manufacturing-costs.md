@@ -3,7 +3,7 @@
 |1.| Raspberry pi 3 | ₹ 2,499 |
 |2.| T'Rex Robot/Motor Controller | ₹ 5,499 |
 |3.| Planetary geared motor | ₹ 5,400 |
-|5.| Ultrasonic Sensor (HCSR04) | |
+|5.| Ultrasonic Sensor (HC-SR04) | ₹ 150 |
 |6.| IMU (GY-80 module) | ₹ 150 |
 |7.| Rotary 24-Pluse encoder | |
 |8.| Buzzer | |
