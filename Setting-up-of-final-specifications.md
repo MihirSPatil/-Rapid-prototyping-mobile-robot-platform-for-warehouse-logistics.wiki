@@ -53,14 +53,13 @@
 |Reverse voltage protection|yes|
 |No. of I/O pins|8|
 
-**Wheel Encoder: If required**
+**Rotary 24-Pluse Encoder**
 
 |Parameters|Values|Units|
 |----------|------|-----|
 |No. of Sensors|4|
 |Operational Voltage|3-5|V|
-|[Resolution](http://www.ni.com/tutorial/7109/en/)|3.6|degree|
-|No. of pins|4|
+|No. of pins|3|
 
 **Battery Sensors:**
 
