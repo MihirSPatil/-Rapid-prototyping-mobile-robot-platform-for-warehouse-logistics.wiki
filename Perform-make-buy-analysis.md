@@ -11,8 +11,7 @@
 |6.| Ultrasonic sensor | To manufacture an equivalent sensor with same accuracy and precision which is available in the market is difficult. | This sensor is easily available at lower price. | After doing make-buy analysis we decided to buy this sensor. |
 |7.| IMU(GY-80) | To manufacture of an equivalent sensor by including all the components and with high accuracy is very difficult and it is expensive. | This sensor is easily available at lesser price. | After doing make-buy analysis we decided to buy GY-80 module. |
 |8.| Wheel Encoder | To manufacture an encoder is possible but it will not be of high accurate. | This encoder is easily available in the market at the lower price and has high accuracy. | After doing make-buy analysis we decided to buy wheel encoder.  |
-|9.| Buzzer |Manufacturing of Buzzer will be more costly when compared with readily available Buzzers.|Many standard Buzzers are available in market with cheaper cost which satisfies our requirements.|After doing
-make - buy analysis we decided to buy Buzzer| 
+|9.| Buzzer |Manufacturing of Buzzer will be more costly when compared with readily available Buzzers.|Many standard Buzzers are available in market with cheaper cost which satisfies our requirements.|After doing make - buy analysis we decided to buy Buzzer| 
 |10.| Frame | According to our requirement we can manufacture the frame at the affordable price. | Frame is not available in the market which satisfies our requirement. | After doing make-buy analysis we decided to manufacture frame. |
 |11.| Shaft | To manufacture a shaft is difficult and expensive. | Shaft is easily available in the market which satisfies our requirement at lower price. | After doing make-buy analysis we decided to buy shaft. |
 |12.| Timer Belt | It is difficult to manufacture Timer Belt. | Timer belt is available in the market at affordable price. | After doing make-buy analysis we decided to buy Timer Belt. |
