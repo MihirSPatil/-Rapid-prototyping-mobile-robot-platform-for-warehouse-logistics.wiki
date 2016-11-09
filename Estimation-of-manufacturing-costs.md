@@ -1,5 +1,5 @@
-| Slno | Components | Cost |
-|------|-----------------|------------------|
+| Slno | Components | Price | Unit | Cost | 
+|------|-----------------|------------------|--------------|------------|
 |1.| Raspberry pi 3 | ₹ 2,499 |
 |2.| T'Rex Robot/Motor Controller | ₹ 5,499 |
 |3.| Planetary geared motor | ₹ 5,400 |
