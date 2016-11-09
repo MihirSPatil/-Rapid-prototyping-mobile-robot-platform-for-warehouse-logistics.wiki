@@ -126,6 +126,12 @@
 |Discharge Rate| 30C |
 |Weight of battery| 371 | grams |
 
+>## Required Number Of Pins
+
+|Slno| Components | Number of pins per part | Number of parts | Total number of pins |
+|------|------------------------|-------------|------------|------------|
+|1.| Ultrasonic Sensor(HCSR04) | 2 | 5 | 10 |
+
 >##Single Board Computer Comparison :
 
 
@@ -148,11 +154,6 @@
 |Weight|50g|45g|40g|
 |Lead Time|10 days|12 days|14 days|
 
-* Required Number Of Pins
-
-|Slno| Components | Number of pins per part | Number of parts | Total number of pins |
-|------|------------------------|-------------|------------|------------|
-|1.| Ultrasonic Sensor(HCSR04) | 2 | 5 | 10 |
 *compatible with respective ROS Version.
 
 
