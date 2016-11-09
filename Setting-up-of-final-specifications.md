@@ -51,7 +51,7 @@
 |Stall Current per motor| 40 | A |
 |Communication| USB, Bluetooth, I2C |
 |Reverse voltage protection|yes|
-|No. of I/O pins|8|
+|No. of I/O pins|6|
 
 **Rotary 24-Pluse Encoder**
 
