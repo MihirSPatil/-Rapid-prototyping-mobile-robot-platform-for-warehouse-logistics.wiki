@@ -126,11 +126,18 @@
 |Discharge Rate| 30C |
 |Weight of battery| 371 | grams |
 
->## Required Number Of Pins
+>### Required Number Of Pins
 
 |Slno| Components | Number of pins per part | Number of parts | Total number of pins |
 |------|------------------------|-------------|------------|------------|
 |1.| Ultrasonic Sensor(HCSR04) | 2 | 5 | 10 |
+|2.| IMU(GY-80 module) | 4 | 1 | 4 |
+|3.| T-Rex DAGU | 6 | 1 | 6 |
+|4.| Rotary 24-Pluse encoder | 3 | 4 | 12 |
+|5.| Current Sensor | 1 | 1 | 1 |
+|6.| Voltage Sensor | 1 | 1 | 1 |
+|7.| Buzzer | 2 | 1 | 2 |
+|8.| Charging circuit | 3 | 1 | 3 |
 
 >##Single Board Computer Comparison :
 
