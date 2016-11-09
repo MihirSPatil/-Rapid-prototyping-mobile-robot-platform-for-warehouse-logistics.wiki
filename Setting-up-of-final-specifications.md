@@ -126,6 +126,7 @@
 |Discharge Rate| 30C |
 |Weight of battery| 371 | grams |
 
+
 >### Required Number Of Pins
 
 |Slno| Components | Number of pins per part | Number of parts | Total number of pins |
@@ -138,6 +139,9 @@
 |6.| Voltage Sensor | 1 | 1 | 1 |
 |7.| Buzzer | 2 | 1 | 2 |
 |8.| Charging circuit | 3 | 1 | 3 |
+|TOTAL| | | | 39 |
+
+
 
 >##Single Board Computer Comparison :
 
