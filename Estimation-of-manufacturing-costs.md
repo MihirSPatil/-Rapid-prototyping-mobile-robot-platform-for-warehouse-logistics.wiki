@@ -20,5 +20,6 @@
 |19.| Motor Clamp | |
 |20.| Bearings | |
 |21.| Coupling | |
+|22.| Shaft | |
 
 
