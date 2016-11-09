@@ -4,14 +4,14 @@
 
 
 **Ultrasonic Sensor:**
- >Parallax PING
+ >HCSR04
 
 |Parameters|Values|Units|
 |----------|------|-----|
 |Operating Voltage|5|V|
 |Current|30-35|mA|
 |Range|0.2-3|m|
-|No. of I/O pins|1|
+|No. of I/O pins|2|
 
 **IMU:**
 >GY-80
