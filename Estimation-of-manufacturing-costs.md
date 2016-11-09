@@ -4,7 +4,7 @@
 |2.| T'Rex Robot/Motor Controller | ₹ 5,499 |
 |3.| Planetary geared motor | ₹ 5,400 |
 |5.| Ultrasonic Sensor (HCSR04) | |
-|6.| IMU (GY-80 module) | |
+|6.| IMU (GY-80 module) | ₹ 150 |
 |7.| Rotary 24-Pluse encoder | |
 |8.| Buzzer | |
 |9.| Voltage sensor | |
