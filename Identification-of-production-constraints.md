@@ -8,6 +8,6 @@
 
 * Availability of materials:
 
-     Some of the components are not available in the local market. So, we searched in other places and buying.
+     Some of the components are not available in the local market. So, we are trying to find other means to buy the components.
 
 * Finance:
