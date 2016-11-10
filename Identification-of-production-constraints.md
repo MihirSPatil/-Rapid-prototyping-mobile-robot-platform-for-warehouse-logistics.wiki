@@ -1,16 +1,11 @@
 ## Identification of production constraints
 
-* 	Chassis:
-            Tubular pipes
+* Design:
 
-* 	Covering plates:
-             Aluminum or mild steel 
+* Time:
 
-* 	Motors:
-            geared motor
+Collecting the components and manufacturing the required components and assembling it should be done within the time limit.
 
-* 	Controller:
-           Microprocessor
+* Availability of materials:
 
-* 	Wheels:
-            All terrain wheels
+* Finance:
