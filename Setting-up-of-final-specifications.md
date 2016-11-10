@@ -1,6 +1,5 @@
 
- ## Final Specifications
-
+## Final Specifications
 
 >### Electronic Specifications:
 
