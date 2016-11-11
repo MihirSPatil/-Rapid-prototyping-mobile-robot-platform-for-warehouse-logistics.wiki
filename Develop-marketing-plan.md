@@ -2,8 +2,7 @@
 
 >### 1.Executive Summary:
 >### 2.Target Customer:
-
-      As our product is based on the rapid prototyping platform this can be used in various field.
+As our product is based on the rapid prototyping platform this can be used in various field.
 >#### 1. Manufacturing industries
 #### Job title :
 Material handling.
