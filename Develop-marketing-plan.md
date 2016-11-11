@@ -19,7 +19,7 @@ As our product is based on the rapid prototyping platform this can be used in va
 
 
 >### 5.Distribution Plan:
-
+  "Door to door" strategy of sales for a few influential institute.Limited sales and customer approach in the beginning through an online portal 
 
 
        
