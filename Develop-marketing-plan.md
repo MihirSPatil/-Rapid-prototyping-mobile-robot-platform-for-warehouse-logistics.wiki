@@ -1,7 +1,7 @@
 >## Marketing Plan
 
 >### 1.Executive Summary:
-   The Crawler is an unmanned ground vehicle that is a rapid prototyping platform for mobile robotics application.The potential for the crawler is huge as explained below.Flexibility is where the uniqueness of the crawler lies.It is flexible in both hardware and software making projects more application based rather than the hassle of making the machine move.The sales point of the crawler is the fair price point.This is in keeping to the ideal we hold dear,in line with our primary objective,Students must have the chance to exploit their potential without us worrying about our costs. 
+   The Crawler is an unmanned ground vehicle that is a rapid prototyping platform for mobile robotics application.The potential for the crawler is huge as explained later on.Flexibility is where the uniqueness of the crawler lies.It is flexible in both hardware and software making projects more application based rather than the hassle of making the machine move.The sales point of the crawler is the fair price point.This is in keeping to the ideal we hold dear,in line with our primary objective,Students must have the chance to exploit their potential without us worrying about our costs. 
 
 
 
