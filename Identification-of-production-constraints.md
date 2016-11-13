@@ -10,7 +10,7 @@
 
 * Availability of materials:
 
-     Some of the components are not available in the local market. Hence, we are trying to find other means to buy the components.
+     Availability of materials can be a constraint if the required materials are not available or it cannot be easily replaceable in the future if required. 
 
 * Finance:
 
