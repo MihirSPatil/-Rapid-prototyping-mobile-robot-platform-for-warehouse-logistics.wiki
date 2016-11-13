@@ -26,9 +26,9 @@
 
 |Criterion|Weightage|Concept #1|Concept #2|Concept #3|Concept #4|Concept #5|Concept #6|Concept #7|
 |------|------|------|------|------|------|------|------|------|
-|Cost|||||||||
-|Aesthetics|||||||||
-|Ease of Manufacturing|||||||||
-|Ground Clearance|||||||||
-|Space for Components|||||||||
-|Total|||||||||
+|Cost| 0.25 | 6/1.5 | 7/1.75 | 6/1.5 | 7/1.75 | 7/1.75 | 7/1.75 | 6/1.5 |
+|Aesthetics| 0.23 | 8/1.84 | 7/1.61 | 7/1.61 | 8/1.84 | 6/1.38 | 8/1.84 | 6/1.38 |
+|Ease of Manufacturing| 0.2 | 6/1.2 | 6/1.2 | 8/1.6 | 7/1.4 | 8/1.6 | 6/1.2 | 9/1.8 |
+|Ground Clearance| 0.2 | 8/1.6 | 8/1.6 | 7/1.4 | 8/1.6 | 7/1.4 | 6/1.2 | 7/1.4 |
+|Space for Components| 0.12 | 6/.72 | 7/.84 | 8/.96 | 7/.84 | 8/.96 | 8/.96 | 8/.96 |
+|Total| 1 | 6.86 | 7 | 7.07 | 7.43 | 7.09 | 6.95 | 7.04 |
