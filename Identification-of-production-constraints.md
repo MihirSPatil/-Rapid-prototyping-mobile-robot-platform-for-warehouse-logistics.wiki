@@ -2,9 +2,11 @@
 
 * Design:
 
+     Constraints on the design is set depending on the ergonomics,manufacturing processes and cost.   
+
 * Time:
 
-     Collecting the components and manufacturing the required components and assembling it should be done within the time    limit.
+     Collecting the components and manufacturing the required components and assembling it should be done within the time limit.
 
 * Availability of materials:
 
@@ -16,4 +18,4 @@
 
 * Equipment:
 
-     The manufacturing of the aluminum frame of the robot requires welding methods not doable with available equipment, alternate solution being we get the frame manufactured from industry professionals.
+     The manufacturing of the aluminium frame of the robot requires welding methods not doable with available equipment, alternate solution being we get the frame manufactured from industry professionals.
