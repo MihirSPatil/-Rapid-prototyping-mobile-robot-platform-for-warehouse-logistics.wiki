@@ -20,3 +20,12 @@
 
 
 ![img_20161023_163815_hdr](https://cloud.githubusercontent.com/assets/22573806/19626160/7b946656-9948-11e6-82e4-0c8520cc7bfe.jpg)
+
+|Criterion|Weightage|Concept #1|Concept #2|Concept #3|Concept #4|Concept #5|Concept #6|Concept #7|
+|------|------|------|------|------|------|------|------|------|
+|Cost|||||||||
+|Aesthetics|||||||||
+|Ease of Manufacturing|||||||||
+|Ground Clearance|||||||||
+|Component Placement|||||||||
+|Total|||||||||
