@@ -30,5 +30,5 @@
 |Aesthetics|||||||||
 |Ease of Manufacturing|||||||||
 |Ground Clearance|||||||||
-|Component Placement|||||||||
+|Space for Components|||||||||
 |Total|||||||||
