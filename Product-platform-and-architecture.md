@@ -2,7 +2,7 @@
 
 ![product_architecture_13](https://cloud.githubusercontent.com/assets/22573806/19713254/23608066-9b62-11e6-8ad8-fa09e01d42ca.png)
 
-** The Product Architecture  is based on a Hybrid robotic paradigm, which incorporates the best concepts of both the Hierarchical as well  as the Reactance robotic paradigms. As this robotic paradigm eliminates problems such as system lag and prevents the lock-down of resources during operations, it proves to be the best fit for our envisioned product.** 
+**The Product Architecture  is based on a Hybrid robotic paradigm, which incorporates the best concepts of both the Hierarchical as well  as the Reactance robotic paradigms. As this robotic paradigm eliminates problems such as system lag and prevents the lock-down of resources during operations, it proves to be the best fit for our envisioned product.**
 
 # Product Platform
 ## [ROS] (http://www.ros.org/about-ros/)
