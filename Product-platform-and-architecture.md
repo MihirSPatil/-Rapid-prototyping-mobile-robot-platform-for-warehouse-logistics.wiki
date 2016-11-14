@@ -4,11 +4,11 @@
 
 **The Product Architecture  is based on a Hybrid robotic paradigm, which incorporates the best concepts of both the Hierarchical as well  as the Reactance robotic paradigms. As it eliminates problems such as system lag and prevents the lock-down of resources during operation, it proves to be the best fit for our envisioned product.**
 
-**The robot first plans (deliberates) how to best decompose a task into subtasks (also called “mission planning”) and then what are the suitable behaviours to accomplish each subtask.**
-*** Then the behaviours starts executing as per the Reactive Paradigm.**
-*** Sensing organization is also a mixture of Hierarchical and Reactive styles; sensor data gets routed to each behaviour that needs that sensor, but is also available to the planner for construction of a task-oriented global world model.**
+1. **The robot first plans (deliberates) how to best decompose a task into subtasks (also called “mission planning”) and then what are the suitable behaviours to accomplish each subtask.**
 
-[[Image:Hybrid.png|frame|none|Hybrid Deliberate/Reactive Paradigm schema]]
+2. **Then the behaviours starts executing as per the Reactive Paradigm.**
+
+3. **Sensing organization is also a mixture of Hierarchical and Reactive styles; sensor data gets routed to each behaviour that needs that sensor, but is also available to the planner for construction of a task-oriented global world model.**
 
 
 # Product Platform
