@@ -117,6 +117,21 @@
 |Weight of battery| 371 | grams |
 
 
+>###Battery Charger:
+ >SKYRC E6 AC LITHIUM POLYMER BATTERY PACK CHARGER
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|AC Input Voltage| 100-240|V|
+|Output Power| 50 |W|
+|No. of Cells| 6 |
+|Charging Current (Selected by Switch)| 1,2,4,5| A |
+|Current Drain for Balancing| 200 | mA |
+|Balancing Indicator| 6 LEDs | 
+|Charging Status| 1 LED |
+|Dimension|82.7 x 140.5 x 45.7|mm|
+|Weight|310|grams
+
 >### Required Number Of Pins
 
 |Slno| Components | Number of pins per unit | unit | Total number of pins |
@@ -155,7 +170,7 @@
 |Weight|50g|45g|40g|
 |Lead Time|10 days|12 days|14 days|
 
-**compatible with respective ROS Version.**
+**Compatible with respective ROS Version.**
 
 
 > **The Raspberry Pi 3 was the selected Controller for this project. Although it has a lower processing speed than it's competitors, keeping in mind the requirements such as connectivity, cost, lead time, supporting community 
