@@ -103,7 +103,7 @@
 |Distance b/w Two Axial Shafts|
 |Distance b/w Driver Shaft & Driven Shaft|
 
->###Battery:
+###Battery:
  >**Type: Li-Po**
 
 
@@ -117,7 +117,7 @@
 |Weight of battery| 371 | grams |
 
 
->###Battery Charger:
+###Battery Charger:
  >SKYRC E6 AC LITHIUM POLYMER BATTERY PACK CHARGER
 
 |Parameters|Values|Units|
