@@ -2,6 +2,7 @@
 
 
 There are several materials that are available in the market that can be selected to build the mobile robots. But while choosing the material several aspects need to be considered. First and foremost consideration is weight and other factors that need to be considered are cost, strength, easy to use and corrosion resistance etc.
+
 There are many metals available but according to our requirement and constraint we choose mild steel and aluminum6061-T6. Then we selected aluminum6061-T6 based on the below mentioned factors:
 
 >##### Weight:
