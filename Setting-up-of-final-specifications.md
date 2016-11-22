@@ -140,11 +140,10 @@
 |2.| IMU(GY-80 module) | 4 | 1 | 4 |
 |3.| T-Rex DAGU | 6 | 1 | 6 |
 |4.| Rotary 24-Pluse encoder | 3 | 4 | 12 |
-|5.| Current Sensor | 1 | 1 | 1 |
-|6.| Voltage Sensor | 1 | 1 | 1 |
-|7.| Buzzer | 2 | 1 | 2 |
-|8.| Charging circuit | 3 | 1 | 3 |
-|TOTAL| | | | 39 |
+|5.| Voltage Sensor | 1 | 1 | 1 |
+|6.| Buzzer | 2 | 1 | 2 |
+|7.| Charging circuit | 3 | 1 | 3 |
+|TOTAL| | | | 38 |
 
 
 
