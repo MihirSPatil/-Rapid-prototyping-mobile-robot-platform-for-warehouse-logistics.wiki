@@ -1,0 +1,29 @@
+>## Material Selection.
+
+
+There are several materials that are available in the market that can be selected to build the mobile robots. But while choosing the material several aspects need to be considered. First and foremost consideration is weight and other factors that need to be considered are cost, strength, easy to use and corrosion resistance etc.
+There are many metals available but according to our requirement and constraint we choose mild steel and aluminum. Then we selected aluminum based on the below mentioned factors:
+
+>##### Weight:
+
+Aluminum is the lightest metal than the steel but it doesn’t affect its strength much.
+
+>##### Cost:
+
+Steel is cheaper than aluminum.
+
+>##### Easy to work:
+
+Aluminum is easy to work than steel.
+
+>##### Strength:
+
+In this category steel take over aluminum i.e, steel has more strength than aluminum.
+
+>##### Corrosion resistance:
+
+Aluminum has highest corrosion resistance than any other metal. 
+ 
+>##### Conclusion:
+
+Our main aspect is weight of the bot. It shouldn’t be heavy because if the weight of the bot increases payload decreases. Therefore we selected aluminum which is lightest metal and also it is easy to work and corrosion resistance as mentioned above.
