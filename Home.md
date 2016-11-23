@@ -40,7 +40,7 @@
 4. [Assign tolerances](Assign tolerances)
 4. [Complete industrial design control documentation](Complete industrial design control documentation)
 4. [Define piece production processes](Define piece production processes)
-4. [Design tooling]
+4. [Design tooling](Design tooling)
 4. [Define quality assurance processes](Define quality assurance processes)
 4. [Begin procurement of tooling](Begin procurement of tooling)
 4. [Approved embodiment design](Approved embodiment design)
