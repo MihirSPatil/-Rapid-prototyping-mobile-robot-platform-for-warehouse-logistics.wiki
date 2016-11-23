@@ -26,6 +26,7 @@ In this category steel take over aluminum6061-T6 i.e, steel has more strength th
 Aluminum6061-T6 has highest corrosion resistance than any other metal. 
  
 
+> **The below graph shows the weight comparison between the different metals.
 
 ![image003](https://cloud.githubusercontent.com/assets/22140959/20550525/82f036b0-b15c-11e6-875d-43248425bb6e.gif)
 
