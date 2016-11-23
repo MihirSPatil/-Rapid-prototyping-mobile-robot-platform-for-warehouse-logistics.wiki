@@ -25,6 +25,10 @@ In this category steel take over aluminum6061-T6 i.e, steel has more strength th
 
 Aluminum6061-T6 has highest corrosion resistance than any other metal. 
  
+
+
+![image003](https://cloud.githubusercontent.com/assets/22140959/20550525/82f036b0-b15c-11e6-875d-43248425bb6e.gif)
+
 >##### Conclusion:
 
 Our main aspect is weight of the bot. It shouldn’t be heavy because if the weight of the bot increases payload decreases. Therefore we selected aluminum6061-T6 which is lightest metal and also it is easy to work and corrosion resistance as mentioned above.
