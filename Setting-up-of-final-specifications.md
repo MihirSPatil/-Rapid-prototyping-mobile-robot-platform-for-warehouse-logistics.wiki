@@ -104,7 +104,7 @@
 |Distance b/w Driver Shaft & Driven Shaft|
 
 ###Battery:
- >**Type: Li-Po**
+ >[**Type: Li-Po**](https://goo.gl/RL0VQk)
 
 
 |Parameters|Values|Units|
