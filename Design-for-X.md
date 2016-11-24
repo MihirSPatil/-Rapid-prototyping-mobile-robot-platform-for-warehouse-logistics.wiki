@@ -21,7 +21,7 @@
 >### Design for serviceability
 
 * By making the entire software, hardware and electronics does as open source, we have ensured that the product can be easily serviced by anyone with a basic understanding of robotics.
-* There are several software checks and fault indicators which indicate the nature of errors encountered, there will then be posted on an online forum, wherein the developers can guide them on the correct direction. Hence ensure efficient and low cost serviceability for the product. 
+* There are several software checks and fault indicators which indicate the nature of errors encountered, these will then be posted on an online forum, where in the developers can guide them in the correct direction. Hence ensure efficient and low cost serviceability for the product. 
 
 
 >### Design for reliability
