@@ -143,7 +143,8 @@
 |5.| Voltage Sensor | 1 | 1 | 1 |
 |6.| Buzzer | 2 | 1 | 2 |
 |7.| Charging circuit | 3 | 1 | 3 |
-|TOTAL| | | | 38 |
+|8.| Current sensor | 1 | 1 | 1 |
+|TOTAL| | | | 39 |
 
 
 
