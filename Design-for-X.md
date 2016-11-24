@@ -37,10 +37,10 @@ FMEA (Failure mode effects analysis)
 | Motor | 1. Inadequate power supply. 2. Improper wire connections. |
 | Motor Driver(T-Rex DAGU) | 1. Inadequate power supply. 2. If there is no proper communication. |
 
+The product is built in such a way that if any one of the above mentioned failure occurs user can easily identify and rectify it and can also replace the component if required.  
 
 The design is carefully built for easy manufacturing and also to sustain required load. The load is equally distributed on the base of the system in order to avoid the bot imbalance due to concentration of the load.
 
 
->### Design for Lifecycle Cost
 
 
