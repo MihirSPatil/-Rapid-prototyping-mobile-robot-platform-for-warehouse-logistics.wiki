@@ -13,6 +13,7 @@
 
 >### Design for maintainability
 
+* Product design uses external weather proof materials so no problems like rusting of the bot etc will not occur. 
 * The electronics are placed and held securely at their respective places by their respective holders.
 * The wires have been separated as power signals and arranged accordingly to ensure minimum noise and allow easy access to the components.
 * A wide opening has been provided to allow easy access to all internal components.
@@ -35,6 +36,9 @@ FMEA (Failure mode effects analysis)
 | Raspberry Pi3 | 1. Inadequate power supply. 2.Incorrect cabling. |
 | Motor | 1. Inadequate power supply. 2. Improper wire connections. |
 | Motor Driver(T-Rex DAGU) | 1. Inadequate power supply. 2. If there is no proper communication. |
+
+
+The design is carefully built for easy manufacturing and also to sustain required load. The load is equally distributed on the base of the system in order to avoid the bot imbalance due to concentration of the load.
 
 
 >### Design for Lifecycle Cost
