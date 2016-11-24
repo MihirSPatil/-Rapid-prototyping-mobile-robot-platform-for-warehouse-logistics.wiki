@@ -26,6 +26,13 @@
 
 >### Design for reliability
 
+FMEA (Failure mode effects analysis)
+
+| Components | Cause for failure |
+|------------------------|------------------------------------------------------------------------------|
+| Ultrasonic sensors(HCSR04) | 1.Improper connection of wires.
+                               2.Sensitivity of the sensor reduces.| 
+
 
 >### Design for Lifecycle Cost
 
