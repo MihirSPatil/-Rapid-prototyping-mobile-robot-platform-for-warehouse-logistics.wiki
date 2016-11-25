@@ -23,7 +23,7 @@
 |Communication|I2C|-|
 |Gyroscope|3 Axis| rad/sec |
 |Accelerometer|3 Axis| m/sec^2 |
-|Magnetometer|3 Axis|- |
+|Magnetometer|3 Axis|-|
 |No. of I/O pins|4|-|
 
 **Motor:**
@@ -111,7 +111,7 @@
 |----------|------|-----|
 |Voltage| 22.2 |V|
 |Discharge current| 66 |A|
-|No. of Cells| 6 |
+|No. of Cells| 6 |-|
 |Battery Capacity| 2200 | mAh |
 |Discharge Rate| 30C |-|
 |Weight of battery| 371 | grams |
@@ -127,7 +127,7 @@
 |No. of Cells| 6 |-|
 |Charging Current (Selected by Switch)| 1,2,4,5| A |
 |Current Drain for Balancing| 200 | mA |
-|Balancing Indicator| 6 LEDs | 
+|Balancing Indicator| 6 LEDs |-| 
 |Charging Status| 1 LED |-|
 |Dimension|82.7 x 140.5 x 45.7|mm|
 |Weight|310|grams|
