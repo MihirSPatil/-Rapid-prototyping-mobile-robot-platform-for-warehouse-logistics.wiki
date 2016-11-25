@@ -53,3 +53,15 @@
 >## Top plate
 
 ![top](https://cloud.githubusercontent.com/assets/22140959/20636586/50c95ae6-b395-11e6-8151-78717e67c74a.jpg)
+
+>## Motor
+
+![motor](https://cloud.githubusercontent.com/assets/22140959/20636592/6bf90a3c-b395-11e6-8767-802cf8b94f7b.jpg)
+
+>## Timer pulley(motor_shaft)
+![timerpulley motor-shaft](https://cloud.githubusercontent.com/assets/22140959/20636594/74fb8b46-b395-11e6-98c6-c0d4c8c58c72.png)
+
+>## Timer pulley(wheel_shaft)
+
+![timerpulley wheel_shaft](https://cloud.githubusercontent.com/assets/22140959/20636595/7c73c050-b395-11e6-9fa2-21368eecfd9c.png)
+
