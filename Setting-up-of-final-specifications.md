@@ -142,7 +142,7 @@
 |4.| Rotary 24-Pluse encoder | 2 | 4 | 8 |
 |5.| Voltage Sensor | 1 | 1 | 1 |
 |6.| Buzzer | 1 | 1 | 1 |
-|7.| Charging circuit | 3 | 1 | 3 |
+|7.| Switching circuit | 3 | 1 | 3 |
 |8.| Current sensor | 1 | 1 | 1 |
 |TOTAL| | | | 22 |
 
