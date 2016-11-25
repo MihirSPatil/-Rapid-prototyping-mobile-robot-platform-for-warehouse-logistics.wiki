@@ -95,9 +95,9 @@
 |Clearance|60|mm|
 |Angle of Inclination|15|degree|
 |Wheel Radius|127|mm|
-|Wheel Shaft Radius|12|mm|
-|Coupling Shaft|20|mm|
-|Wheel Shaft Length|
+|Wheel Shaft Radius|20|mm|
+|Coupling Shaft|12|mm|
+|Wheel Shaft Length||mm|
 |Wheel Timer Pulley Outer Diameter|83|mm|
 |Motor Timer Pulley Outer Diameter|32|mm|
 |Motor Shaft Diameter|8|mm|
