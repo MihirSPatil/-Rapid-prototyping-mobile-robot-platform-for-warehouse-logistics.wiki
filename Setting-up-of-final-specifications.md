@@ -12,7 +12,7 @@
 |Operating Voltage|5|V|
 |Current|30-35|mA|
 |Range|0.2-3|m|
-|No. of I/O pins|2|
+|No. of I/O pins|2|-|
 
 **IMU:**
 >GY-80
@@ -20,11 +20,11 @@
 |Parameters|Values|Units|
 |----------|------|-----|
 |Operating Voltage|3-5|V|
-|Communication|I2C|
+|Communication|I2C|-|
 |Gyroscope|3 Axis| rad/sec |
 |Accelerometer|3 Axis| m/sec^2 |
 |Magnetometer|3 Axis|- |
-|No. of I/O pins|4|
+|No. of I/O pins|4|-|
 
 **Motor:**
 
@@ -51,16 +51,16 @@
 |Average Current per motor| 18 | A |
 |Stall Current per motor| 40 | A |
 |Communication| USB, Bluetooth, I2C |
-|Reverse voltage protection|yes|
-|No. of I/O pins|6|
+|Reverse voltage protection|yes|-|
+|No. of I/O pins|6|-|
 
 **Rotary 24-Pluse Encoder**
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|No. of Sensors|4|
+|No. of Sensors|4|-|
 |Operational Voltage|3-5|V|
-|No. of pins|3|
+|No. of pins|3|-|
 
 **Battery Sensors:**
 
@@ -113,7 +113,7 @@
 |Discharge current| 66 |A|
 |No. of Cells| 6 |
 |Battery Capacity| 2200 | mAh |
-|Discharge Rate| 30C |
+|Discharge Rate| 30C |-|
 |Weight of battery| 371 | grams |
 
 
@@ -124,13 +124,13 @@
 |----------|------|-----|
 |AC Input Voltage| 100-240|V|
 |Output Power| 50 |W|
-|No. of Cells| 6 |
+|No. of Cells| 6 |-|
 |Charging Current (Selected by Switch)| 1,2,4,5| A |
 |Current Drain for Balancing| 200 | mA |
 |Balancing Indicator| 6 LEDs | 
-|Charging Status| 1 LED |
+|Charging Status| 1 LED |-|
 |Dimension|82.7 x 140.5 x 45.7|mm|
-|Weight|310|grams
+|Weight|310|grams|
 
 >### Required Number Of Pins
 
@@ -144,7 +144,7 @@
 |6.| Buzzer | 1 | 1 | 1 |
 |7.| Switching circuit | 3 | 1 | 3 |
 |8.| Current sensor | 1 | 1 | 1 |
-|TOTAL| | | | 24 |
+|TOTAL|-|-|-| 24 |
 
 
 
