@@ -4,10 +4,12 @@
 
 ![dfm](https://cloud.githubusercontent.com/assets/22140959/20586815/cb6ec1fa-b22d-11e6-946e-f37a75c80c47.png)
 
-* Above analysis shows that the frame can be easily manufactured. But there are few section like partial hole is difficult to manufacture, but that is taken care by changing the procedure of manufacturing that section.
+* Above analysis shows that the frame can be easily manufactured. 
 
 
 >### Design for Assembly
+
+The product is designed in such a way that it has a minimum number of components. This is to enable the easy assemble and disassembly of the product.
 
 
 
