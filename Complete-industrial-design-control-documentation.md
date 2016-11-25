@@ -11,17 +11,21 @@
 >### Sub-System Level
 
 >#### Electrical
+
 1. Sensor module
 2. Power supply module
 3. GPIO pins extension
 4. Motor driver module
 
 >#### Mechanical
+
 1. Frame.
 2. Outer cover of bot.
 
 >#### Software
+
 **Packages**
+
 1. Mapping
 2. AMCL
 3. Odometry
