@@ -14,11 +14,11 @@
 |13.| Battery charger | 1 | ₹ 2,190 |
 |14.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 | 
 |15.| Tubular Rods | |
-|16.| Nut & Bolts |5|1||
-|17.| Timer Belt |300-400|1||
+|16.| Nut & Bolts |₹5|1|₹5|
+|17.| Timer Belt |₹300-400|1||
 |18.| Timer Pulley | |
 |19.| Motor Clamp | |
-|20.| Bearings |140|1|140|
+|20.| Bearings |₹140|1|₹140|
 |21.| Coupling | |
 |22.| Shaft | |
 
