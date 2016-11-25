@@ -21,4 +21,3 @@
 |20.| Coupling | |
 |21.| Shaft | |
 
->** The overall cost involved for the 
