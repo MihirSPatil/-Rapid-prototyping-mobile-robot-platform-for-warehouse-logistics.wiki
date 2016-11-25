@@ -90,7 +90,7 @@
   While designing the bot in the solidworks 20Kg load was applied and checked. The testing was successful.
 once the bot is manufactured 20Kg load will be applied and it will be checked.
 
-9. Pulley alignment should be proper between motor shaft and wheel shaft
+
 
    
  
