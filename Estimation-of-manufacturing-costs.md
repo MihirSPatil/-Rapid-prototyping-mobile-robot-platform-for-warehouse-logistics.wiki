@@ -6,10 +6,10 @@
 |5.| Ultrasonic Sensor (HC-SR04) | ₹ 150 | 5 | ₹ 750 |
 |6.| IMU (GY-80 module) | ₹ 1,400 | 1 | ₹ 1,400 |
 |7.| Rotary 24-Pluse encoder | ₹ 150 | 4 | ₹ 600 |
-|8.| Buzzer | |
-|9.| Voltage sensor | |
-|10.| Safety circuit | |
-|11.| Charging circuit | |
+|8.| Buzzer | 1 | 1 | ₹ 10 |
+|9.| Voltage sensor | 10 | 1 | ₹ 10 |
+|10.| Safety circuit | 50 | 1 | ₹ 50 |
+|11.| Switching circuit | 50 | 2 | 100 |
 |12.| Battery 22.2V 2200mAh | ₹ 4,100| 1 | ₹ 4,100 |
 |13.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 | 
 |14.| Tubular Rods | |
@@ -20,6 +20,5 @@
 |19.| Bearings | |
 |20.| Coupling | |
 |21.| Shaft | |
-|22.| Voltage sensor | |
-|23.| Battery charger | |
+|22.| Battery charger | 1 | ₹ 2,190 |
 
