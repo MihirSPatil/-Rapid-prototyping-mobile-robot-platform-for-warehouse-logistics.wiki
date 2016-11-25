@@ -136,15 +136,15 @@
 
 |Slno| Components | Number of pins per unit | unit | Total number of pins |
 |------|------------------------|-------------|------------|------------|
-|1.| Ultrasonic Sensor(HCSR04) | 2 | 5 | 10 |
+|1.| Ultrasonic Sensor(HCSR04) | 2 | 4| 8 |
 |2.| IMU(GY-80 module) | 4 | 1 | 4 |
-|3.| T-Rex DAGU | 6 | 1 | 6 |
-|4.| Rotary 24-Pluse encoder | 3 | 4 | 12 |
+|3.| T-Rex DAGU ||||
+|4.| Rotary 24-Pluse encoder | 2 | 4 | 8 |
 |5.| Voltage Sensor | 1 | 1 | 1 |
-|6.| Buzzer | 2 | 1 | 2 |
+|6.| Buzzer | 1 | 1 | 1 |
 |7.| Charging circuit | 3 | 1 | 3 |
 |8.| Current sensor | 1 | 1 | 1 |
-|TOTAL| | | | 39 |
+|TOTAL| | | | 22 |
 
 
 
