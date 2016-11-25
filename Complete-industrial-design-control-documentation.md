@@ -1,0 +1,63 @@
+>### Requirement List
+
+|No.|Requirements|
+|---|-----|
+|1. |Product should be easy to operate.|
+|2. |It should be a well documented product.|
+|3. |It should be easy to integrate with **Existing** and **Upcoming** technologies.|
+|4. |It should be easy to configure according to requirements.|
+|5. |It should facilitate learning of *Mobile robotics*.|
+|6. |It should provide a good platform for rapid prototyping.|
+|7. |Troubleshooting and Debugging of errors should be easy.|
+|8. |It should notify about internal errors if any found.|
+|9. |It's user interface should be easy to use.|
+|10. |Performance of the product should be optimal.|
+|11. |It should have a good battery life.|
+|12. |It must be safe to use and operate.|
+|13. |It should be operable both *Indoor* and *Outdoor* environment.|
+|14. |It must be easy to maintain.|
+|15. |It should be easy to manufacture.|
+|16. |It must have an easy to follow production process.|
+|17. |Software architecture of the product should be easy to understand, modify and use.| 
+|18. |The product should have minimum possible weight.|
+|19. |The product should be aesthetically pleasing.|
+|20. |The product must conform to industrial standards.|
+|21. |The product shouldn't be noisy .|
+|22. |It should be cost effective.|
+|23. |It should be able to transport a load of 20-25 kg.|
+|24. |It should be rechargeable.|
+|25. |It should recharge quickly.|
+|26. |It should reliably perform the task assigned to it.|
+|27. |It must have autonomous capability.|
+
+>### Prioritized Requirement List 
+
+|No.|Requirements|Wish\Demand|Priority|
+|---|-----|-----------|-----|
+|1. |Product should be easy to operate.| Demand | 8 |
+|2. |It should be a well documented product.| Demand | 7 |
+|3. |It should be easy to integrate with **Existing** and **Upcoming** technologies.| Wish | 8 |
+|4. |It should be easy to configure according to requirements.| Wish | 6 |
+|5. |It should facilitate learning of *Mobile robotics*.| Wish | 6 |
+|6. |It should provide a good platform for rapid prototyping.| Demand | 9 |
+|7. |Troubleshooting and Debugging of errors should be easy.| Demand | 7 |
+|8. |It should notify about internal errors if any found.| Wish | 7 |
+|9. |It's user interface should be easy to use.| Demand | 9 |
+|10. |Performance of the product should be optimal.| Demand | 8 |
+|11. |It should have a good battery life.| Demand | 7 |
+|12. |It must be safe to use and operate.|  Demand | 9 |
+|13. |It should be operable both *Indoor* and *Outdoor* environment.| Demand | 9 |
+|14. |It must be easy to maintain.| Demand | 8 |
+|15. |It should be easy to manufacture.| Demand | 7 |
+|16. |It must have an easy to follow production process.| Wish | 7 |
+|17. |Software architecture of the product should be easy to understand, modify and use.| Demand | 7 |
+|18. |The product should have minimum possible weight.| Demand | 6 |
+|19. |The product should be aesthetically pleasing.| Demand | 7 |
+|20. |The product must conform to industrial standards.| Demand | 7 |
+|21. |The product shouldn't be noisy .| Demand | 7 |
+|22. |It should be cost effective.| Demand | 8 |
+|23. |It should be able to transport a load of 20-25 kg.| Demand | 8 |
+|24. |It should be rechargeable.| Demand | 8 |
+|25. |It should recharge quickly.| Demand | 8 |
+|26. |It should reliably perform the task assigned to it.| Demand | 8 |
+|27. |It must have autonomous capability.| Demand | 9 |
