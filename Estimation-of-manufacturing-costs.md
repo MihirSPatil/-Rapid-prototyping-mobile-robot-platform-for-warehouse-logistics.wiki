@@ -20,5 +20,6 @@
 |19.| Bearings | |
 |20.| Coupling | |
 |21.| Shaft | |
-|22.|Voltage sensor | |
+|22.| Voltage sensor | |
+|23.| Battery charger | |
 
