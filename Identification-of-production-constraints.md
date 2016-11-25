@@ -1,6 +1,6 @@
 ## Identification of production constraints
 
-* Design:
+* **Design:**
 
      Constraints on the design is set depending on the ergonomics,manufacturing processes and cost.   
 
