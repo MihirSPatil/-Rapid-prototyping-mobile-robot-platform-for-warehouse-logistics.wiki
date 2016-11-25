@@ -107,5 +107,112 @@
 |Maintenance |0.14|5/0.7|6/0.84|6/0.84|7/0.98|6/0.84|
 |Sum |1.00|6.58|7.35|7.42|6.37|7.66|
 
+>## Specifications.
+
+>### Electronic Specifications:
+
+**Ultrasonic Sensor:**
+ >HCSR04
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Operating Voltage|5|V|
+|Current|30-35|mA|
+|Range|0.2-3|m|
+|No. of I/O pins|2|
+
+**IMU:**
+>GY-80
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Operating Voltage|3-5|V|
+|Communication|I2C|
+|Gyro|3 Axis|
+|Accelerometer|3 Axis|
+|Magnetic Field Sensor|3 Axis|
+|No. of I/O pins|4|
+
+**Motor:**
+
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Rated Torque|255|Kg-cm|
+|Rated speed|94|rpm|
+|No load speed|108|rpm|
+|Gearbox breaking torque|200|Kg-cm| 
+|Voltage|18|VDC|
+|NO load current|2.7|Amps|
+|Rated current|18.7|Amps|
+|Power|250|W|
+|Stall current|130|Amps|
+
+**Motor Driver:**
+>T-Rex DAGU 
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|No. of Channels|2|
+|Voltage| 6-30 | V |
+|Average Current per motor| 18 | A |
+|Stall Current per motor| 40 | A |
+|Communication| USB, Bluetooth, I2C |
+|Reverse voltage protection|yes|
+|No. of I/O pins|6|
+
+**Rotary 24-Pluse Encoder**
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|No. of Sensors|4|
+|Operational Voltage|3-5|V|
+|No. of pins|3|
+
+**Battery Sensors:**
+
+**Indicators:**
+
+* Buzzer:
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Decibels |100|dB|
+|Voltage|12|V|
+|Current|15|mA|
+|No. of pins|2|
+
+**Safety:**
+
+* Emergency Switch: 24 v & 12 v & 5 v
+
+**Battery:**
+ >[**Type: Li-Po**](https://goo.gl/RL0VQk)
+
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Voltage| 22.2 |V|
+|Discharge current| 66 |A|
+|No. of Cells| 6 |
+|Battery Capacity| 2200 | mAh |
+|Discharge Rate| 30C |
+|Weight of battery| 371 | grams |
+
+**Battery Charger:**
+ >[SKYRC E6 AC LITHIUM POLYMER BATTERY PACK CHARGER](https://goo.gl/jR4VRa)
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|AC Input Voltage| 100-240|V|
+|Output Power| 50 |W|
+|No. of Cells| 6 |
+|Charging Current (Selected by Switch)| 1,2,4,5| A |
+|Current Drain for Balancing| 200 | mA |
+|Balancing Indicator| 6 LEDs | 
+|Charging Status| 1 LED |
+|Dimension|82.7 x 140.5 x 45.7|mm|
+|Weight|310|grams
+
 
 
