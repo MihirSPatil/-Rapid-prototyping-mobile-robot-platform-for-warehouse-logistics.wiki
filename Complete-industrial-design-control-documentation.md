@@ -57,3 +57,19 @@
 2. ROS description
 
 >### Validation 
+
+1. Ultrasonic Sensor(HCSR04)
+
+Ultrasonic sensor will be connected to Raspberry Pi3 and and then it will be checked.
+
+2. IMU (GY-80 modue)
+
+IMU will be connected to Raspberry Pi3 and then readings of accelerometer, gyroscope and barometer will be checked.
+
+3. Raspberry Pi3
+
+Raspberry Pi3 will be connected to laptop using USB and several programs will be runned on it.
+
+4. Motor driver (T-Rex DAGU)
+
+Motor driver will be connected to motor and power supply to the driver will be provided from battery and checked.
