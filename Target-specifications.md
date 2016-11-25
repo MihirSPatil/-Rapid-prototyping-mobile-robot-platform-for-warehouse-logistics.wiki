@@ -15,13 +15,13 @@
 |7. |Speed| RPM | 100 rpm|
 |8. |Wheel diameter| mm | 127 mm |
 |9. |Angle of inclination| degree | 15 |
-|10. |Gyro| - | 3-Axis |
+|10. |Gyroscope| rad/sec | 3-Axis |
 |11. |Magnetometer| - | 3-Axis |
-|12. |Accelerometer| - | 3-Axis |
+|12. |Accelerometer| m/sec^2 | 3-Axis |
 |13. |USB| | 4 |
 |14. |Ethernet| | 1 |
 |15. |HDMI| | 1 |
-|16. |Memory| | 1GB |
+|16. |Memory| GB | 1 |
 |17. |Motor Current| A | 40 A per motor |
 |18. |Number of channels| | 2-channel|
-|29. |Required GPIO pins| |27|
+|29. |Required GPIO pins| |22|
