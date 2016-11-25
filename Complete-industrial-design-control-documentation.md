@@ -212,7 +212,25 @@
 |Balancing Indicator| 6 LEDs | 
 |Charging Status| 1 LED |
 |Dimension|82.7 x 140.5 x 45.7|mm|
-|Weight|310|grams
+|Weight|310|grams|
+
+>###Mechanical Specifications:
+
+|Parameters|Values|Units|
+|----------|------|-----|
+|Dimensions|
+|Weight|
+|Payload|
+|Clearance|
+|Angle of Inclination|15|degree|
+|Wheel Radius|127|mm|
+|Axial Shaft Radius|
+|Axial Shaft Length|
+|Timer Pulley Radius|
+|Driver Shaft Radius|
+|Length of Timer Belt|
+|Distance b/w Two Axial Shafts|
+|Distance b/w Driver Shaft & Driven Shaft|
 
 
 
