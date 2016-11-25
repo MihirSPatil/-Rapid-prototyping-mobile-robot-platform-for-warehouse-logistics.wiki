@@ -11,15 +11,15 @@
 |10.| Safety circuit | 80 | 1 | ₹ 80 |
 |11.| Switching circuit | 200 | 1 | 200 |
 |12.| Battery 22.2V 2200mAh | ₹ 4,100| 1 | ₹ 4,100 |
-|22.| Battery charger | 1 | ₹ 2,190 |
-|13.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 | 
-|14.| Tubular Rods | |
-|15.| Nut & Bolts | |
-|16.| Timer Belt | |
-|17.| Timer Pulley | |
-|18.| Motor Clamp | |
-|19.| Bearings | |
-|20.| Coupling | |
-|21.| Shaft | |
+|13.| Battery charger | 1 | ₹ 2,190 |
+|14.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 | 
+|15.| Tubular Rods | |
+|16.| Nut & Bolts | |
+|17.| Timer Belt | |
+|18.| Timer Pulley | |
+|19.| Motor Clamp | |
+|20.| Bearings | |
+|21.| Coupling | |
+|22.| Shaft | |
 
 
