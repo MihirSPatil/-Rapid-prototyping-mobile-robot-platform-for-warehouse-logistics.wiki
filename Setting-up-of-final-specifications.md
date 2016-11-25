@@ -21,9 +21,9 @@
 |----------|------|-----|
 |Operating Voltage|3-5|V|
 |Communication|I2C|
-|Gyro|3 Axis|
-|Accelerometer|3 Axis|
-|Magnetic Field Sensor|3 Axis|
+|Gyroscope|3 Axis| rad/sec |
+|Accelerometer|3 Axis| m/sec^2 |
+|Magnetometer|3 Axis|- |
 |No. of I/O pins|4|
 
 **Motor:**
@@ -138,13 +138,13 @@
 |------|------------------------|-------------|------------|------------|
 |1.| Ultrasonic Sensor(HCSR04) | 2 | 4| 8 |
 |2.| IMU(GY-80 module) | 4 | 1 | 4 |
-|3.| T-Rex DAGU ||||
+|3.| T-Rex DAGU |2|1|2|
 |4.| Rotary 24-Pluse encoder | 2 | 4 | 8 |
 |5.| Voltage Sensor | 1 | 1 | 1 |
 |6.| Buzzer | 1 | 1 | 1 |
 |7.| Switching circuit | 3 | 1 | 3 |
 |8.| Current sensor | 1 | 1 | 1 |
-|TOTAL| | | | 22 |
+|TOTAL| | | | 24 |
 
 
 
