@@ -73,3 +73,11 @@ Raspberry Pi3 will be connected to laptop using USB and several programs will be
 4. Motor driver (T-Rex DAGU)
 
 Motor driver will be connected to motor and power supply to the driver will be provided from battery and checked.
+
+5. Motor
+
+Motor will be connected to motor driver(T-Rex DAGU) and it will be checked.
+
+6. Rotary 24-pluse encoder
+
+Encoder will be connected to Raspberry Pi3 
