@@ -63,7 +63,7 @@
 |No. of pins|3|
 
 
-* Buzzer:
+**Buzzer:**
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -77,9 +77,7 @@
 * Emergency Switch: 24 v & 12 v & 5 v
 
 * Emergency Stop: 
-   * >Software
-
-   * >5 A PolyFuse 
+   * >Software 
 
 >###Mechanical Specifications:
 
