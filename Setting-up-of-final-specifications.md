@@ -62,9 +62,6 @@
 |Operational Voltage|3-5|V|
 |No. of pins|3|
 
-**Battery Sensors:**
-
-**Indicators:**
 
 * Buzzer:
 
