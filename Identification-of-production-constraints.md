@@ -2,7 +2,7 @@
 
 * **Design:**
 
-     Constraints on the design is set depending on the ergonomics,manufacturing processes and cost.   
+     Constraints on the design is set depending on the aesthetics,manufacturing processes and cost.   
 
 * **Time:**
 
