@@ -31,15 +31,11 @@ FMEA (Failure mode effects analysis)
 
 | Components | Cause for failure |
 |------------------------|------------------------------------------------------------------------------|
-| Ultrasonic sensors(HCSR04) | 1. Improper connection of wires. 
-2. Sensitivity of the sensor reduces.| 
+| Ultrasonic sensors(HCSR04) | 1. Improper connection of wires.  2. Sensitivity of the sensor reduces.| 
 | Battery | If battery drained out(i.e, no charge) |
-| Raspberry Pi3 | 1. Inadequate power supply. 
-2.Incorrect cabling. |
-| Motor | 1. Inadequate power supply. 
-2. Improper wire connections. |
-| Motor Driver(T-Rex DAGU) | 1. Inadequate power supply. 
-2. If there is no proper communication. |
+| Raspberry Pi3 | 1. Inadequate power supply.  2.Incorrect cabling. |
+| Motor | 1. Inadequate power supply.  2. Improper wire connections. |
+| Motor Driver(T-Rex DAGU) | 1. Inadequate power supply.  2. If there is no proper communication. |
 
 The product is built in such a way that if any one of the above mentioned failure occurs user can easily identify and rectify it and can also replace the component if required.  
 
