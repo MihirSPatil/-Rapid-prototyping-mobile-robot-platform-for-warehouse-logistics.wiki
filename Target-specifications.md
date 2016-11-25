@@ -15,9 +15,9 @@
 |7. |Speed| RPM | 100 rpm|
 |8. |Wheel diameter| mm | 127 mm |
 |9. |Angle of inclination| degree | 15 |
-|10. |Gyro| | 3-Axis |
-|11. |Magnetometer| | 3-Axis |
-|12. |Accelerometer| | 3-Axis |
+|10. |Gyro| - | 3-Axis |
+|11. |Magnetometer| - | 3-Axis |
+|12. |Accelerometer| - | 3-Axis |
 |13. |USB| | 4 |
 |14. |Ethernet| | 1 |
 |15. |HDMI| | 1 |
