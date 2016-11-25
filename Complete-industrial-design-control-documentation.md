@@ -60,24 +60,37 @@
 
 1. Ultrasonic Sensor(HCSR04)
 
-Ultrasonic sensor will be connected to Raspberry Pi3 and and then it will be checked.
+  Ultrasonic sensor will be connected to Raspberry Pi3 and and then it will be checked.
 
 2. IMU (GY-80 modue)
 
-IMU will be connected to Raspberry Pi3 and then readings of accelerometer, gyroscope and barometer will be checked.
+  IMU will be connected to Raspberry Pi3 and then readings of accelerometer, gyroscope and barometer will be checked.
 
 3. Raspberry Pi3
 
-Raspberry Pi3 will be connected to laptop using USB and several programs will be runned on it.
+  Raspberry Pi3 will be connected to laptop using USB and several programs will be runned on it.
 
 4. Motor driver (T-Rex DAGU)
 
-Motor driver will be connected to motor and power supply to the driver will be provided from battery and checked.
+  Motor driver will be connected to motor and power supply to the driver will be provided from battery and checked.
 
 5. Motor
 
-Motor will be connected to motor driver(T-Rex DAGU) and it will be checked.
+  Motor will be connected to motor driver(T-Rex DAGU) and it will be checked.
 
 6. Rotary 24-pluse encoder
 
-Encoder will be connected to Raspberry Pi3 
+  Encoder will be connected to Raspberry Pi3 and readings will be checked.
+
+7. Battery charger
+
+  It will be connected to the battery and will be checked for how much time it will take to charge battery completely.
+
+8. Bot should carry payload of 20Kg
+  While designing the bot in the solidworks 20Kg load was applied and checked. The testing was successful.
+once the bot is manufactured 20Kg load will be applied and it will be checked.
+
+9. Pulley alignment should be proper between motor shaft and wheel shaft
+
+   
+ 
