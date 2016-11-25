@@ -33,6 +33,7 @@
 >### Component Level
 
 >#### Electrical
+
 1. Ultrasonic sensor(HCSR04)
 2. IMU(GY-80 module)
 3. Motor
