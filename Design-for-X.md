@@ -17,13 +17,12 @@
 ![motor shaft coupler](https://cloud.githubusercontent.com/assets/22185827/20637698/7a4e67e2-b3b5-11e6-9d0b-3350e6cdaf74.png)
 ![motor shaft](https://cloud.githubusercontent.com/assets/22185827/20637700/7a5523b6-b3b5-11e6-8d32-4f3e3d146fdc.png)
 * In the above analysis we can see a hole diameter issue.The diameters used are not of standard sizes.However the parts are to be outsourced.This error will be resolved.
-![frame](https://cloud.githubusercontent.com/assets/22185827/20637696/7a209fa6-b3b5-11https://cloud.githubusercontent.com/assets/22185827/20637693/7a1ccd36-b3b5-11e6-8e58-7a8874991d7c.pnge6-9e84-3263420dd80d.png)
+
+![frame](https://cloud.githubusercontent.com/assets/22185827/20637696/7a209fa6-b3b5-11e6-9e84-3263420dd80d.png)
 * Above analysis shows that the frame has issues in diameter sizes and the cut angles.This is however not a problem as the frame is going to me manufactured manually, thus human dexterity resolves toe error.
 
 ![motor shaft hold](https://cloud.githubusercontent.com/assets/22185827/20637699/7a4e8178-b3b5-11e6-8176-8a5aaa0e924a.png)
 * Above analysis shows no error.
-
-
 
 
 
