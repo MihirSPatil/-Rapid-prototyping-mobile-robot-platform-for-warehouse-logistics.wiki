@@ -18,7 +18,6 @@
 
 <div class="page-break"></div><br>
 
-![img_20161023_163610_hdr](https://cloud.githubusercontent.com/assets/22573806/19626161/7c79491a-9948-11e6-81e3-fad7ef2e183c.jpg)
 
 <center>
 <img src = "https://cloud.githubusercontent.com/assets/22573806/19626161/7c79491a-9948-11e6-81e3-fad7ef2e183c.jpg" style = 'height: 12cm!important'></img>

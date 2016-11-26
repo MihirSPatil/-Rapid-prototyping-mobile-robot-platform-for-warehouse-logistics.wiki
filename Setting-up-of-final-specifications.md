@@ -26,6 +26,8 @@
 |Magnetometer|3 Axis|- |
 |No. of I/O pins|4|
 
+<div class="page-break"></div>
+
 **Motor:**
 
 
@@ -34,7 +36,7 @@
 |Rated Torque|255|Kg-cm|
 |Rated speed|94|rpm|
 |No load speed|108|rpm|
-|Gearbox breaking torque|200|Kg-cm| 
+|Gearbox breaking torque|200|Kg-cm|
 |Voltage|18|VDC|
 |NO load current|2.7|Amps|
 |Rated current|18.7|Amps|
@@ -42,7 +44,7 @@
 |Stall current|130|Amps|
 
 **Motor Driver:**
->T-Rex DAGU 
+>T-Rex DAGU
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -53,6 +55,8 @@
 |Communication| USB, Bluetooth, I2C |
 |Reverse voltage protection|yes|
 |No. of I/O pins|6|
+
+<div class="page-break"></div>
 
 **Rotary 24-Pluse Encoder**
 
@@ -76,10 +80,11 @@
 
 * Emergency Switch: 24 v & 12 v & 5 v
 
-* Emergency Stop: 
-   * >Software 
+* Emergency Stop:
+   * >Software
 
->###Mechanical Specifications:
+
+>### Mechanical Specifications:
 
 
 |Parameters|Values|Units|
@@ -89,6 +94,9 @@
 |Payload|20|kg|
 |Clearance|60|mm|
 |Angle of Inclination|15|degree|
+
+|Parameters|Values|Units|
+|----------|------|-----|
 |Wheel Radius|127|mm|
 |Wheel Shaft Diameter|20|mm|
 |Coupling Shaft Diameter|12|mm|
@@ -99,7 +107,7 @@
 |Length of Timer Belt||mm|
 |Distance b/w Driver Shaft & Driven Shaft||mm|
 
-###Battery:
+### Battery:
  >[**Type: Li-Po**](https://goo.gl/RL0VQk)
 
 
@@ -113,7 +121,9 @@
 |Weight of battery| 371 | grams |
 
 
-###Battery Charger:
+<div class="page-break"></div>
+
+### Battery Charger:
  >[SKYRC E6 AC LITHIUM POLYMER BATTERY PACK CHARGER](https://goo.gl/jR4VRa)
 
 |Parameters|Values|Units|
@@ -123,12 +133,12 @@
 |No. of Cells| 6 |
 |Charging Current (Selected by Switch)| 1,2,4,5| A |
 |Current Drain for Balancing| 200 | mA |
-|Balancing Indicator| 6 LEDs | 
+|Balancing Indicator| 6 LEDs |
 |Charging Status| 1 LED |
 |Dimension|82.7 x 140.5 x 45.7|mm|
 |Weight|310|grams
 
->### Required Number Of Pins
+### Required Number Of Pins
 
 |Slno| Components | Number of pins per unit | unit | Total number of pins |
 |------|------------------------|-------------|------------|------------|
@@ -144,7 +154,7 @@
 
 
 
->##Single Board Computer Comparison :
+>## Single Board Computer Comparison :
 
 
 |Parameters|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
@@ -164,15 +174,18 @@
 |Size|85.6mm X 56.5mm|108mm X 60mm||
 |Cost|Rs. 2690|Rs.2829|Rs.4000|
 |Weight|50g|45g|40g|
+
+|Parameters|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
+|-----|-----|----|-----|
 |Lead Time|10 days|12 days|14 days|
 
 **Compatible with respective ROS Version.**
 
 
-> **The Raspberry Pi 3 was the selected Controller for this project. Although it has a lower processing speed than it's competitors, keeping in mind the requirements such as connectivity, cost, lead time, supporting community 
+> **The Raspberry Pi 3 was the selected Controller for this project. Although it has a lower processing speed than it's competitors, keeping in mind the requirements such as connectivity, cost, lead time, supporting community
 as well as compatibility with ROS, the Raspberry Pi 3 proves to be a better choice than the competitors.**
 
-####References :
+### References :
 * [http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/](http://www.lilliputuk.com/news/Latest-News/raspberry-pi-3-vs-odroid-c2/)
 * [http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus](http://www.jeffgeerling.com/blog/2016/review-odroid-c2-compared-raspberry-pi-3-and-orange-pi-plus)
 * [http://wiki.ros.org/jade/Installation/UbuntuARM](http://wiki.ros.org/jade/Installation/UbuntuARM)

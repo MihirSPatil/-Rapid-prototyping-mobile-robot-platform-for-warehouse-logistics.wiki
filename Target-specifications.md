@@ -11,6 +11,11 @@
 |3. |Payload| kg | 30 |
 |4. |Number of wheels| -  | 4 |
 |5. |Torque| Kg-cm | 225 per motor |
+
+<div class="page-break"></div>
+    
+|Index |Specifications|Units|Targeted quantity/Expected/Assumptions|
+|---|------------------------|-------|------------|
 |6. |Power| Watt | 250 W |
 |7. |Speed| RPM | 100 rpm|
 |8. |Wheel diameter| mm | 127 mm |

@@ -1,4 +1,4 @@
->## Suppliers For Key Components
+## Suppliers For Key Components
 
 | Slno | key Components | Cost | links | |
 |------|-----------------|-------------|----------------------------------------------|------------------------------------------|

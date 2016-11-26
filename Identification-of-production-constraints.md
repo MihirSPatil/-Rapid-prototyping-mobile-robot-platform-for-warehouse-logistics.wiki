@@ -1,4 +1,4 @@
-## Identification of production constraints
+
 
 * **Design:**
 
@@ -10,11 +10,11 @@
 
 * **Availability of materials:**
 
-     Availability of materials can be a constraint if the required materials are not available or it cannot be easily replaceable in the future if required. 
+     Availability of materials can be a constraint if the required materials are not available or it cannot be easily replaceable in the future if required.
 
 * **Finance:**
 
-     As there is a constraint on budget we are not able to buy the best available components that are required for our project. Hence, we are using various alternatives to satisfy our requirements. 
+     As there is a constraint on budget we are not able to buy the best available components that are required for our project. Hence, we are using various alternatives to satisfy our requirements.
 
 * **Equipment:**
 

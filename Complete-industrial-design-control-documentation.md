@@ -1,16 +1,16 @@
->## V-Model
+## V-Model
 
 We are using V-model to valiadte the product at each level i.e, System level, Sub-system level and Component level.
 
 ![v-model](https://cloud.githubusercontent.com/assets/22140959/20615777/f5095388-b302-11e6-9302-522cb03f8790.png)
 
->### System Level
+### System Level
 
 1. Raspberry Pi3
 2. Bot
 3. ROS(Robot operating system)
 
->### Sub-System Level
+### Sub-System Level
 
 >#### Electrical
 
@@ -18,6 +18,9 @@ We are using V-model to valiadte the product at each level i.e, System level, Su
 2. Power supply module
 3. GPIO pins extension
 4. Motor driver module
+
+
+<div class="page-break"></div>
 
 >#### Mechanical
 
@@ -32,7 +35,7 @@ We are using V-model to valiadte the product at each level i.e, System level, Su
 2. AMCL
 3. Odometry
 
->### Component Level
+### Component Level
 
 >#### Electrical
 
@@ -53,12 +56,14 @@ We are using V-model to valiadte the product at each level i.e, System level, Su
 5. Bearings
 6. Wheels
 
+<div class="page-break"></div>
+
 >#### Software
 
 1. ROS base
 2. ROS description
 
->### Validation 
+### Validation
 
 1. Ultrasonic Sensor(HCSR04)
 
@@ -91,8 +96,3 @@ We are using V-model to valiadte the product at each level i.e, System level, Su
 8. Bot should carry payload of 20Kg
   While designing the bot in the solidworks 20Kg load was applied and checked. The testing was successful.
 once the bot is manufactured 20Kg load will be applied and it will be checked.
-
-
-
-   
- 

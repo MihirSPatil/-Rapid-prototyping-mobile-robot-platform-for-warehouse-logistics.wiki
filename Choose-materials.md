@@ -1,30 +1,30 @@
->## Material Selection.
+## Material Selection.
 
 
 There are several materials that are available in the market that can be selected to build the mobile robots. But while choosing the material several aspects need to be considered. First and foremost consideration is weight and other factors that need to be considered are cost, strength, easy to use and corrosion resistance etc.
 
 There are many metals available but according to our requirement and constraint we choose mild steel and aluminum6061-T6. Then we selected aluminum6061-T6 based on the below mentioned factors:
 
->##### Weight:
+>### Weight:
 
 Aluminum6061-T6  is the lightest metal than the steel but it doesn’t affect its strength much.
 
->##### Cost:
+>### Cost:
 
 Steel is cheaper than aluminum6061-T6.
 
->##### Easy to work:
+>### Easy to work:
 
 Aluminum6061-T6 is easy to work than steel.
 
->##### Strength:
+>### Strength:
 
 In this category steel take over aluminum6061-T6 i.e, steel has more strength than aluminum6061-T6.
 
->##### Corrosion resistance:
+>### Corrosion resistance:
 
-Aluminum6061-T6 has highest corrosion resistance than any other metal. 
- 
+Aluminum6061-T6 has highest corrosion resistance than any other metal.
+
 
 > **Below graph shows the weight comparison between the different metals.
 

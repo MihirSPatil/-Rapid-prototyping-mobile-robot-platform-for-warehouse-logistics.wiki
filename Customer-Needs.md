@@ -1,4 +1,4 @@
-## Customer Needs 
+
 |No.|Requirements|Wish\Demand|Priority|
 |---|-----|-----------|-----|
 |1. |Product should be easy to operate.| Demand | 8 |
@@ -21,6 +21,9 @@
 |18. |The product should have minimum possible weight.| Demand | 6 |
 |19. |The product should be aesthetically pleasing.| Demand | 7 |
 |20. |The product must conform to industrial standards.| Demand | 7 |
+
+|No.|Requirements|Wish\Demand|Priority|
+|---|-----|-----------|-----|
 |21. |The product shouldn't be noisy .| Demand | 7 |
 |22. |It should be cost effective.| Demand | 8 |
 |23. |It should be able to transport a load of 20-25 kg.| Demand | 8 |

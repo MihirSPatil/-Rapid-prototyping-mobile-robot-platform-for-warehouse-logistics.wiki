@@ -1,4 +1,5 @@
-| Slno | Components | Price | Unit | Cost | 
+
+| Slno | Components | Price | Unit | Cost |
 |------|-----------------|------------------|--------------|------------|
 |1.| Raspberry pi 3 | ₹ 2,499 | 1 | ₹ 2,499 |
 |2.| T'Rex Robot/Motor Controller | ₹ 5,499 | 1 | ₹ 5,499 |
@@ -12,7 +13,7 @@
 |11.| Switching circuit | ₹ 200 | 1 | 200 |
 |12.| Battery 22.2V 2200mAh | ₹ 4,100| 1 | ₹ 4,100 |
 |13.| Battery charger | ₹ 2,190 | 1 | ₹ 2,190 |
-|14.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 | 
+|14.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 |
 |15.| Tubular Rods | |
 |16.| Nuts | ₹2 |||
 |17.| Bolts |₹4 |||
@@ -21,6 +22,7 @@
 |20.| Motor Clamp | |
 |21.| Bearings | ₹ 140| 12 | ₹ 1,680 |
 |22.| Coupling | |
+
+| Slno | Components | Price | Unit | Cost |
+|------|-----------------|------------------|--------------|------------|
 |23.| Shaft | |
-
-

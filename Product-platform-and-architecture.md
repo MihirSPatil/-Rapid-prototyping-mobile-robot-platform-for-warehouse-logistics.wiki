@@ -5,6 +5,8 @@
 
 **The Product Architecture  is based on a Hybrid robotic paradigm, which incorporates the best concepts of both the Hierarchical as well  as the Reactance robotic paradigms. As it eliminates problems such as system lag and prevents the lock-down of resources during operation, it proves to be the best fit for our envisioned product.**
 
+<div class="page-break"></div>
+
 >1. **The robot first plans (deliberates) how to best decompose a task into subtasks (also called “mission planning”) and then what are the suitable behaviours to accomplish each subtask.**
 
 >2. **Then the behaviours starts executing as per the Reactive Paradigm.**
@@ -15,4 +17,3 @@
 # Product Platform
 ## [ROS] (http://www.ros.org/about-ros/)
 >ROS is an open-source, meta-operating system for your robot. It provides the services you would expect from an operating system, including hardware abstraction, low-level device control, implementation of commonly-used functionality, message-passing between processes, and package management.
-
