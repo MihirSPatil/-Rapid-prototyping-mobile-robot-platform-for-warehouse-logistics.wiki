@@ -23,12 +23,15 @@
 
 
 ### System-level design
+
 3. [Develop plan for production options and extended product family if required](Develop-plan-for-production-options-and-extended-product-family-if-required)
 3. [Generate alternative product architectures](Generate-alternative-product-architectures)
 3. [Define major subsystems and interfaces](Define-major-subsystems-and-interfaces)
 3. [Refine industrial design](Refine-industrial-design)
 3. [Identify suppliers for key components](Identify-suppliers-for-key-components)
 3. [Perform make-buy analysis](Perform-make-buy-analysis)
+3. [Circuits](Circuits)
+3. [Software Architecture](Software-Architecture)
 3. [Define final assembly scheme](Define-final-assembly-scheme)
 
 

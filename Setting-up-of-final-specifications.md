@@ -21,9 +21,9 @@
 |----------|------|-----|
 |Operating Voltage|3-5|V|
 |Communication|I2C|
-|Gyro|3 Axis|
-|Accelerometer|3 Axis|
-|Magnetic Field Sensor|3 Axis|
+|Gyroscope|3 Axis| rad/sec |
+|Accelerometer|3 Axis| m/sec^2 |
+|Magnetometer|3 Axis|- |
 |No. of I/O pins|4|
 
 **Motor:**
@@ -62,11 +62,8 @@
 |Operational Voltage|3-5|V|
 |No. of pins|3|
 
-**Battery Sensors:**
 
-**Indicators:**
-
-* Buzzer:
+**Buzzer:**
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -80,28 +77,27 @@
 * Emergency Switch: 24 v & 12 v & 5 v
 
 * Emergency Stop: 
-   * >Software
-
-   * >5 A PolyFuse 
+   * >Software 
 
 >###Mechanical Specifications:
 
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Dimensions|
-|Weight|
-|Payload|
-|Clearance|
+|Dimensions||mm x mm x mm
+|Weight|32|kg|
+|Payload|20|kg|
+|Clearance|60|mm|
 |Angle of Inclination|15|degree|
 |Wheel Radius|127|mm|
-|Axial Shaft Radius|
-|Axial Shaft Length|
-|Timer Pulley Radius|
-|Driver Shaft Radius|
-|Length of Timer Belt|
-|Distance b/w Two Axial Shafts|
-|Distance b/w Driver Shaft & Driven Shaft|
+|Wheel Shaft Diameter|20|mm|
+|Coupling Shaft Diameter|12|mm|
+|Wheel Shaft Length||mm|
+|Wheel Timer Pulley Outer Diameter|83|mm|
+|Motor Timer Pulley Outer Diameter|32|mm|
+|Motor Shaft Diameter|8|mm|
+|Length of Timer Belt||mm|
+|Distance b/w Driver Shaft & Driven Shaft||mm|
 
 ###Battery:
  >[**Type: Li-Po**](https://goo.gl/RL0VQk)
@@ -138,13 +134,13 @@
 |------|------------------------|-------------|------------|------------|
 |1.| Ultrasonic Sensor(HCSR04) | 2 | 4| 8 |
 |2.| IMU(GY-80 module) | 4 | 1 | 4 |
-|3.| T-Rex DAGU ||||
+|3.| T-Rex DAGU |2|1|2|
 |4.| Rotary 24-Pluse encoder | 2 | 4 | 8 |
 |5.| Voltage Sensor | 1 | 1 | 1 |
 |6.| Buzzer | 1 | 1 | 1 |
-|7.| Charging circuit | 3 | 1 | 3 |
+|7.| Switching circuit | 3 | 1 | 3 |
 |8.| Current sensor | 1 | 1 | 1 |
-|TOTAL| | | | 22 |
+|TOTAL| | | | 24 |
 
 
 
