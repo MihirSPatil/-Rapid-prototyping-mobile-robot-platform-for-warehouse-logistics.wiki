@@ -12,16 +12,22 @@
 
 ![img_20161023_163411_hdr](https://cloud.githubusercontent.com/assets/22573806/19626158/7b0f1db6-9948-11e6-98b5-943c87b027ed.jpg)
 
+<div class="page-break"></div><br>
 
 ![img_20161023_163432_hdr](https://cloud.githubusercontent.com/assets/22573806/19626157/7b0b4812-9948-11e6-9b39-5bb088be8cc0.jpg)
 
+<div class="page-break"></div><br>
 
 ![img_20161023_163610_hdr](https://cloud.githubusercontent.com/assets/22573806/19626161/7c79491a-9948-11e6-81e3-fad7ef2e183c.jpg)
 
+<center>
+<img src = "https://cloud.githubusercontent.com/assets/22573806/19626161/7c79491a-9948-11e6-81e3-fad7ef2e183c.jpg" style = 'height: 12cm!important'></img>
+</center>
+<div class="page-break"></div><br>
 
 ![img_20161023_163815_hdr](https://cloud.githubusercontent.com/assets/22573806/19626160/7b946656-9948-11e6-82e4-0c8520cc7bfe.jpg)
 
- 
+
 ### Comparison Chart
 
 |Criterion|Weightage|Concept #1|Concept #2|Concept #3|Concept #4|Concept #5|Concept #6|Concept #7|

@@ -1,6 +1,7 @@
-## Assessment of new technology 
+## Assessment of new technology
+## Assessment of new technology
 
->## Software
+## Software
 
 >#### 1.Robot operating system(ROS)
 
@@ -16,35 +17,35 @@ At the lowest level, ROS offers a message passing interface that provides inter-
 * publish/subscribe anonymous message passing
 
 * recording and playback of messages
- 
-* request/response remote procedure calls 
 
-* distributed parameter system 
+* request/response remote procedure calls
+
+* distributed parameter system
 
 **Robot-Specific Features:**
 
-In addition to the core middleware components, ROS provides common robot-specific libraries and tools that will get your robot up and running quickly. 
+In addition to the core middleware components, ROS provides common robot-specific libraries and tools that will get your robot up and running quickly.
 
 **Here are just a few of the robot-specific capabilities that ROS provides:**
 
-* Standard Message Definitions for Robots 
+* Standard Message Definitions for Robots
 
-* Robot Geometry Library 
+* Robot Geometry Library
 
-* Robot Description Language 
+* Robot Description Language
 
-* Preemptable Remote Procedure Calls 
+* Preemptable Remote Procedure Calls
 
-* Diagnostics 
+* Diagnostics
 
-* Pose Estimation 
+* Pose Estimation
 
 * Localization
 
-* Mapping 
+* Mapping
 
 * Navigation
- 
+
 **Integration with other libraries:**
 
 ROS provides seamless integration with following libraries
@@ -68,7 +69,7 @@ MRDS supports building multi - robot systems. In addition, MRDS offers easy HMI 
 for web browsers.
 
 >#### 3. CoRoBa
- 
+
 Architecture CoRoBa (Controlling Robots with CORBA) is organizing a mobile robot control
 system or a multi - robot system into three basic types of modules: SENSOR, PROCESSOR,
 ACTUATOR, where SENSOR is responsible for collecting data from the sensors, PROCESSOR
@@ -78,11 +79,12 @@ CORBA is independent from programming language or operating system Colon (2006).
 
 
 
->## Hardware
+## Hardware
 
 #### Single-Board Computer
 
 A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
+
 
 **Variety of Single-board computers are:**
 
@@ -107,6 +109,7 @@ The Raspberry Pi is a series of credit card-sized single-board computers develop
 
 The Wandboard is a low cost board based on the i.MX6 multicore ARM Cortex-A9 family of processors. In consists of a core module based on the EDM standard and a simple to extend baseboard.
 
+
 #### System On Chip(SOC):
 
 >###### 1.NVIDIA Tegra Apalis:
@@ -126,18 +129,14 @@ Mini-ITX boards can often be used in cases designed for ATX, micro-ATX and other
 
 
 
->## Wheel control mechanism
+## Wheel control mechanism
 
 >#### Skid steer drive:
 
-Skid steering is a driving mechanism implemented on vehicles with either tracks or wheels which uses differential drive concept.
-
-This method engages one side of the wheels and turning is done by generating differential velocity at opposite side of a vehicle as the wheels in the vehicle are non-steerable.
-
-In differentially driven robot, there is a castor which balances the robot and in Skid Steer drive, the castor is replaced with two driving wheels. Suppose robot need to turn left; then the right wheels are driven forward and the left wheels are driven backward until the robot turns right. If the drive continuous in the same way, then the robot will have   360° turn with almost 0 radius. Suppose if there are four wheels attached on each side, then the front and rear wheels rotate more and the center wheels almost skid to turn. Thus the name Skid steer.
+Skid steering is a driving mechanism implemented on vehicles with either tracks or wheels which uses differential drive concept.This method engages one side of the wheels and turning is done by generating differential velocity at opposite side of a vehicle as the wheels in the vehicle are non-steerable.In differentially driven robot, there is a castor which balances the robot and in Skid Steer drive, the castor is replaced with two driving wheels. Suppose robot need to turn left; then the right wheels are driven forward and the left wheels are driven backward until the robot turns right. If the drive continuous in the same way, then the robot will have   360° turn with almost 0 radius. Suppose if there are four wheels attached on each side, then the front and rear wheels rotate more and the center wheels almost skid to turn. Thus the name Skid steer.
 
 
->## Communication Protocols
+## Communication Protocols
 
 >#### 1. USB
 
@@ -157,9 +156,3 @@ Systems communicating over Ethernet divide a stream of data into shorter pieces 
 >## Wi-Fi
 
 Wi-Fi or WiFi is a local area wireless computer networking technology that allows electronic devices to connect to the network, mainly using the 2.4 gigahertz (12 cm) UHF and 5 gigahertz (6 cm) SHF ISM radio bands.
-
-
-
-
-
-
