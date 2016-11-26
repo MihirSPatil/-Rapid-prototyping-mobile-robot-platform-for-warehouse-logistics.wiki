@@ -2,7 +2,7 @@
 
 >### Design for Manufacturability
 
-![dfm](https://cloud.githubusercontent.com/assets/22140959/20586815/cb6ec1fa-b22d-11e6-946e-f37a75c80c47.png)
+![frame](https://cloud.githubusercontent.com/assets/22185827/20637696/7a209fa6-b3b5-11e6-9e84-3263420dd80d.png)
 
 * Above analysis shows that the frame can be easily manufactured. 
 
