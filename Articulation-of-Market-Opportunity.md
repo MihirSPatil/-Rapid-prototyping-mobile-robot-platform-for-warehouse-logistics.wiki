@@ -1,4 +1,6 @@
-## Articulation Of Market Opportunity:
+
+# Articulation Of Market Opportunity:
+
  As developing product is based on the rapid prototyping platform it can be used in various fields.
 
 ## 1. Manufacturing industries
