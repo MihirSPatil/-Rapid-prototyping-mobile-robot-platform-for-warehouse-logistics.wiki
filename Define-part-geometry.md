@@ -72,3 +72,7 @@
 
 ![timerpulley wheel_shaft](https://cloud.githubusercontent.com/assets/22140959/20636595/7c73c050-b395-11e6-9fa2-21368eecfd9c.png)
 
+>## Frame
+
+![tri 1](https://cloud.githubusercontent.com/assets/22140959/20637846/b52b838c-b3b9-11e6-868d-df90e73d8bb7.jpg)
+
