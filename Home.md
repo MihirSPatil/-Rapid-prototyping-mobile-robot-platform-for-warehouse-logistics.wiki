@@ -48,3 +48,5 @@
 4. [Approved embodiment design](Approved embodiment design)
 
 ### Gantt Chart & Work Breakdown Structure
+5. [Gantt Chart](Gantt Chart)
+5. [Work Breakdown Structure](Work Breakdown Structure)
