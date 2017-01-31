@@ -18,7 +18,7 @@
 |---|------------------------|-------|------------|
 |6. |Power| Watt | 250 W |
 |7. |Speed| RPM | 100 rpm|
-|8. |Wheel diameter| mm | 127 mm |
+|8. |Wheel diameter| mm | 203.2 mm |
 |9. |Angle of inclination| degree | 15 |
 |10. |Gyroscope| rad/sec | 3-Axis |
 |11. |Magnetometer| - | 3-Axis |
