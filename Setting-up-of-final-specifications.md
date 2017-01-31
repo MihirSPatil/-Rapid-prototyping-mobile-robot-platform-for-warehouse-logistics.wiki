@@ -97,15 +97,11 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Wheel Radius|127|mm|
+|Wheel Radius|101.6|mm|
 |Wheel Shaft Diameter|20|mm|
 |Coupling Shaft Diameter|12|mm|
 |Wheel Shaft Length||mm|
-|Wheel Timer Pulley Outer Diameter|83|mm|
-|Motor Timer Pulley Outer Diameter|32|mm|
 |Motor Shaft Diameter|8|mm|
-|Length of Timer Belt||mm|
-|Distance b/w Driver Shaft & Driven Shaft||mm|
 
 ### Battery:
  >[**Type: Li-Po**](https://goo.gl/RL0VQk)
