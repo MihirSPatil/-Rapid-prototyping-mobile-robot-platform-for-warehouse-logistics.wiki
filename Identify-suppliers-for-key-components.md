@@ -3,7 +3,7 @@
 | Slno | key Components | Cost | links | |
 |------|-----------------|-------------|----------------------------------------------|------------------------------------------|
 |1.| Raspberry pi 3 | ₹2,916 | https://goo.gl/rpSzJn | https://goo.gl/VruYBy |
-|2.| T'Rex Robot/Motor Controller | ₹ 5,499 | https://goo.gl/NXMs5n | https://goo.gl/ejEBjH |
+|2.| T'Rex Robot/Motor Controller | ₹5,499 | https://goo.gl/NXMs5n | https://goo.gl/ejEBjH |
 |3.| Planetary geared motor | ₹5,400 | https://goo.gl/v01jHw |  
 |4.| Wheels 8 inch * 4 | ₹2,700 | S.P Road, Bangalore. |  
 |5.| Tubular Rods | | JK Hardware| Kopikkar Road, Hubli |
