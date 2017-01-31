@@ -9,4 +9,4 @@
 |5.| Tubular Rods | | JK Hardware| Kopikkar Road, Hubli |
 |6.| Nut & Bolts | | Asean Hardware|Kopikkar Road, Hubli |
 |7.| Battery 22.2V 2200mAh | ₹4,100 | https://goo.gl/Hzxlmd | https://goo.gl/D3grDP |
-|8.| SKYRC E6 AC Li-Po battery charger | ₹ 2,290 | |
+|8.| SKYRC E6 AC Li-Po battery charger | ₹ 2,290 | https://goo.gl/jR4VRa |
