@@ -54,12 +54,12 @@
 
 ### Revised Work
 
+6. [Setting up of final specifications](Setting up of final specifications)
 6. [Mechanical Design](Mechanical Design)
 6. [Detail Design](Detail Design)
 6. [Define final assembly scheme](Define final assembly scheme)
 6. [Define part geometry](Define part geometry)
 6. [Define piece production processes](Define piece production processes)
 6. [Circuits](Circuits)
-6. [Setting up of final specifications](Setting up of final specifications)
 6. [Estimation of manufacturing costs](Estimation of manufacturing costs)
 
