@@ -62,4 +62,4 @@
 6. [Define piece production processes](Define piece production processes)
 6. [Circuits](Circuits)
 6. [Estimation of manufacturing costs](Estimation of manufacturing costs)
-
+6. [Component Pro
