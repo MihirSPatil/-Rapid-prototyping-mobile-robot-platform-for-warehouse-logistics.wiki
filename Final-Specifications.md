@@ -15,7 +15,7 @@
 |No. of I/O pins|2|
 
 **IMU:**
->GY-80
+>GY-87
 
 |Parameters|Values|Units|
 |----------|------|-----|
