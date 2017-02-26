@@ -64,3 +64,4 @@
 6. [Estimation of manufacturing cost](Estimation of manufacturing cost)
 6. [Component Procurement](Component Procurement)
 6. [Component testing](Component testing)
+6.1 [Test plan](Test plan)
