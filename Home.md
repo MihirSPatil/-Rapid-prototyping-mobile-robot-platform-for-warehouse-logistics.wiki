@@ -57,7 +57,7 @@
 6. [Final Specifications](Final Specifications)
 6. [Mechanical Design](Mechanical Design)
 6. [Detail Design](Detail Design)
-6. [Define final assembly scheme](Define final assembly scheme)
+6. [Final Assembly Scheme](Final Assembly Scheme)
 6. [Part Geometry](Part Geometry)
 6. [Define Piece Production Process](Define Piece Production Process)
 6. [Circuits](circuits)
