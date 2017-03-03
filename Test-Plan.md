@@ -56,7 +56,7 @@ Following table shows the criteria of the each component that should be tested
 | 8 | Kinect | Communication with laptop and visual feedback. |
 | 9 | 12V Buzzer | Audio |
 | 10 | IMU(GY-87) | Module communicating properly with arduino and readings of accelerometer, gyroscope and barometer |
-| 11 | Arduino Pro Mini |
-| 12 | Rotary encoders |
-| 13 | Raspberry Pi3 shield |
-| 14 | Li-Po battery(22.2 V and 7.4 V) |
+| 11 | Arduino Pro Mini | Serial communication by blinking LED. |
+| 12 | Rotary encoders | Pose,velocity and Position feedback |
+| 13 | Raspberry Pi3 shield | 1.Checking connectivity between each GPIO pin and shield pin  2.Connecting the sensor and reading the values |
+| 14 | Li-Po battery(22.2 V and 7.4 V) | Voltage check, current check and total time of discharge |
