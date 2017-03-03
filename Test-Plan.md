@@ -45,17 +45,17 @@ This section provides the details about the component/hardware that should be te
 Following table shows the criteria of the each component that should be tested
 
 | Slno | Components | Criteria to be tested |
-|-------|-------------------------------------|-------------------------------------------------------------------------------------------|
-| 1 | Raspberry Pi3 |
-| 2 | Planetary Geared Motors |
-| 3 | Ultrasonic Sensors |
-| 4 | Motor Driver |
-| 5 | KT-684 Relay and 5V relay |
-| 6 | Camera |
-| 7 | Lidar |
-| 8 | Kinect |
-| 9 | 12V Buzzer |
-| 10 | IMU(GY-87) |
+|-------|-------------------------------------|------------------------------------------------------------------------------------------------|
+| 1 | Raspberry Pi3 | Proper communication, compatibility with ROS.|
+| 2 | Planetary Geared Motors | Speed, clockwise and anti-clockwise rotation of motor shaft. |
+| 3 | Ultrasonic Sensors | Range of the sensor,Obstacle detection |
+| 4 | Motor Driver | Proper communication with motor, controlling speed of motor. |
+| 5 | KT-684 Relay and 5V relay | NO and NC working properly. |
+| 6 | Camera | Clarity and compatibility with raspberry pi3 and also with laptop. |
+| 7 | Lidar | Communication with raspberry pi3, range and object detection. |
+| 8 | Kinect | Communication with laptop and visual feedback. |
+| 9 | 12V Buzzer | Audio |
+| 10 | IMU(GY-87) | Module communicating properly with arduino and readings of accelerometer, gyroscope and barometer |
 | 11 | Arduino Pro Mini |
 | 12 | Rotary encoders |
 | 13 | Raspberry Pi3 shield |
