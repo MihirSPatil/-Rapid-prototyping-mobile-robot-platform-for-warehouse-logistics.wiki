@@ -14,6 +14,7 @@ The purpose of this document is to provide the information about the test approa
 * Master test plan
 
 >### Test Items
+
 This section provides the details about the component/hardware that should be tested.
 
 |Slno|Components|
@@ -99,15 +100,15 @@ Following table shows the criteria of the each component that should be tested
 
 >### Mechanical testing
 
-1.Chassis:
+###### 1.Chassis:
           Building the model in solidworks and carrying out stress test, drop test, buckle test using loads more that are 125% of the calculated payload.
 
-2.Motor-Shaft-wheel testing:
+####### 2.Motor-Shaft-wheel testing:
         The motor, the bearing housing, the shaft couplings, the wheels and the motor clamps are assembled and motor is made to run to drive the wheels to find errors in mechanism, assembly, alignment and manufacturing.
 
-3.Post manufacturing test:
+###### 3.Post manufacturing test:
 * After the sheet metal is cut, all hole alignments and sheet bend angles are checked against the part drawings.
 * After the chassis is welded together, it is loaded at the rated payload.
 
-4.Post assembly test:
+###### 4.Post assembly test:
   Bot is made to execute basic maneuvers (forward, reverse, left turn, right turn, attack angle test)
