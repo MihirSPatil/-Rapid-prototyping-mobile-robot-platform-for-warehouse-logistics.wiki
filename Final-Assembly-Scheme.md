@@ -1,7 +1,7 @@
 >## Wiring Diagram
 
 
-![wiring diagram1](https://cloud.githubusercontent.com/assets/22140959/23403037/39cabc70-fdd4-11e6-85d9-99669a61c094.png)
+![wiring diagram2](https://cloud.githubusercontent.com/assets/22140959/23542515/a12b6aae-0013-11e7-875b-a862421f2c02.png)
 
 
 >## Assembly Scheme
