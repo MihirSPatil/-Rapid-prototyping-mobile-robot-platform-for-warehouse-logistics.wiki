@@ -31,3 +31,10 @@ This section provides the details about the component/hardware that should be te
 | 12 | Rotary encoders |
 | 13 | Raspberry Pi3 shield |
 | 14 | Li-Po battery(22.2 V and 7.4 V) |
+
+
+
+|---------------------|-------------------------------------------------------------------------------------------|
+| Actuation unit | Motors + Motor driver + Battery + Charger |
+| Sensors unit | 1.Sensors + Raspberry Pi3 + Battery     2.Senors + Arduino Nano  |
+| Additional modules | 1.Camera + laptop  2.Kinect +  laptop  + Power Supply |
