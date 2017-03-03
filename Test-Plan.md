@@ -70,6 +70,8 @@ Following table shows the criteria of the each component that should be tested
 | Switching circuit | 1.Connectivity Check 2.Voltage reading 3.Switching of relay 4.Checking connection between Charger circuit and battery. |
 
 ### Approach
+
+
 | Slno | Components | Testing Method |
 |---------|------------------------------------------------------------------|-----------------------------------------------------------------------|
 | 1 | Raspberry Pi3 | 1.Connecting raspberry pi3 to the system and dumping basic code it is checked. 2.Then ROS is installed and in built packages are tested. |
@@ -86,4 +88,11 @@ Following table shows the criteria of the each component that should be tested
 | 12 | Rotary encoders | Rotary encoder is connected to the wheel shaft and monitored the real time values using arduino. |
 | 13 | Raspberry Pi3 shield | Using multimeter connectivity between GPIO pins and Shield pins are checked. |
 | 14 | Li-Po battery(22.2 V and 7.4 V) | Battery is connected to components and checked for total discharge time. |
+
+| Unit | |
+|-------------------------------------|--------------------------------------------------------------------------------------|
+| Actuation unit | Motor is connected to motor driver and power supply is provided through battery, appropriate code is dumped and tested. |
+| Sensors unit | Ultrasonic sensors are connected to raspberry Pi3 and all the required libraries downloaded and readings are taken. IMU(GY-87) and rotary encoders are connected to arduino nano and appropriate code is dumped and readings of the sensors taken. |
+| Additional modules | 1.Camera is connected to raspberry pi3 and appropriate algorithm is used and camera is tested. 2.Kinect is connected to laptop and appropriate package and launch file is used to test. |
+| Switching circuit | 1.Connectivity between each pins from microcontroller and other terminals are checked using multi-meter. 2.Connect battery to the switching circuit and read the voltage readings in arduino GUI. 3.According to the voltage readings of the battery switching of relay is checked. 4.First battery is connected to the switching circuit, when the battery voltage is lower than the threshold the connectivity between the battery terminals and charger terminal are checked. |
 
