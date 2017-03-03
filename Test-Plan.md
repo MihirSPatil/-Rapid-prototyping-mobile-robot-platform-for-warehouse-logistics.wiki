@@ -1,4 +1,33 @@
 >## Test Plan
 
->### Introduction
+### Introduction
 The purpose of this document is to provide the information about the test approach for the Rapid Prototyping Platform For Mobile Robotics. This includes components/software that should to be tested, test methodologies, resources required.
+
+#### Objectives:
+* To identify the components/software that should be tested
+* To identify the criteria of components/software that should be tested
+* To ensure all the components, modules and the system work as intended
+
+#### References:
+* Test plan template IEEE-829
+* Master test plan
+
+### Test Items
+This section provides the details about the component/hardware that should be tested.
+
+|Slno|Components|
+|-----|-------------------------------------------------------------------|
+| 1 | Raspberry Pi3 |
+| 2 | Planetary Geared Motors |
+| 3 | Ultrasonic Sensors |
+| 4 | Motor Driver |
+| 5 | KT-684 Relay and 5V relay |
+| 6 | Camera |
+| 7 | Lidar |
+| 8 | Kinect |
+| 9 | 12V Buzzer |
+| 10 | IMU(GY-87) |
+| 11 | Arduino Pro Mini |
+| 12 | Rotary encoders |
+| 13 | Raspberry Pi3 shield |
+| 14 | Li-Po battery(22.2 V and 7.4 V) |
