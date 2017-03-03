@@ -33,7 +33,7 @@ This section provides the details about the component/hardware that should be te
 | 14 | Li-Po battery(22.2 V and 7.4 V) |
 
 
-
+| Unit | |
 |---------------------|-------------------------------------------------------------------------------------------|
 | Actuation unit | Motors + Motor driver + Battery + Charger |
 | Sensors unit | 1.Sensors + Raspberry Pi3 + Battery     2.Senors + Arduino Nano  |
