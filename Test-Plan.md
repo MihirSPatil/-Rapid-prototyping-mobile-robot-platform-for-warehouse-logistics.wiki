@@ -1,6 +1,6 @@
 >## Test Plan
 
-### Introduction
+>### Introduction
 The purpose of this document is to provide the information about the test approach for the Rapid Prototyping Platform For Mobile Robotics. This includes components/software that should to be tested, test methodologies, resources required.
 
 #### Objectives:
@@ -12,7 +12,7 @@ The purpose of this document is to provide the information about the test approa
 * Test plan template IEEE-829
 * Master test plan
 
-### Test Items
+>### Test Items
 This section provides the details about the component/hardware that should be tested.
 
 |Slno|Components|
@@ -40,7 +40,7 @@ This section provides the details about the component/hardware that should be te
 | Additional modules | 1.Camera + laptop  2.Kinect +  laptop  + Power Supply |
 | Switching circuit | Arduino Pro Mini + relay + resistors + Encoder+ Bluetooth module |
 
-### Features To Be Tested
+>### Features To Be Tested
 
 Following table shows the criteria of the each component that should be tested
 
@@ -69,7 +69,7 @@ Following table shows the criteria of the each component that should be tested
 | Additional modules | 1.Proper connection and interface between the components. 2.Compatibility with the ROS and Raspberry Pi3 3.Readings of the sensors |
 | Switching circuit | 1.Connectivity Check 2.Voltage reading 3.Switching of relay 4.Checking connection between Charger circuit and battery. |
 
-### Approach
+>### Approach
 
 
 | Slno | Components | Testing Method |
@@ -96,3 +96,17 @@ Following table shows the criteria of the each component that should be tested
 | Additional modules | 1.Camera is connected to raspberry pi3 and appropriate algorithm is used and camera is tested. 2.Kinect is connected to laptop and appropriate package and launch file is used to test. |
 | Switching circuit | 1.Connectivity between each pins from microcontroller and other terminals are checked using multi-meter. 2.Connect battery to the switching circuit and read the voltage readings in arduino GUI. 3.According to the voltage readings of the battery switching of relay is checked. 4.First battery is connected to the switching circuit, when the battery voltage is lower than the threshold the connectivity between the battery terminals and charger terminal are checked. |
 
+>### Mechanical testing
+
+>1.Chassis:
+          Building the model in solidworks and carrying out stress test, drop test, buckle test using loads more that are 125% of the calculated payload.
+
+>2.Motor-Shaft-wheel testing:
+        The motor, the bearing housing, the shaft couplings, the wheels and the motor clamps are assembled and motor is made to run to drive the wheels to find errors in mechanism, assembly, alignment and manufacturing.
+
+>3.Post manufacturing test:
+* After the sheet metal is cut, all hole alignments and sheet bend angles are checked against the part drawings.
+* After the chassis is welded together, it is loaded at the rated payload.
+
+>4.Post assembly test:
+  Bot is made to execute basic maneuvers (forward, reverse, left turn, right turn, attack angle test)
