@@ -60,3 +60,11 @@ Following table shows the criteria of the each component that should be tested
 | 12 | Rotary encoders | Pose,velocity and Position feedback |
 | 13 | Raspberry Pi3 shield | 1.Checking connectivity between each GPIO pin and shield pin  2.Connecting the sensor and reading the values |
 | 14 | Li-Po battery(22.2 V and 7.4 V) | Voltage check, current check and total time of discharge |
+
+
+| Unit | |
+|---------------------------------|-----------------------------------------------------------------------------------------------|
+| Actuation unit | 1.Proper connection and interface between all the components 2.Motor speed control and torque according to user input. |
+| Sensors unit | 1.Proper connection and interface between all the sensors and controller. 2.Proper communication with raspberry pi3 3.Readings of sensors |
+| Additional modules | 1.Proper connection and interface between the components. 2.Compatibility with the ROS and Raspberry Pi3 3.Readings of the sensors |
+| Switching circuit | 1.Connectivity Check 2.Voltage reading 3.Switching of relay 4.Checking connection between Charger circuit and battery. |
