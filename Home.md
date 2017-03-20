@@ -35,7 +35,7 @@
 
 
 ### Phase 4: Detailed design
-4. [Develop marketing plan](Develop marketing plan)
+4. [Develop marketing plan](Develop-marketing-plan)
 4. [Design for X](Design for X)
 4. [Define part geometry](Define part geometry)
 4. [Choose materials](Choose materials)
