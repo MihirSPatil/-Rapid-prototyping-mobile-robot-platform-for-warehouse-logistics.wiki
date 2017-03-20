@@ -1,4 +1,4 @@
-##Major Project
+## Major Project
 ### Phase 1: Planning
 1. [Mission statement](Mission-statement)
 1. [Articulation of market opportunity](Articulation-of-market-opportunity)
