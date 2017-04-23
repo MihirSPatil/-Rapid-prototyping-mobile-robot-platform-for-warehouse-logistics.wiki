@@ -1,4 +1,4 @@
-#Index
+# Index
 ### Planning
 1. [Mission statement](Mission-statement)
 1. [Articulation of market opportunity](Articulation-of-market-opportunity)
@@ -44,3 +44,23 @@
 4. [Define piece production processes](Define-piece-production-processes)
 4. [Define quality assurance processes](Define-quality-assurance-processes)
 4. [Approved embodiment design](Approved-embodiment-design)
+
+
+### Gantt Chart & Work Breakdown Structure
+5. [Gantt Chart](Gantt-Chart)
+5. [Work Breakdown Structure](Work-Breakdown-Structure)
+
+
+### Revised Work
+
+6. [Final Specifications](Final-Specifications)
+6. [Mechanical Design](Mechanical-Design)
+6. [Detail Design](Detail-Design)
+6. [Final Assembly Scheme](Final-Assembly-Scheme)
+6. [Part Geometry](Part-Geometry)
+6. [Define Piece Production Process](Define-Piece-Production-Process)
+6. [Circuits](circuits)
+6. [Estimation of manufacturing cost](Estimation-of-manufacturing-cost)
+6. [Component Procurement](Component-Procurement)
+6. [Test Plan](Test-Plan)
+6. [Component Testing Report](Component-Testing-Report)
