@@ -19,7 +19,7 @@
 | 15 | 2 x 40 Pin Header  ||
 | 16 | HC - 05 ||
 | 17 | USB to TTL ||
-| 18 | Arduino Pro mini ||
+| 18 | Arduino MEGA ||
 | 19 | 7824 Transistor ||
 | 20 | Relay RN2912 x 2 ||
 | 21 | Kinect Charger ||
