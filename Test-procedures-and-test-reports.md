@@ -112,7 +112,7 @@ Bot is made to execute basic maneuvers (forward, reverse, left turn, right turn,
 * Many algorithms are developed and tested individually. Then all those are integrated and simulated in ROS using in-built packages.
 
 >### System testing	
-*After complete assembly of the bot, first it is tested indoor and checked whether it will satisfy the requirement. 
-*Then it is tested outdoor and checked whether it can climb the specified attack angle.
+* After complete assembly of the bot, first it is tested indoor and checked whether it will satisfy the requirement. 
+* Then it is tested outdoor and checked whether it can climb the specified attack angle.
 
 
