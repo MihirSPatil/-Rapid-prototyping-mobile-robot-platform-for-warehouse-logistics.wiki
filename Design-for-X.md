@@ -2,3 +2,4 @@
 
 The parts for the assembly were designed so as to reduce manufacturing time, costs and assembly complexity. The material used is 1mm thick stainless steel sheet, making for a flexible and lightweight body which is easy to work with. Other parts include flange bearings which are easily available thus reducing both costs and time overheads  usually involved in making separate bearing housings. As a result the bot has a reduced number of parts that need to manufactured. Belts and pulley are used in the bot which can easily be mounted and disengaged if necessary without having to disturb wheel and motor sub-assemblies. There are cut-outs provided in the frame of the bot itself, these holes allow for wires to travel across the whole bot at various places, the reducing the clutter and allowing for a very compact assembly schema.
 
+>### Design for 
