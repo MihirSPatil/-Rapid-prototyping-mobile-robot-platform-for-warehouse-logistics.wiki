@@ -7,7 +7,7 @@
 |4.| Ultrasonic Sensor (HC-SR04) | ₹ 111.5/-| 2 | ₹ 446/- |
 |5.| IMU (GY-80 module) | ₹ 915/- | 1 | ₹ 915/- |
 |6.| Rotary 24-Pluse encoder | ₹ 175/- | 4 | ₹ 700/-|
-|7.| Battery 22.2V 5200mAh | ₹ 6000/-| 1 | ₹ 6000/- |
+|7.| Li-Po Battery 22.2V 5200mAh | ₹ 6000/-| 1 | ₹ 6000/- |
 |8.| Battery charger | ₹ 2,290/- | 1 | ₹ 2,290/- |
 |9.| 8 inch Wheels | ₹ 650/- | 4 | ₹ 2600/-|
 |10.| Sheet Metal |  ₹  2800/-| 1 |  ₹ 2800/-|
