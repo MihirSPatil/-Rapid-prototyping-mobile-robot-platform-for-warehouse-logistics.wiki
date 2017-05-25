@@ -173,14 +173,14 @@ All the criteria of the switching circuit is successfully tested according to th
 
 >### Mechanical Testing
 
-#### Chassis:
+#### 1.Chassis:
 * The model is built in solidworks and the stress test is carried out for 85 kg payload which is 125% of the given payload.
 * The result of this test is matching with the required specification.
 
-#### Motor-Shaft-wheel testing:
+#### 2.Motor-Shaft-wheel testing:
 After the assembly of Motor,Shaft and wheels their alignment were Successfully checked by the rotating a wheel.
 
-#### Post manufacturing test:
+#### 3.Post manufacturing test:
 * After the sheet metal is cut their hole alignment and bending radius are checked against the drawing.
 * After welding of the cut pieces of sheet metal again the hole alignment is checked for any variations.
 * There was small misalignment which was causing problem for fixing shaft.
