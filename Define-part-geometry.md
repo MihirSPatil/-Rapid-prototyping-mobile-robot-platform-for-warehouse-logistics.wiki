@@ -35,13 +35,14 @@
 
 ![4](https://cloud.githubusercontent.com/assets/22140959/26455908/286e8d46-4189-11e7-92e5-9fd499c96c74.png)
 
-## Corner Edge
+### Corner Edge
 
 ![5](https://cloud.githubusercontent.com/assets/22140959/26455942/3f697592-4189-11e7-9494-6bf17bfb1317.png)
 
 
 ![6](https://cloud.githubusercontent.com/assets/22140959/26455963/57bd1a40-4189-11e7-9ceb-efca82ce2ef7.png)
 
+### Rib
 
 ![7](https://cloud.githubusercontent.com/assets/22140959/26455976/5e7e335a-4189-11e7-8f1c-47ca5f34ce89.png)
 
