@@ -5,7 +5,7 @@
 |2.| MD30C DC Motor Driver | ₹ 2900/- | 4| ₹ 11600/- |
 |3.| Planetary geared motor | ₹ 5777.5/- | 4 | ₹ 23,110/- |
 |4.| Ultrasonic Sensor (HC-SR04) | ₹ 111.5/-| 2 | ₹ 446/- |
-|5.| IMU (GY-80 module) | ₹ 915/- | 1 | ₹ 915/- |
+|5.| IMU (GY-87 module) | ₹ 915/- | 1 | ₹ 915/- |
 |6.| Rotary 24-Pluse encoder | ₹ 175/- | 4 | ₹ 700/- |
 |7.| Li-Po Battery 22.2V 5200mAh | ₹ 6000/-| 1 | ₹ 6000/- |
 |8.| Battery charger | ₹ 2,290/- | 1 | ₹ 2,290/- |
