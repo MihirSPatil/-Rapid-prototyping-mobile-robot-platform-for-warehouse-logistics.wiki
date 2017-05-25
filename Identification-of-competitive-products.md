@@ -28,8 +28,6 @@ with the hobbyist community.
 * mini-ITX board.
 * 113mm clearance.
 
-<div class="page-break"></div>
-
 ## 2. KUKA youbot
 >It is an omni-directional platform developed by KUKA robotics.It boasts  the developer support of KUKA robotics. Developed as an open source development platform for UGV applications in industries, it is popular with solution providers and application developers.
 
@@ -54,8 +52,6 @@ with the hobbyist community.
 * Aesthetic and Functional design more suited to factory floor.
 * Accessory include Arms with multiple gripper solutions to develop applications upon.
 
-<div class="page-break"></div>
-
 ## 3. AGVS Robot
 >AGVS robot is a robot for logistics transport. It is motorized by two motors controlling direction and traction. The robot has a low profile chassis, making it suitable for movement under hospital roller containers.
 
@@ -78,8 +74,6 @@ with the hobbyist community.
 * The robot is equipped with a mechanical braking system which acts in case of power loss or failure.
 * The braking distance is calculated depending on the load conditions, velocity, slope, wheels waste or friction. The laser sensor adjusts the braking distance with the maximum load and velocity.
 * The kinematic configuration of the robot allows the following of curves in an optimal way.
-
-<div class="page-break"></div>
 
 ## 4. Mobile Robot MP-500
 >Its main task is the transport of material, parts and other payload between arbitrary destinations. But in the same way as a robot arm is much more flexible than a simple machine, the MP-500, being a mobile robot, is much more capable than traditional AGV. The MP-500 is especially suited for frequently changing transportation applications in dynamic environments.
