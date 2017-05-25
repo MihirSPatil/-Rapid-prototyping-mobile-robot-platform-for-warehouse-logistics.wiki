@@ -48,14 +48,11 @@
 |Parameters|Values|Units|
 |----------|------|-----|
 |No. of Channels|1|
-|Voltage| 6-30 | V |
+|Voltage| 24 | V |
 |Average Current per motor| 30 | A |
 |Maximum Current per motor (peak)| 80 | A |
-|Communication| USB, Bluetooth, I2C |
 |Reverse voltage protection|yes|
-|No. of I/O pins|6|
-
-<div class="page-break"></div>
+|No. of I/O pins|3|
 
 **Rotary 24-Pluse Encoder**
 
@@ -64,16 +61,6 @@
 |No. of Sensors|4|
 |Operational Voltage|3-5|V|
 |No. of pins|3|
-
-
-**Buzzer:**
-
-|Parameters|Values|Units|
-|----------|------|-----|
-|Decibels |100|dB|
-|Voltage|12|V|
-|Current|15|mA|
-|No. of pins|2|
 
 **Safety:**
 
@@ -88,19 +75,19 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Dimensions||mm x mm x mm
+|Dimensions| |mm x mm x mm
 |Weight|32|kg|
-|Payload|20|kg|
+|Payload| 65 |kg|
 |Clearance|60|mm|
-|Angle of Inclination|15|degree|
+|Angle of Inclination| 30 |degree|
 
 |Parameters|Values|Units|
 |----------|------|-----|
 |Wheel Radius|101.6|mm|
-|Wheel Shaft Diameter|20|mm|
+|Wheel Shaft Diameter| 15 |mm|
 |Coupling Shaft Diameter|12|mm|
-|Wheel Shaft Length||mm|
-|Motor Shaft Diameter|8|mm|
+|Wheel Shaft Length| |mm|
+|Motor Shaft Diameter| 8 |mm|
 
 ### Battery:
  >[**Type: Li-Po**](https://goo.gl/RL0VQk)
@@ -116,8 +103,6 @@
 |Weight of battery| 371 | grams |
 
 
-<div class="page-break"></div>
-
 ### Battery Charger:
  >[SKYRC E6 AC LITHIUM POLYMER BATTERY PACK CHARGER](https://goo.gl/jR4VRa)
 
@@ -131,7 +116,7 @@
 |Balancing Indicator| 6 LEDs |
 |Charging Status| 1 LED |
 |Dimension|82.7 x 140.5 x 45.7|mm|
-|Weight|310|grams
+|Weight|310|grams|
 
 ### Required Number Of Pins
 
@@ -139,13 +124,12 @@
 |------|------------------------|-------------|------------|------------|
 |1.| Ultrasonic Sensor(HCSR04) | 2 | 4| 8 |
 |2.| IMU(GY-80 module) | 4 | 1 | 4 |
-|3.| T-Rex DAGU |2|1|2|
+|3.| MD30C DC Motor Driver | 3 | 4 | 12 |
 |4.| Rotary 24-Pluse encoder | 2 | 4 | 8 |
-|5.| Voltage Sensor | 1 | 1 | 1 |
-|6.| Buzzer | 1 | 1 | 1 |
-|7.| Switching circuit | 3 | 1 | 3 |
-|8.| Current sensor | 1 | 1 | 1 |
-|TOTAL| | | | 24 |
+|5.| Voltage Sensor | 1 | 2 | 2 |
+|6.| Switching circuit | 3 | 1 | 3 |
+|7.| Current sensor | 1 | 1 | 1 |
+|TOTAL| | | | 38 |
 
 
 
