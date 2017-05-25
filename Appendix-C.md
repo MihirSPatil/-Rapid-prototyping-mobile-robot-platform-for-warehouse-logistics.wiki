@@ -2,24 +2,13 @@
 
 ![imu sch](https://cloud.githubusercontent.com/assets/22185876/20626610/e3c2ea56-b340-11e6-85cc-d3e6b13a082c.jpg)
 
-## IMU(GY-87) PCB board
-
-![imu brd](https://cloud.githubusercontent.com/assets/22185876/20626609/e390fa1e-b340-11e6-8a83-529dec80d5b5.jpg)
-
 
 ## Ultrasonic Sensor Schematic
 
 ![ultrasonic sensor sch](https://cloud.githubusercontent.com/assets/22185876/20626614/e3e74d7e-b340-11e6-9c88-e9bd6c7cf5fa.jpg)
-
-## Ultrasonic Sensor PCB Board
-
-![ultrasonic sensor brd](https://cloud.githubusercontent.com/assets/22185876/20626613/e3e53e76-b340-11e6-96d3-6592103d720c.jpg)
 
 
 ## Raspberry Pi3 shield Schematic
 
 ![raspberry pi shield sch](https://cloud.githubusercontent.com/assets/22185876/20626612/e3e1874a-b340-11e6-8f4a-cafd0197326b.jpg)
 
-## Raspberry Pi3 shield PCB board
-
-![raspberry pi shield brd](https://cloud.githubusercontent.com/assets/22185876/20626611/e3e092f4-b340-11e6-8543-c85b306e153d.jpg) 
