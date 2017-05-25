@@ -44,8 +44,6 @@ In addition to the core middleware components, ROS provides common robot-specifi
 - Navigation
 
 
-<div class="page-break"></div>
-
 **Integration with other libraries:**
 
 ROS provides seamless integration with following libraries
@@ -75,8 +73,6 @@ Architecture CoRoBa (Controlling Robots with CORBA) is organizing a mobile robot
 A single-board computer (SBC) is a complete computer built on a single circuit board, with microprocessor(s), memory, input/output (I/O) and other features required of a functional computer. Single-board computers were made as demonstration or development systems, for educational systems, or for use as embedded computer controllers. Many types of home computer or portable computer integrated all their functions onto a single printed circuit board.
 
 
-<div class="page-break"></div>
-
 **Variety of Single-board computers are:**
 
 > #### 1 Orange Pi PC
@@ -100,8 +96,6 @@ The Raspberry Pi is a series of credit card-sized single-board computers develop
 The Wandboard is a low cost board based on the i.MX6 multicore ARM Cortex-A9 family of processors. In consists of a core module based on the EDM standard and a simple to extend baseboard.
 
 
-<div class="page-break"></div>
-
 ## System On Chip(SOC):
 
 > #### 1.NVIDIA Tegra Apalis:
@@ -118,7 +112,6 @@ The Colibri ARM Family consists of SODIMM sized Computer on Modules. The family 
 
 Mini-ITX is a low-power motherboard, developed by VIA Technologies in 2001\. They are commonly used in small-configured computer systems. Mini-ITX boards can often be used in cases designed for ATX, micro-ATX and other ATX variants if desired.
 
-<div class="page-break"></div>
 
 # Wheel control mechanism
 
