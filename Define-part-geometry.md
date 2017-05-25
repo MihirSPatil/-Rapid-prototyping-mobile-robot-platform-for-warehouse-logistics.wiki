@@ -51,9 +51,9 @@
 
 ![11](https://cloud.githubusercontent.com/assets/22140959/26456132/d0a99816-4189-11e7-9d73-ee0c33c5f2c8.png)
 
-## Bottom Back Plate
+## Bottom Rear Plate
 
 ![12](https://cloud.githubusercontent.com/assets/22140959/26456145/dafbd3a6-4189-11e7-9a08-418ee68a31e7.png)
 
-## Top Back Plate
+## Top Rear Plate
 ![13](https://cloud.githubusercontent.com/assets/22140959/26456244/2683d940-418a-11e7-807e-d3b230a338a2.png)
