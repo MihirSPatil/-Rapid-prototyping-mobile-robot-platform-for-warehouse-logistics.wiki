@@ -28,7 +28,7 @@ Developing an autonomous ground vehicle based on rapid prototyping platform.
 
 * Geared motor
 
-* Tubular pipes for chassis
+* Sheet metal
 
 * Microprocessor
 
