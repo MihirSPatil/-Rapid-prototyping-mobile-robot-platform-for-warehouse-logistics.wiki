@@ -163,10 +163,15 @@ All the criteria of the switching circuit is successfully tested according to th
 
 
 #### Actuation Unit
+* Motor is connected to motor driver.
+* Then driver is connected to arduino and the ROS code dumped to arduino.
+* Then all connections were checked and power supply is provided to motor driver.
+* Then Motor is tested successfully for the given speed and direction.
 
 #### Sensor Unit
 
-
+* Sensors(GY-87 and Encoders) were connected to arduino and checked their connections first. 
+* Then ROS code is dumped and the readings of the sensors are noted and the interface between the sensors is verified successfully. 
 #### Mechanical
 
 #### Software
