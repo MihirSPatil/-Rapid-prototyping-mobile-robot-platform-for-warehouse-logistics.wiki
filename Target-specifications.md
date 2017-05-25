@@ -11,10 +11,6 @@
 |3. |Payload| kg | 30 |
 |4. |Number of wheels| -  | 4 |
 |5. |Torque| Kg-cm | 225 per motor |
-
-    
-|Index |Specifications|Units|Targeted quantity/Expected/Assumptions|
-|---|------------------------|-------|------------|
 |6. |Power| Watt | 250 W |
 |7. |Speed| RPM | 100 rpm|
 |8. |Wheel diameter| mm | 203.2 mm |
@@ -28,4 +24,4 @@
 |16. |Memory| GB | 1 |
 |17. |Motor Current| A | 40 A per motor |
 |18. |Number of channels| - | 2-channel|
-|29. |Required GPIO pins| - |24|
+|19. |Required GPIO pins| - |24|
