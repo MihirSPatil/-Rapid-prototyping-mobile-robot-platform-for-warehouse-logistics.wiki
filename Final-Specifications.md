@@ -74,7 +74,7 @@
 |Parameters|Values|Units|
 |----------|------|-----|
 |Dimensions| |mm x mm x mm
-|Weight|28|kg|
+|Weight|25|kg|
 |Payload| 65 |kg|
 |Clearance|60|mm|
 |Angle of Inclination| 30 |degree|
