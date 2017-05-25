@@ -31,10 +31,11 @@
 
 ![3](https://cloud.githubusercontent.com/assets/22140959/26455888/17237204-4189-11e7-8bd6-ca0f8a338058.png)
 
-### Central Ribs
+### Center Ribs
 
 ![4](https://cloud.githubusercontent.com/assets/22140959/26455908/286e8d46-4189-11e7-92e5-9fd499c96c74.png)
 
+## Corner Edge
 
 ![5](https://cloud.githubusercontent.com/assets/22140959/26455942/3f697592-4189-11e7-9494-6bf17bfb1317.png)
 
