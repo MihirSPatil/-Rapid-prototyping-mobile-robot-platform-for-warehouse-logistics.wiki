@@ -106,3 +106,13 @@ The motor, the bearing housing, the shaft couplings, the wheels and the motor cl
 
 #### 4.Post assembly test:
 Bot is made to execute basic maneuvers (forward, reverse, left turn, right turn, attack angle test)
+
+>### Software testing
+* Creating an urdf file the model is simulated in Gazebo RVIZ.
+* Many algorithms are developed and tested individually. Then all those are integrated and simulated in ROS using in-built packages.
+
+>### System testing	
+*After complete assembly of the bot, first it is tested indoor and checked whether it will satisfy the requirement. 
+*Then it is tested outdoor and checked whether it can climb the specified attack angle.
+
+
