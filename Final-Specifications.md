@@ -25,8 +25,6 @@
 |Magnetometer|3 Axis|- |
 |No. of I/O pins|4|
 
-<div class="page-break"></div>
-
 **Motor:**
 
 
@@ -80,9 +78,6 @@
 |Payload| 65 |kg|
 |Clearance|60|mm|
 |Angle of Inclination| 30 |degree|
-
-|Parameters|Values|Units|
-|----------|------|-----|
 |Wheel Radius|101.6|mm|
 |Wheel Shaft Diameter| 15 |mm|
 |Coupling Shaft Diameter|12|mm|
@@ -153,9 +148,6 @@
 |Size|85.6mm X 56.5mm|108mm X 60mm||
 |Cost|Rs. 2690|Rs.2829|Rs.4000|
 |Weight|50g|45g|40g|
-
-|Parameters|Raspberry Pi 3|Orange Pi Plus|ODROID C2|
-|-----|-----|----|-----|
 |Lead Time|10 days|12 days|14 days|
 
 **Compatible with respective ROS Version.**
