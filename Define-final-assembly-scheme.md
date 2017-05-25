@@ -1,6 +1,6 @@
 >## Wiring Diagram
 
-![untitled diagram](https://cloud.githubusercontent.com/assets/22124761/20615796/16d644b2-b303-11e6-97ed-9b5d82094fb6.png)
+![wiring diagram3](https://cloud.githubusercontent.com/assets/22140959/26459017/a981fe8c-4192-11e7-9204-7ef5e6be7961.png)
 
 
 >## Assembly Scheme
