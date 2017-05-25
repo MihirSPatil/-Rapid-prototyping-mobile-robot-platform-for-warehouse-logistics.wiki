@@ -18,4 +18,4 @@
 
 * **Equipment:**
 
-     The manufacturing of the stainless steel frame of the robot requires welding and drilling methods not doable with available equipment, alternate solution being we get the frame manufactured from industry professionals.
+     The manufacturing of the Aluminium frame of the robot requires welding methods not doable with available equipment, alternate solution being we get the frame manufactured from industry professionals.
