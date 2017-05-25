@@ -24,15 +24,13 @@ This section provides the details about the component/hardware that should be te
 | 3 | Ultrasonic Sensors |
 | 4 | Motor Driver |
 | 5 | KT-684 Relay and 5V relay |
-| 6 | Camera |
-| 7 | Lidar |
-| 8 | Kinect |
-| 9 | 12V Buzzer |
-| 10 | IMU(GY-87) |
-| 11 | Arduino Pro Mini |
-| 12 | Rotary encoders |
-| 13 | Raspberry Pi3 shield |
-| 14 | Li-Po battery(22.2 V and 7.4 V) |
+| 6 | Kinect |
+| 7 | 12V Buzzer |
+| 8 | IMU(GY-87) |
+| 9 | Arduino Pro Mini |
+| 10 | Rotary encoders |
+| 11 | Raspberry Pi3 shield |
+| 12 | Li-Po battery(22.2 V and 7.4 V) |
 
 
 | Unit | |
@@ -53,15 +51,13 @@ Following table shows the criteria of the each component that should be tested
 | 3 | Ultrasonic Sensors | Range of the sensor,Obstacle detection |
 | 4 | Motor Driver | Proper communication with motor, controlling speed of motor. |
 | 5 | KT-684 Relay and 5V relay | NO and NC working properly. |
-| 6 | Camera | Clarity and compatibility with raspberry pi3 and also with laptop. |
-| 7 | Lidar | Communication with raspberry pi3, range and object detection. |
-| 8 | Kinect | Communication with laptop and visual feedback. |
-| 9 | 12V Buzzer | Audio |
-| 10 | IMU(GY-87) | Module communicating properly with arduino and readings of accelerometer, gyroscope and barometer |
-| 11 | Arduino Pro Mini | Serial communication by blinking LED. |
-| 12 | Rotary encoders | Pose,velocity and Position feedback |
-| 13 | Raspberry Pi3 shield | 1.Checking connectivity between each GPIO pin and shield pin  2.Connecting the sensor and reading the values |
-| 14 | Li-Po battery(22.2 V and 7.4 V) | Voltage check, current check and total time of discharge |
+| 6 | Kinect | Communication with laptop and visual feedback. |
+| 7 | 12V Buzzer | Audio |
+| 8 | IMU(GY-87) | Module communicating properly with arduino and readings of accelerometer, gyroscope and barometer |
+| 9 | Arduino Pro Mini | Serial communication by blinking LED. |
+| 10 | Rotary encoders | Pose,velocity and Position feedback |
+| 11 | Raspberry Pi3 shield | 1.Checking connectivity between each GPIO pin and shield pin  2.Connecting the sensor and reading the values |
+| 12 | Li-Po battery(22.2 V and 7.4 V) | Voltage check, current check and total time of discharge |
 
 
 | Unit | |
@@ -81,15 +77,13 @@ Following table shows the criteria of the each component that should be tested
 | 3 | Ultrasonic Sensors | Sensors are connected to arduino and ultrasonic sensor code is dumped and then range of the sensor is tested. |
 | 4 | Motor Driver | 1.Without load first driver output is checked using multimeter and also varying PWM pin we will check output. 2.Then motor is connected and checked. |
 | 5 | KT-684 Relay and 5V relay | 1.First without connecting to power supply it is checked using multimeter. 2.Then power supply is provided and checked whether it is switching or no. |
-| 6 | Camera | Camera is connected to raspberry pi3 using USB and it is tested using the in-built package in ROS.  |
-| 7 | Lidar | It will be connected to raspberry pi3 using USB and power supply is provided and is tested using packages and launch flies. |
-| 8 | Kinect | This is connected to laptop and tested using packages. |
-| 9 | 12V Buzzer | Buzzer is connected to the battery and tested. |
-| 10 | IMU(GY-87) | GY-80 module is connected to arduino and the appropriate code is dumped and then tested. |
-| 11 | Arduino Pro Mini | Arduino Pro Mini is first connected to PC and code is dumped to check the serial communication by blinking LED. |
-| 12 | Rotary encoders | Rotary encoder is connected to the wheel shaft and monitored the real time values using arduino. |
-| 13 | Raspberry Pi3 shield | Using multimeter connectivity between GPIO pins and Shield pins are checked. |
-| 14 | Li-Po battery(22.2 V and 7.4 V) | Battery is connected to components and checked for total discharge time. |
+| 6 | Kinect | This is connected to laptop and tested using packages. |
+| 7 | 12V Buzzer | Buzzer is connected to the battery and tested. |
+| 8 | IMU(GY-87) | GY-80 module is connected to arduino and the appropriate code is dumped and then tested. |
+| 9 | Arduino Pro Mini | Arduino Pro Mini is first connected to PC and code is dumped to check the serial communication by blinking LED. |
+| 10 | Rotary encoders | Rotary encoder is connected to the wheel shaft and monitored the real time values using arduino. |
+| 11 | Raspberry Pi3 shield | Using multimeter connectivity between GPIO pins and Shield pins are checked. |
+| 12 | Li-Po battery(22.2 V and 7.4 V) | Battery is connected to components and checked for total discharge time. |
 
 | Unit | |
 |-------------------------------------|--------------------------------------------------------------------------------------|
