@@ -12,10 +12,7 @@
 
 >## Reactive Architecture
 
-
 ![architecture 2](https://cloud.githubusercontent.com/assets/22140959/19616707/faf0188a-9837-11e6-8494-e13ebbd5b7d0.png)
-
-<div class="page-break"></div>
 
 ## Reactive Architecture
 
