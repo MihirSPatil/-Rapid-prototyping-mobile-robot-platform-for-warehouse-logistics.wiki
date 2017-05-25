@@ -73,7 +73,7 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Dimensions| 530x620x203 |mm x mm x mm
+|Dimensions| 530x620x203 |mm x mm x mm|
 |Weight| 25 |kg|
 |Payload| 65 |kg|
 |Clearance| 65 |mm|
