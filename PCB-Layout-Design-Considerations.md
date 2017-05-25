@@ -5,6 +5,7 @@ PCB(Printed circuit board) design is an important element in the electronics sys
 * Adequate Board area
 * Number of layers required
 * Determined the standard track width to be used
-* considered the standard track size for lines carrying current
+* Jumper pins should be as minimum as possible
 * Sufficient area for cooling around the hot components
+* Power line shouldn't be 90 degree 
  
