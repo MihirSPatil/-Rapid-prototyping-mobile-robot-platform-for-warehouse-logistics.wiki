@@ -43,11 +43,11 @@
 |Stall current|130|Amps|
 
 **Motor Driver:**
->T-Rex DAGU
+>MD30C DC Motor Driver 
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|No. of Channels|2|
+|No. of Channels|1|
 |Voltage| 6-30 | V |
 |Average Current per motor| 18 | A |
 |Stall Current per motor| 40 | A |
