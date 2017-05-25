@@ -1,5 +1,5 @@
 
-### Top Plate & peripheral panel base &  bottom plate & side panels
+### Top Plate & Bottom Plate & Side Plates & Inner Plates
 *  All parts are lazer cut to dimension.
 *  The cut sheets are bent appropriately.
 
