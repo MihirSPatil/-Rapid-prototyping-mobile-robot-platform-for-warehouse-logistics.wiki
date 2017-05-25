@@ -1,6 +1,6 @@
 ## Vision Statement
 
-**Developing a rapid prototyping platform based on unmanned ground vehicle.**
+Developing a rapid prototyping platform based on unmanned ground vehicle.**
 
 
   
