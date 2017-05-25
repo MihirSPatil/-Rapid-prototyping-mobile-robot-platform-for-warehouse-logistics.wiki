@@ -12,7 +12,6 @@
 |4. |Number of wheels| -  | 4 |
 |5. |Torque| Kg-cm | 225 per motor |
 
-<div class="page-break"></div>
     
 |Index |Specifications|Units|Targeted quantity/Expected/Assumptions|
 |---|------------------------|-------|------------|
