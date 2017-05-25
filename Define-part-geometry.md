@@ -58,6 +58,10 @@
 
 ![13](https://cloud.githubusercontent.com/assets/22140959/26456244/2683d940-418a-11e7-807e-d3b230a338a2.png)
 
+## Timer Pulley
+
+![15](https://cloud.githubusercontent.com/assets/22140959/26464054/0e91edda-41a4-11e7-97ff-30ee3aa76895.png)
+
 ### Logo
 
 ![8](https://cloud.githubusercontent.com/assets/22140959/26455985/64868388-4189-11e7-9085-7ce023c7a43b.png)
