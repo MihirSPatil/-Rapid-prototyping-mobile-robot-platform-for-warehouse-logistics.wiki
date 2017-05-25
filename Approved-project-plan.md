@@ -12,7 +12,7 @@ This platform will provide a base for implementing diverse solutions in the fiel
 To design a Mobile Robot with a high degree of modularity such that it is not limited in its purported applications.
 
 
-### PROJECT DESCRIPTION
+### Project Description
 
 
 a. Project Title:		      ThunderBolt
@@ -22,7 +22,7 @@ d. Duration:	                      One year
 e. Estimated Budget Requirement:      Rs.55000-60000
 
 
-### BACKGROUND
+### Background
 
 
 Mobile robotics is a field that has seen an unending trend of providing multiple research and development opportunity, this is due to the fact that they can be implemented in almost every field of modern engineering. Applications: Exploration (deep sea, space etc), Defense (mine detection and disable etc) and industrial application (material handling).
@@ -31,19 +31,18 @@ In the aforementioned application only a few have seen the implementation of aut
 
 Even though the technology in the field of robotics has been increasing, the usage of the robots and their technology is limited in India because of the inadequate of resources and high initial investment. In our project we are developing a robot which is relatively cost effective and can be used in various platforms.
 
-### PROJECT OBJECTIVES
-
+### Project Objectives
 
 * To provide a rapid prototyping platform for research and development.
 * To provide modularity for multiple applications.
 
-### DESIRED IMPACT AND OUTCOME OF THE PROJECT
+### Desired Impact And Outcome Of The Project
 
 * It will provide stepping stone for the research and development in mobile robotics. 
 * They are many unexplored opportunities for mobile robots which can be realized using our platform.
 * The outcome of the project provides rapid prototyping platform with respect to mobile robotics.
 
-### RISK MANAGEMENT PLAN
+### Risk Management Plan
 
 Risk 1: Failure of the said components to perform according to said specifications.
 Effect : 1. waste of project development time.
