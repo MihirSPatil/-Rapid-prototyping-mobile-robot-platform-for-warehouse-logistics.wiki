@@ -49,8 +49,8 @@
 |----------|------|-----|
 |No. of Channels|1|
 |Voltage| 6-30 | V |
-|Average Current per motor| 18 | A |
-|Stall Current per motor| 40 | A |
+|Average Current per motor| 30 | A |
+|Maximum Current per motor (peak)| 80 | A |
 |Communication| USB, Bluetooth, I2C |
 |Reverse voltage protection|yes|
 |No. of I/O pins|6|
