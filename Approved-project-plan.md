@@ -58,3 +58,7 @@ Risk 3 : system integration problem
 Effect: 1. cause project delay
         2. increases cost of the projected
  Proposed risk management method: Following standards and guidelines for testing and integrating.
+
+## Gantt Chart
+
+![ros-agv_gantt chart](https://cloud.githubusercontent.com/assets/22140959/23338123/aea6a878-fc27-11e6-81c8-cbc124152211.png)
