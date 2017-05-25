@@ -1,23 +1,17 @@
 
 | Slno | Components | Price | Unit | Cost |
 |------|-----------------|------------------|--------------|------------|
-|1.| Raspberry pi 3 | ₹ 2,916 | 1 | ₹ 2,916 |
-|2.| T'Rex Robot/Motor Controller | ₹ 5,499 | 1 | ₹ 5,499 |
-|3.| Planetary geared motor | ₹ 5,400 | 4 | ₹ 21,600 |
-|5.| Ultrasonic Sensor (HC-SR04) | ₹ 150 | 4 | ₹ 600 |
-|6.| IMU (GY-80 module) | ₹ 1,400 | 1 | ₹ 1,400 |
-|7.| Rotary 24-Pluse encoder | ₹ 150 | 4 | ₹ 600 |
-|8.| Buzzer | ₹ 10 | 1 | ₹ 10 |
-|9.| Voltage sensor | ₹ 10 | 1 | ₹ 10 |
-|10.| Safety circuit | ₹ 80 | 1 | ₹ 80 |
-|11.| Switching circuit | ₹ 200 | 1 | 200 |
-|12.| Battery 22.2V 2200mAh | ₹ 4,100| 1 | ₹ 4,100 |
-|13.| Battery charger | ₹ 2,290 | 1 | ₹ 2,290 |
-|14.| 10 inch Wheels | ₹ 2,900 | 4 | ₹ 11,600 |
-|15.| Tubular Rods | |
-|16.| Nuts | ₹2 |||
-|17.| Bolts |₹4 |||
-|18.| Motor Clamp | |
-|19.| Bearings | ₹ 140| 12 | ₹ 1,680 |
-|20.| Coupling | |
-|21.| Shaft | |
+|1.| Raspberry pi 3 | ₹ 2916.35 /- | 1 | ₹ 2916.35 /- |
+|2.| MD30C DC Motor Driver | ₹ 2900/- | 4| ₹ 11600/- |
+|3.| Planetary geared motor | ₹ 5777.5/- | 4 | ₹ 23,110/- |
+|5.| Ultrasonic Sensor (HC-SR04) | ₹ 111.5/-| 2 | ₹ 446/- |
+|6.| IMU (GY-80 module) | ₹ 915/- | 1 | ₹ 915/- |
+|7.| Rotary 24-Pluse encoder | ₹ 175/- | 4 | ₹ 700/-|
+|12.| Battery 22.2V 5200mAh | ₹ 6000/-| 1 | ₹ 6000/- |
+|13.| Battery charger | ₹ 2,290/- | 1 | ₹ 2,290/- |
+|14.| 8 inch Wheels | ₹ 650/- | 4 | ₹ 2600/-|
+|15.| Sheet Metal |  ₹  2800/-| 1 |  ₹ 2800/-|
+|15.| Sheet Metal laser cutting & bending |  ₹  3400/-| 1 |  ₹ 3400/-|
+|15.| Custom Circuits |  ₹  1552/-| 1 |  ₹ 1552/-|
+|19.| Bearings | ₹ 275/-| 12 | ₹ 2200/- |
+|21.| Wheel Shaft | ₹  137.5/-| 4|   ₹ 550/-|
