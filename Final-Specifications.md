@@ -73,14 +73,14 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|Dimensions| |mm x mm x mm
-|Weight|25|kg|
+|Dimensions| 530*620*203 |mm x mm x mm
+|Weight| 25 |kg|
 |Payload| 65 |kg|
-|Clearance|60|mm|
+|Clearance| 65 |mm|
 |Angle of Inclination| 30 |degree|
-|Wheel Radius|101.6|mm|
+|Wheel Radius| 101.6 |mm|
 |Wheel Shaft Diameter| 15 |mm|
-|Coupling Shaft Diameter|12|mm|
+|Coupling Shaft Diameter| 12 |mm|
 |Wheel Shaft Length| |mm|
 |Motor Shaft Diameter| 8 |mm|
 
