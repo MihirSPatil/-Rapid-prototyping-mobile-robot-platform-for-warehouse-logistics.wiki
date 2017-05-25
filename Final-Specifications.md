@@ -1,4 +1,3 @@
-
 ## Final Specifications
 
 >### Electronic Specifications:
@@ -15,7 +14,7 @@
 |No. of I/O pins|2|
 
 **IMU:**
->GY-87
+>GY-80
 
 |Parameters|Values|Units|
 |----------|------|-----|
@@ -48,10 +47,10 @@
 
 |Parameters|Values|Units|
 |----------|------|-----|
-|No. of Channels|1|
+|No. of Channels|2|
 |Voltage| 6-30 | V |
-|Average Current per motor| 30 | A |
-|Peak Current| 80 | A |
+|Average Current per motor| 18 | A |
+|Stall Current per motor| 40 | A |
 |Communication| USB, Bluetooth, I2C |
 |Reverse voltage protection|yes|
 |No. of I/O pins|6|
