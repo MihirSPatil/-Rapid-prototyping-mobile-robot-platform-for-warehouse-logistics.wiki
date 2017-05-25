@@ -116,3 +116,67 @@ Bot is made to execute basic maneuvers (forward, reverse, left turn, right turn,
 * Then it is tested outdoor and checked whether it can climb the specified attack angle.
 
 
+>## Test Report
+
+#### 1.Ultrasonic Sensor
+All the ultrasonic sensors are tested as specified in the test method and required range is obtained.
+
+#### 2.IMU(GY-87)
+* GY-87 is tested as said in the test method. But in order to access HMC5883L we need to disable the I2C Master Mode and Sleep Mode, and enable I2C Bypass Mode. 
+* Then the readings from MPU6050 and HMC5883L are successfully taken.
+
+#### 3.Kinect
+
+   
+
+#### 4.Rotary Encoder
+* Rotary encoder is connected to arduino and appropriate library is downloaded and basic code is dumped to arduino and tested.
+* Then the encoder is connected to wheel shaft and ROS code is dumped to arduino and encoder readings are noted and verified successfully.
+
+
+#### 5.Planetary Geared Motors
+All four motors are connected to arduino as mentioned in the testing method and tested and the required features are tested successfully.
+
+#### 6.MD30C DC Motor Driver
+* Power supply is provided to motor driver and it is output is checked using multi-meter without connecting load.
+* Then the motor is connected to driver and rotation of motor in both the direction is checked successfully. 
+
+#### 7.Raspberry Pi
+* Raspberry pi connected to the system and Raspbian is installed according to the guidelines. Then its communication with arduino is checked successfully by dumping some basic code.
+* Then ROS installed on raspberry pi3 but several packages didn’t install properly.
+* So, Raspbian uninstalled and Ubuntu mate is installed. Then ROS installed successfully on raspberry pi3 and its communication also checked successfully.
+    
+#### 8.Arduino Mega
+It is connected to PC and the basic code is dumped. Then its serial communication is checked successfully.
+
+#### 9.Raspberry Pi shield
+The shield is successfully tested according to the method specified in the testing method. 
+
+
+#### 10.Li-Po Battery
+* Battery voltage is checked using voltage sensor before connecting to any components.
+* Then battery is connected to the components and checked for the total discharge time.
+
+	 	 	
+#### 11.Switching circuit
+All the criteria of the switching circuit is successfully tested according to the method specified in the testing method.
+
+
+#### Actuation Unit
+
+#### Sensor Unit
+
+
+#### Mechanical
+
+#### Software
+
+#### System
+
+
+
+
+
+
+
+
