@@ -40,9 +40,9 @@ We are using V-model to valiadte the product at each level i.e, System level, Su
 >#### Electrical
 
 1. Ultrasonic sensor(HCSR04)
-2. IMU(GY-80 module)
+2. IMU(GY-87 module)
 3. Motor
-4. Motor driver(T-Rex DAGU )
+4. Motor driver(MD30C DC Motor Driver)
 5. Arduino board
 6. Battery
 7. Battery charger
@@ -69,7 +69,7 @@ We are using V-model to valiadte the product at each level i.e, System level, Su
 
   Ultrasonic sensor will be connected to Raspberry Pi3 and and then it will be checked.
 
-2. IMU (GY-80 modue)
+2. IMU (GY-87 modue)
 
   IMU will be connected to Raspberry Pi3 and then readings of accelerometer, gyroscope and barometer will be checked.
 
@@ -77,7 +77,7 @@ We are using V-model to valiadte the product at each level i.e, System level, Su
 
   Raspberry Pi3 will be connected to laptop using USB and several programs will be runned on it.
 
-4. Motor driver (T-Rex DAGU)
+4. Motor driver (MD30C DC Motor Driver)
 
   Motor driver will be connected to motor and power supply to the driver will be provided from battery and checked.
 
