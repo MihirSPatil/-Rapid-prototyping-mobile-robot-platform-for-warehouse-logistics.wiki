@@ -36,3 +36,9 @@ Even though the technology in the field of robotics has been increasing, the usa
 
 * To provide a rapid prototyping platform for research and development.
 * To provide modularity for multiple applications.
+
+### DESIRED IMPACT AND OUTCOME OF THE PROJECT
+
+* It will provide stepping stone for the research and development in mobile robotics. 
+* They are many unexplored opportunities for mobile robots which can be realized using our platform.
+* The outcome of the project provides rapid prototyping platform with respect to mobile robotics.
