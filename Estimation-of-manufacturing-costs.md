@@ -16,4 +16,6 @@
 |13.| Bearings | ₹ 275/-| 12 | ₹ 2200/- |
 |14.| Wheel Shaft | ₹  137.5/-| 4|   ₹ 550/- |
 |15.| Arduino Mega | ₹  900/-| 1|   ₹ 900/- |
+|16.| Timer Pulley | | | |
+|17.| Timer Belt | | | |
 | | TOTAL ||| ₹ 61,979.35/- |
