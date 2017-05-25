@@ -42,3 +42,20 @@ Even though the technology in the field of robotics has been increasing, the usa
 * It will provide stepping stone for the research and development in mobile robotics. 
 * They are many unexplored opportunities for mobile robots which can be realized using our platform.
 * The outcome of the project provides rapid prototyping platform with respect to mobile robotics.
+
+### RISK MANAGEMENT PLAN
+
+Risk 1: Failure of the said components to perform according to said specifications.
+Effect : 1. waste of project development time.
+         2. waste of financial resources.
+Proposed risk management method: 1. Rigorous testing of all components and modules.
+                                 2. Procurement of good quality components obtained after a through market survey. 
+
+Risk 2: Expenses may exceed our projected budget.
+Effect:  Compromises in critical areas of the project.
+Proposed risk management method: Well planned approach to building the entire system.
+    
+Risk 3 : system integration problem
+Effect: 1. cause project delay
+        2. increases cost of the projected
+ Proposed risk management method: Following standards and guidelines for testing and integrating.
