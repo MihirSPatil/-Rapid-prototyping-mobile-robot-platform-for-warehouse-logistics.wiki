@@ -118,6 +118,7 @@ Bot is made to execute basic maneuvers (forward, reverse, left turn, right turn,
 
 >## Test Report
 
+>### Component Testing
 #### 1.Ultrasonic Sensor
 All the ultrasonic sensors are tested as specified in the test method and required range is obtained.
 
@@ -132,7 +133,6 @@ All the ultrasonic sensors are tested as specified in the test method and requir
 #### 4.Rotary Encoder
 * Rotary encoder is connected to arduino and appropriate library is downloaded and basic code is dumped to arduino and tested.
 * Then the encoder is connected to wheel shaft and ROS code is dumped to arduino and encoder readings are noted and verified successfully.
-
 
 #### 5.Planetary Geared Motors
 All four motors are connected to arduino as mentioned in the testing method and tested and the required features are tested successfully.
@@ -152,35 +152,32 @@ It is connected to PC and the basic code is dumped. Then its serial communicatio
 #### 9.Raspberry Pi shield
 The shield is successfully tested according to the method specified in the testing method. 
 
-
 #### 10.Li-Po Battery
 * Battery voltage is checked using voltage sensor before connecting to any components.
 * Then battery is connected to the components and checked for the total discharge time.
 
-	 	 	
 #### 11.Switching circuit
 All the criteria of the switching circuit is successfully tested according to the method specified in the testing method.
 
 
-#### Actuation Unit
+>### Actuation Unit
 * Motor is connected to motor driver.
 * Then driver is connected to arduino and the ROS code dumped to arduino.
 * Then all connections are checked and power supply is provided to motor driver.
 * Then Motor is tested successfully for the given speed and direction.
 
-#### Sensor Unit
-
+>### Sensor Unit
 * Sensors(GY-87 and Encoders) were connected to arduino and checked their connections first. 
 * Then ROS code is dumped and the readings of the sensors are noted and the interface between the sensors is verified successfully. 
 
 
-#### Mechanical
-###### Chassis:
+>### Mechanical Testing
 
+#### Chassis:
 * The model is built in solidworks and the stress test is carried out for 85 kg payload which is 125% of the given payload.
 * The result of this test is matching with the required specification.
 
-###### Motor-Shaft-wheel testing:
+#### Motor-Shaft-wheel testing:
 After the assembly of Motor,Shaft and wheels their alignment were Successfully checked by the rotating a wheel.
 
 #### Post manufacturing test:
@@ -190,10 +187,9 @@ After the assembly of Motor,Shaft and wheels their alignment were Successfully c
 * This problem was solved by adding more washers to the flange bearings.
 
 
-#### Software
+>### Software Testing
 
-#### System
-
+>### System Testing
 After the complete assembly of the bot first it is tested indoor against required specifications and then it is tested outdoor successfully.
 
 
