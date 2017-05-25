@@ -72,7 +72,7 @@
 6. [Schematic Design Considerations](Schematic-Design-Considerations)
 6. [PCB Layout Design Considerations](PCB-Layout-Design-Considerations)
 6. [Software Design Considerations](Software-Design-Considerations)
-6. [Setting up final specifications](Setting-up-final-specifications)
+6. [Final specifications](Final-specifications)
 6. [Estimation of manufacturing costs](Estimation-of-manufacturing-costs)
 6. [Assessment of production feasibility](Assessment-of-production-feasibility)
 6. [Approved concept](Approved-concept)
