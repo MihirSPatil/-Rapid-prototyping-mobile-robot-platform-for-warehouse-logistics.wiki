@@ -165,18 +165,36 @@ All the criteria of the switching circuit is successfully tested according to th
 #### Actuation Unit
 * Motor is connected to motor driver.
 * Then driver is connected to arduino and the ROS code dumped to arduino.
-* Then all connections were checked and power supply is provided to motor driver.
+* Then all connections are checked and power supply is provided to motor driver.
 * Then Motor is tested successfully for the given speed and direction.
 
 #### Sensor Unit
 
 * Sensors(GY-87 and Encoders) were connected to arduino and checked their connections first. 
 * Then ROS code is dumped and the readings of the sensors are noted and the interface between the sensors is verified successfully. 
+
+
 #### Mechanical
+###### Chassis:
+
+* The model is built in solidworks and the stress test is carried out for 85 kg payload which is 125% of the given payload.
+* The result of this test is matching with the required specification.
+
+###### Motor-Shaft-wheel testing:
+After the assembly of Motor,Shaft and wheels their alignment were Successfully checked by the rotating a wheel.
+
+#### Post manufacturing test:
+* After the sheet metal is cut their hole alignment and bending radius are checked against the drawing.
+* After welding of the cut pieces of sheet metal again the hole alignment is checked for any variations.
+* There was small misalignment which was causing problem for fixing shaft.
+* This problem was solved by adding more washers to the flange bearings.
+
 
 #### Software
 
 #### System
+
+After the complete assembly of the bot first it is tested indoor against required specifications and then it is tested outdoor successfully.
 
 
 
