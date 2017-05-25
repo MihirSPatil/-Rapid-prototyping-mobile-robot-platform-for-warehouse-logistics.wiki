@@ -44,8 +44,6 @@ Address: Eureka Centre, Koppikar road, Hubli
 
 Address: U-51.Laxmi Complex, Neeigrin Road, Hubli, Karnataka 580029
 
-<div class="page-break"></div>
-
 >Vishal International
 
 Address: #6, 1st cross, Near Balepet Circle Kashivishwanatha Temple Street Bangalore, Bengaluru Karnataka 560053
