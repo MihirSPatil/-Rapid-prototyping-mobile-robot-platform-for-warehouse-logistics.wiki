@@ -86,7 +86,7 @@
 6. [Approved product architecture](Approved-product-architecture)
 6. [Develop marketing plan](Develop-marketing-plan)
 6. [Define part geometry](Define-part-geometry)
-6. [Choose materials (Final Bill of materials)](Choose-materials-(Final-Bill-of-materials))
+6. [Final Bill of materials](Final-Bill-of-materials)
 6. [Design for X](Design-for-X)
 6. [Detailed part drawings and assembly drawings](Detailed-part-drawings-and-assembly-drawings)
 6. [Complete industrial design control documentation](Complete-industrial-design-control-documentation)
