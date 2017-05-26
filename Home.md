@@ -47,9 +47,10 @@
 4. [Begin procurement of tooling](Begin-procurement-of-tooling)
 4. [Approved embodiment design](Approved-embodiment-design)
 
-### Gantt Chart & Work Breakdown Structure
+### Gantt Chart & Work Breakdown Structure & Test Plan
 5. [Gantt Chart](Gantt-Chart)
 5. [Work Breakdown Structure](Work-Breakdown-Structure)
+5. [Test Plan](Test-Plan)
 
 
 ### Revised Work
