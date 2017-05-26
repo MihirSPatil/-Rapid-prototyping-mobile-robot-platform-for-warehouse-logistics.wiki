@@ -1,3 +1,7 @@
+>## PCB Layout Design For Switching Circuit
+
+![sw sch](https://cloud.githubusercontent.com/assets/22140959/26446260/eaed3f76-4160-11e7-9675-c38dc3ff4fc2.png)
+
 >## PCB Layout Design Considerations
 
 PCB(Printed circuit board) design is an important element in the electronics system of the product. While designing PCB there are several considerations that are taken into account are
