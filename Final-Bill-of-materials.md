@@ -15,7 +15,7 @@
 |13.| Wheel Shaft | 4 |
 |14.| Arduino Mega | 1 |
 |15.| Kinect | 1 |
-|16.| 4mm Screws | 74 |
+|16.| M4 Nut and bolt | 74 |
 |17.| Timer Pulley | 8 |
 |18.| Timer Belt | 4 |
 |19.| Kinect Charger | 1 |
