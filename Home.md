@@ -107,7 +107,5 @@
 7. [Appendix G](Appendix-G)
 
 
-## [Revised work](Revised work)
-
 
 
