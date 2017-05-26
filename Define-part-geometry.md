@@ -77,4 +77,7 @@
 
 ![img-20170216-wa0001](https://cloud.githubusercontent.com/assets/22140959/26457485/ea399c46-418d-11e7-9919-a6bd6087ad46.jpg)
 
+The model is analyzed in the solidworks by subjecting it to 100 kg payload. 
+The maximum bent that bot undergone is 0.24 mm 
+
 ### Motor calculations
