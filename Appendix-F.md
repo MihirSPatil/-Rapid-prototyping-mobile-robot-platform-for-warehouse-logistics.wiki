@@ -1,20 +1,72 @@
->## Software List
+>## User Manual
 
->### 1. ROS(Robot Operating System)
+>### Running the system:
+>#### Steps for software setup:
+1. Install ubuntu 16.04 in your computer on the following link and follow the steps.
+    https://www.ubuntu.com/download/desktop/install-ubuntu-desktop
 
-ROS (Robot Operating System) provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
->* Gazebo
+2. Install robot operating system (kinetic version) using the following link.
+    www.ros.org
 
- A well-designed simulator makes it possible to rapidly test algorithms, design robots, perform regression testing, and train AI system using realistic scenarios. Gazebo offers the ability to accurately and efficiently simulate populations of robots in complex indoor and outdoor environments.
+3. Download the algorithm from github using following link.
+    https://github.com/MihirSPatil/ROS-AGV/tree/my_agv
+
+
+>#### Steps for hardware setup:
+1.	Charge the battery for 2 hours in charging mode which can be changed using Toggle switch.
+2.	Arduino will be connected to raspberry pi3 through USB.
+3.	Connect the Microsoft Kinect Xbox 360 to one of the USB ports of laptop.
+4.	Connect the Ethernet cable from Laptop to the Gigabit Ethernet port of Raspberry Pi3.
+5.	Once charging is done shift from charging mode to running mode.
+6.	Connect the battery to the system.
+7.	Verify the connections.
+
+
+>### Advanced visualizations (without hardware):
+
+**Drive the AGV: Run the following commands on ubuntu terminal:**
+roslaunch agv_base  odom.launch
+
+* Use arrow keys for teleoperation. 
+
+roslaunch  openni_launch  openni.launch
+
+* The Kinect sensor can be moved manually to observe the 3D reconstruction or can be used from on the robot to visualize 3D pointcloud.
+   
+>### Advanced visualizations (with hardware)
+
+**Drive the AGV: Run the following commands on ubuntu terminal:**
+
+roslaunch agv_base  hardware.launch
+
+* Use arrow keys for teleoperation.
  
->* RVIZ
+roslaunch  openni_launch  openni.launch
 
-Hardware simulation.
+* The Kinect sensor can be moved manually to observe the 3D reconstruction or can be used from on the robot to visualize 3D pointcloud.
 
->### 2. Arduino IDE
+>Note: In advanced visualizations (with hardware) the bot will be moving in environment and that can be visualized in RVIZ.
+For more advanced visualizations, follow the steps provided in the above mentioned github link.
 
-The open-source Arduino Software (IDE) makes it easy to write code and upload it to the board.
 
->### 3. Ubuntu 16.04
+>### System failures:
+1.	If the system shows any unusual behavior, press the indicated emergency stop button to prevent any damage.
+2.	The battery is provided with the sensor to continuously test the voltage level and it provides sound indication when it reaches specified value. The battery has to be disconnected and charged as soon as the indicator is ON.
+3.	If the motor fails:
+* Check the battery voltage using voltage level sensor.
+* Check the power ON switch.
+* If there are no issues with battery and switch, the motor drivers have to be checked and have to be replaced if necessary.
+4.	Functional failure- navigation: 
+* Re-install the packages from github.
+* Contact for technical support if necessary.
 
-Ubuntu is an open source software operating system that runs from the desktop, to the cloud, to all your internet connected things.
+
+>### Precautionary measures for Lithium-polymer battery:
+1.	NEVER leave the charging battery unattended.
+2.	NEVER let the charger discharge below 3.0V.
+3.	Safest charge rate -1C (Capacity of battery in Amperes)
+4.	Be sure that correct polarity is observed when connecting battery packs to charger.
+5.	NEVER charge inside the robot.
+6.	NEVER charge it near flammable items.
+7.	Keep the battery away from children and pets.
+8.	Must be charged and stored in a fire safe container.
