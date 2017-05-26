@@ -35,9 +35,12 @@ roslaunch  openni_launch  openni.launch
 >### Advanced visualizations (with hardware)
 
 **Drive the AGV: Run the following commands on ubuntu terminal:**
+
 roslaunch agv_base  hardware.launch
+
     * Use arrow keys for teleoperation. 
 roslaunch  openni_launch  openni.launch
+
     * The Kinect sensor can be moved manually to observe the 3D reconstruction or can be used from on the robot to visualize 3D pointcloud.
 
 >Note: In advanced visualizations (with hardware) the bot will be moving in environment and that can be visualized in RVIZ.
