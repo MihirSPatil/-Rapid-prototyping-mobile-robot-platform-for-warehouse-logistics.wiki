@@ -3,6 +3,7 @@
 We are using V-model to valiadte the product at each level i.e, System level, Sub-system level and Component level.
 
 ![v-model](https://cloud.githubusercontent.com/assets/22140959/20615777/f5095388-b302-11e6-9302-522cb03f8790.png)
+fig.52
 
 ### System Level
 
