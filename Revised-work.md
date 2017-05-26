@@ -45,9 +45,9 @@
 ## References
 1. [Appendix A](Appendix-A)
 1. [Appendix B](Appendix-C)
-1. [Appendix D](Appendix-D)
-1. [Appendix E](Appendix-E)
-1. [Appendix F](Appendix-F) 
-1. [Appendix G](Appendix-G)
+1. [Appendix C](Appendix-D)
+1. [Appendix D](Appendix-E)
+1. [Appendix E](Appendix-F) 
+1. [Appendix F](Appendix-G)
 
 
