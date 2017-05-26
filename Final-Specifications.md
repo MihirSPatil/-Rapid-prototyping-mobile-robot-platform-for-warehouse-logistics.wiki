@@ -81,7 +81,7 @@
 |Wheel Radius| 101.6 |mm|
 |Wheel Shaft Diameter| 15 |mm|
 |Coupling Shaft Diameter| 12 |mm|
-|Wheel Shaft Length| |mm|
+|Wheel Shaft Length| 250 |mm|
 |Motor Shaft Diameter| 8 |mm|
 
 ### Battery:
