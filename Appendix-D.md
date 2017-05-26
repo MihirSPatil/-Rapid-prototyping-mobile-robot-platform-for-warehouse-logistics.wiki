@@ -1,19 +1,31 @@
-## IMU(GY-87) PCB Layout
+## Parts List Spreadsheet (BOM)
 
-![imu brd](https://cloud.githubusercontent.com/assets/22185876/20626609/e390fa1e-b340-11e6-8a83-529dec80d5b5.jpg)
-fig.64
-
-## Ultrasonic Sensor PCB layout
-
-![ultrasonic sensor brd](https://cloud.githubusercontent.com/assets/22185876/20626613/e3e53e76-b340-11e6-96d3-6592103d720c.jpg)
-fig.65
-
-## Raspberry Pi3 shield PCB Layout
-
-![raspberry pi shield brd](https://cloud.githubusercontent.com/assets/22185876/20626611/e3e092f4-b340-11e6-8543-c85b306e153d.jpg) 
-fig.66
-
-## Switching Circuit PCB Layout
-
-![sw pcb](https://cloud.githubusercontent.com/assets/22140959/26446255/e4c58e3c-4160-11e7-93a9-59b599cbcc15.png)
-fig.67
+| Slno | Components | Unit |
+|------|------------------|--------------|
+|1.| Raspberry pi 3 | 1 | 
+|2.| MD30C DC Motor Driver | 4| 
+|3.| Planetary geared motor | 4 | 
+|4.| Ultrasonic Sensor (HC-SR04) | 2 |
+|5.| IMU (GY-87 module) | 1 |
+|6.| Rotary 24-Pluse encoder | 4 |
+|7.| Li-Po Battery 22.2V 5200mAh | 1 |
+|8.| Battery charger | 1 |
+|9.| 8 inch Wheels | 4 |
+|10.| Sheet Metal | 1 |
+|11.| Custom Circuits | 1 |
+|12.| Flange Bearings | 12 |
+|13.| Wheel Shaft | 4 |
+|14.| Arduino Mega | 1 |
+|15.| Kinect | 1 |
+|16.| 4mm Screws | 74 |
+|17.| Timer Pulley | 8 |
+|18.| Timer Belt | 4 |
+|19.| Kinect Charger | 1 |
+|20.| M3 Screws | 16 |
+|21.| M3 metal Studs (3cm) | 16 |
+|22.| M3 metal Studs (2cm) | 4 |
+|23.| M3 Plastic Studs (3cm) | 16 |
+|24.| M3 Plastic Studs (1cm) | 8 |
+|25.| Emergency Stop Button | 1 |
+|26.| Toggle Switch | 1 |
+|27.| AC Power connector | 1 |
