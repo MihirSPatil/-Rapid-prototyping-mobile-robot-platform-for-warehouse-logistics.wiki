@@ -14,5 +14,6 @@ The success condition of the robot was to meet the specification of the Husky bo
 * The weight of the bot can be reduced by 6 kg by simply changing the bearing unit to custom made bearing housing. 
 * It has also been identified that the motion of the bot can be significantly improved by changing from belt drive to gear drive.
 * Current processor supports tasks like 3D mapping however for higher end application better processor can be used.
+* As it is based on rapid prototyping platform we can use more advanced sensors instead of using kinect for further demonstration.
 
  
