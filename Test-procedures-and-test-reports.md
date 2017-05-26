@@ -189,6 +189,10 @@ After the assembly of Motor,Shaft and wheels their alignment were Successfully c
 
 >### Software Testing
 
+* Model is created in Gazebo and successfully simulated.
+* Algorithm for individual unit (actuation unit and sensor unit) is developed and tested successfully.
+* Then all algorithms integrated and tested using hardware. Then simulated using ROS in-built packages.
+
 >### System Testing
 After the complete assembly of the bot first it is tested indoor against required specifications and then it is tested outdoor successfully.
 
