@@ -15,7 +15,15 @@
 |13.| Wheel Shaft | 4 |
 |14.| Arduino Mega | 1 |
 |15.| Kinect | 1 |
-|16.| Nut And Bolts | |
+|16.| 4mm Screws | 74 |
 |17.| Timer Pulley | 8 |
 |18.| Timer Belt | 4 |
 |19.| Kinect Charger | 1 |
+|20.| M3 Screws | 16 |
+|21.| M3 metal Studs (3cm) | 16 |
+|22.| M3 metal Studs (2cm) | 4 |
+|23.| M3 Plastic Studs (3cm) | 16 |
+|24.| M3 Plastic Studs (1cm) | 8 |
+|25.| Emergency Stop Button | 1 |
+|26.| Toggle Switch | 1 |
+|27.| AC Power connector | 1 |
