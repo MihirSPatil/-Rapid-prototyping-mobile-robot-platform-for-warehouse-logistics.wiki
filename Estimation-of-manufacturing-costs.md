@@ -18,4 +18,5 @@
 |15.| Arduino Mega | ₹  900/-| 1|   ₹ 900/- |
 |16.| Timer Pulley | | | |
 |17.| Timer Belt | | | |
+|18.| Kinect Charger | | | |
 | | TOTAL ||| ₹ 61,979.35/- |
