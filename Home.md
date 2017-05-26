@@ -37,7 +37,7 @@
 1. [Final Bill of materials](Final-Bill-of-materials)
 1. [Design for X](Design-for-X)
 1. [Detailed part drawings and assembly drawings](Detailed-part-drawings-and-assembly-drawings)
-. [Complete industrial design control documentation](Complete-industrial-design-control-documentation)
+1. [Complete industrial design control documentation](Complete-industrial-design-control-documentation)
 1. [Define piece production processes](Define-piece-production-processes)
 1. [Design tooling if required](Design-tooling-if-required)
 1. [Define quality assurance processes](Define-quality-assurance-processes)
