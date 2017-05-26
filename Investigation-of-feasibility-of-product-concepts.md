@@ -9,7 +9,6 @@ fig.6
 
 > ## Concept 3
 
-
 ![conceptual design 3](https://cloud.githubusercontent.com/assets/22140959/19607129/6101b974-97e5-11e6-9600-f498d05564c4.png)
 fig.7
 
