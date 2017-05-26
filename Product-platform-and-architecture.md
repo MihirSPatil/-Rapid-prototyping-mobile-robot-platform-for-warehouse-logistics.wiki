@@ -13,7 +13,7 @@ fig.1
 
 >3. **Sensing organization is also a mixture of Hierarchical and Reactive styles; sensor data gets routed to each behaviour that needs that sensor, but is also available to the planner for construction of a task-oriented global world model.**
 
-![Hybrid_paradigm](https://cloud.githubusercontent.com/assets/22124761/20255609/f411c5ca-aa63-11e6-88ae-8a2bd9dc7a55.png) 
+![Hybrid_paradigm](https://cloud.githubusercontent.com/assets/22124761/20255609/f411c5ca-aa63-11e6-88ae-8a2bd9dc7a55.png)
 fig.2
 
 ># Product Platform
