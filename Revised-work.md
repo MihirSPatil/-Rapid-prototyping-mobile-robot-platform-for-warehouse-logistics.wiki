@@ -43,11 +43,11 @@
 1. [Summary and Conclusions](Summary-and-Conclusions)
 
 ## References
-2. [Appendix A](Appendix-A)
-2. [Appendix C](Appendix-C)
-2. [Appendix D](Appendix-D)
-2. [Appendix E](Appendix-E)
-2. [Appendix F](Appendix-F) 
-2. [Appendix G](Appendix-G)
+1. [Appendix A](Appendix-A)
+1. [Appendix C](Appendix-C)
+1. [Appendix D](Appendix-D)
+1. [Appendix E](Appendix-E)
+1. [Appendix F](Appendix-F) 
+1. [Appendix G](Appendix-G)
 
 
