@@ -1,6 +1,6 @@
 >## PCB Layout Design For Switching Circuit
 
-![sw sch](https://cloud.githubusercontent.com/assets/22140959/26446260/eaed3f76-4160-11e7-9675-c38dc3ff4fc2.png)
+![sw pcb](https://cloud.githubusercontent.com/assets/22140959/26446255/e4c58e3c-4160-11e7-93a9-59b599cbcc15.png)
 
 >## PCB Layout Design For Raspberry Pi3
 
