@@ -97,4 +97,6 @@ The maximum bent that bot undergone is 0.24 mm.
 ### Motor Calculation
 ![1 1](https://cloud.githubusercontent.com/assets/22140959/26488684/0eb9fe14-4222-11e7-8d7e-a7504f49eef7.png)
 fig.50
+
+
 fig.51
