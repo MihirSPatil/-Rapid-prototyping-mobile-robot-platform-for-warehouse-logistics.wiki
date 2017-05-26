@@ -16,7 +16,6 @@
 |13.| Bearings | ₹ 275/-| 12 | ₹ 2200/- |
 |14.| Wheel Shaft | ₹  137.5/-| 4|   ₹ 550/- |
 |15.| Arduino Mega | ₹  900/-| 1|   ₹ 900/- |
-|16.| Timer Pulley | | | |
-|17.| Timer Belt | | | |
-|18.| Kinect Charger | | | |
+|17.| Timer Pulley & Belt | ₹  3300/-|1 | ₹  3300/-|
+|18.| Kinect Charger |₹  600/-|1 |₹  600/- |
 | | TOTAL ||| ₹ 61,979.35/- |
