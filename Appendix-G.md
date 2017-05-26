@@ -13,11 +13,11 @@
 
 
 >#### Steps for hardware setup:
-1.	Charge the battery for 2 hours in charging mode which can be changed using 
+1.	Charge the battery for 2 hours in charging mode which can be changed using Toggle switch.
 2.	Arduino will be connected to raspberry pi3 through USB.
 3.	Connect the Microsoft Kinect Xbox 360 to one of the USB ports of laptop.
 4.	Connect the Ethernet cable from Laptop to the Gigabit Ethernet port of Raspberry Pi3.
-5.	Once charging is done shift from charging mode to switching mode
+5.	Once charging is done shift from charging mode to running mode.
 6.	Connect the battery to the system.
 7.	Verify the connections.
 
