@@ -98,5 +98,5 @@ The maximum bent that bot undergone is 0.24 mm.
 ![1 1](https://cloud.githubusercontent.com/assets/22140959/26488684/0eb9fe14-4222-11e7-8d7e-a7504f49eef7.png)
 fig.50
 
-
+![1 2](https://cloud.githubusercontent.com/assets/22140959/26489920/fa7783b8-4226-11e7-8aac-039ac5814c86.png)
 fig.51
