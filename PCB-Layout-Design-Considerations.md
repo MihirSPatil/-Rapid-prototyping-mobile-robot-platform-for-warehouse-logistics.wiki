@@ -2,7 +2,7 @@
 
 ![sw sch](https://cloud.githubusercontent.com/assets/22140959/26446260/eaed3f76-4160-11e7-9675-c38dc3ff4fc2.png)
 
->## PCB Layout Design For Raspberry PI3
+>## PCB Layout Design For Raspberry Pi3
 
 ![raspberry pi shield brd](https://cloud.githubusercontent.com/assets/22185876/20626611/e3e092f4-b340-11e6-8543-c85b306e153d.jpg) 
 
