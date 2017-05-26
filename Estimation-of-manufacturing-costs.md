@@ -18,4 +18,9 @@
 |15.| Arduino Mega | ₹  900/-| 1|   ₹ 900/- |
 |17.| Timer Pulley & Belt | ₹  3300/-|1 | ₹  3300/-|
 |18.| Kinect Charger |₹  600/-|1 |₹  600/- |
+|19.| M3 Screws | 16 |
+|20.| M3 metal Studs (3cm) | | 16 | |
+|21.| M3 metal Studs (2cm) | | 4 | |
+|22.| M3 Plastic Studs (3cm) | | 16 | |
+|23.| M3 Plastic Studs (1cm) | | 8 | |
 | | TOTAL ||| ₹ 61,979.35/- |
